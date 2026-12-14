@@ -1,0 +1,92 @@
+### rc03 | Humanities | Jacob Lawrence's Migration Series
+Between 1940 and 1941, the painter Jacob Lawrence, then in his early twenties, completed a cycle of sixty small panels depicting the Great Migration: the movement, beginning around the time of the First World War, of hundreds of thousands of Black Southerners to the industrial cities of the North. Each panel pairs an image with a brief caption, and together they trace the migration from its causes, among them crop failures, low wages and the violence of the Jim Crow South, through the journey north to the crowded housing, factory work and new forms of discrimination that awaited the migrants. Soon after its completion the series was acquired by two museums, which divided it between them, one taking the odd-numbered panels and the other the even-numbered ones.
+
+Early admirers praised the series chiefly for its subject, which had rarely been treated in American painting, and for many years discussion of Lawrence's style dwelt on its apparent simplicity: the flat areas of unmodulated color, the figures reduced to a few angular shapes, the absence of conventional perspective. Some critics, meaning to compliment the work, described it as having the directness of folk art, as though Lawrence had arrived at his manner by instinct rather than design.
+
+This view underestimates how deliberately the series was made. Lawrence prepared for it by researching the migration in libraries, and he conceived the panels as a single work. After drawing all sixty compositions, he applied each color to every panel in which it appeared before moving on to the next, a procedure that kept his palette consistent from the first panel to the last. The repetition that results is not a limitation but a structure. Recurring colors and shapes, such as the angle of a train window or the slanted bodies of a crowd pressing toward a station gate, link panels separated by dozens of others, so that the viewer experiences the migration not as a string of separate episodes but as a single movement gathering force.
+
+The simplification of individual figures serves the same end. Few faces in the series have distinguishing features; people appear most often in groups, and when a single figure does appear, it tends to stand for a condition shared by many: hunger, mourning, the labor of a steel mill. A detailed, individualized treatment would have invited viewers to follow particular characters through the story, as in a novel. Lawrence's method directs attention instead to an experience that belonged to no one person, and it allows the series to convey the scale of the migration within panels of modest size. To call such choices naive is to mistake a solution for the absence of one.
+
+=== rc03-1 | RMP | 2
+? Which one of the following most accurately expresses the main point of the passage?
+A) The Migration Series was the first work of American painting to depict the Great Migration.
+B) The apparent simplicity of the Migration Series reflects deliberate choices that present the migration as a shared, collective experience.
+C) Critics who compared the Migration Series to folk art intended to praise it.
+D) Lawrence researched the Great Migration more thoroughly than the historians of his time did.
+E) The Migration Series should be reunited in a single museum so that its structure can be appreciated.
+* B
+> The passage introduces the series and the "folk art" reading of its style, then argues that the style was carefully designed to make the migration read as one collective movement.
+- A: The subject had rarely been treated, not never, and this isn't the author's point.
+- C: True, but a detail.
+- D: Not claimed.
+- E: Not argued; the division is mentioned only as history.
+
+=== rc03-2 | RD | 1
+? According to the passage, Lawrence did which one of the following in making the series?
+A) He painted each panel to completion before starting the next.
+B) He based each figure on a particular person he had interviewed.
+C) He applied each color to all of the panels that used it before moving on to the next color.
+D) He added the captions years after the panels were painted.
+E) He used conventional perspective in the panels depicting Northern cities.
+* C
+> The third paragraph describes this procedure and says it kept his palette consistent.
+- A: The opposite of his method.
+- B: The passage says few faces have distinguishing features.
+- D: Not stated.
+- E: The passage notes the absence of conventional perspective.
+
+=== rc03-3 | RF | 3
+? The author mentions "the angle of a train window" and "the slanted bodies of a crowd" primarily in order to
+A) illustrate the flat color that critics associated with folk art
+B) describe the conditions the migrants found in Northern cities
+C) suggest that Lawrence was more interested in trains than in people
+D) show that some panels are more detailed than others
+E) give examples of recurring visual elements that link widely separated panels
+* E
+> They illustrate the repetition that, in the author's view, turns sixty panels into one gathering movement.
+- A: They illustrate repetition, not flatness.
+- B: They depict the journey, not conditions in the North.
+- C: Unsupported.
+- D: The point is repetition, not detail.
+
+=== rc03-4 | RI | 3
+? It can be inferred from the passage that the critics who likened the series to folk art
+A) considered its subject unsuitable for painting
+B) knew that Lawrence had drawn all sixty compositions before painting
+C) objected to the division of the series between two museums
+D) assumed that its style was not the product of careful planning
+E) regarded the captions as more important than the images
+* D
+> They wrote "as though Lawrence had arrived at his manner by instinct rather than design."
+- A: They admired the work.
+- B: The author uses that fact against their view; nothing suggests they knew it.
+- C: Not discussed.
+- E: Not discussed.
+
+=== rc03-5 | RA | 3
+? The author's attitude toward the critics who described the series as having the directness of folk art is best described as
+A) disdainful of their motives
+B) fully in agreement with their assessment
+C) appreciative of their intent to praise the work but critical of their understanding of it
+D) uncertain whether their view is correct
+E) indifferent to their conclusions
+* C
+> The author notes they meant it as a compliment, then argues that their view underestimates the work.
+- A: The author acknowledges their good intentions.
+- B: The author disputes their view.
+- D: The author is confident they're wrong.
+- E: Much of the passage responds to them.
+
+=== rc03-6 | RO | 3
+? Which one of the following most accurately describes the organization of the passage?
+A) A work of art is described; a common view of its style is presented; that view is challenged with evidence about how the work was made and what its style achieves.
+B) Two competing interpretations of a work are presented, and the author declines to choose between them.
+C) A historical event is described, and several artworks depicting it are compared.
+D) An artist's career is traced from early works to late ones.
+E) A critical consensus is described, and new evidence is offered in support of it.
+* A
+> Paragraph one introduces the series, paragraph two the "simplicity" view, and paragraphs three and four argue against it.
+- B: The author takes a side.
+- C: Only one work is discussed.
+- D: Only one work is discussed.
+- E: The author challenges the consensus.

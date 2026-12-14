@@ -1,0 +1,110 @@
+### rc05 | Law | Jury nullification | comp
+Passage A
+
+A jury in a criminal case has a power that the law does not acknowledge as a right: it may acquit a defendant even when the evidence plainly establishes guilt, and its verdict of acquittal cannot be appealed or overturned. Defenders of this power regard it as one of the jury's oldest functions. Colonial juries refused to convict printers prosecuted for criticizing royal governors, and before the Civil War, Northern juries often refused to convict people charged with helping fugitives escape slavery. In such cases the jury acted as the conscience of the community, checking the application of laws that the community recognized as unjust.
+
+Yet courts today instruct jurors that they must apply the law as the judge explains it, whatever they think of it, and some judges have removed jurors who expressed a willingness to acquit on grounds of conscience. These instructions are, at best, misleading. A juror who is told that she must convict if the evidence proves guilt is being told something that is not true: no one can compel her verdict or punish her for it. A legal system confident in its own legitimacy should not need to rely on jurors' ignorance of their power. Jurors should be told the truth, that they may acquit when they believe that applying the law would produce a grave injustice, and trusted to use that power rarely.
+
+Passage B
+
+The power of juries to acquit against the evidence is usually defended with examples in which history has vindicated the jurors. But the same power has served very different ends. In the mid-twentieth century, all-white juries in parts of the South acquitted white defendants accused of violence against Black citizens despite overwhelming evidence of guilt. Those jurors, too, believed they were acting as the conscience of their communities.
+
+A juror's conscience is not a reliable guide to justice; it is a guide only to what that juror believes. The law, whatever its faults, is made through public processes, stated in advance, and open to challenge and revision. A jury's decision to set the law aside is made in private, explained to no one and reviewed by no one. To instruct jurors that they may disregard the law whenever they find it unjust would not ensure that the power is used only against unjust laws; it would invite each jury to substitute its own preferences for rules that apply to everyone. Unjust laws should be changed by legislatures, and checked by prosecutors who decline to bring cases under them, not left to the uneven judgments of twelve people chosen at random.
+
+=== rc05-1 | RX | 2
+? Which one of the following questions is central to both passages?
+A) Should juries in criminal cases be selected at random?
+B) Should jurors be encouraged to acquit defendants when they believe applying the law would be unjust, even if the evidence establishes guilt?
+C) Should verdicts of acquittal be subject to appeal?
+D) How did Northern juries respond to prosecutions of people who helped fugitives escape slavery?
+E) Are legislatures better than courts at interpreting laws?
+* B
+> Passage A argues that jurors should be told of this power; Passage B argues against inviting them to use it.
+- A: Random selection is mentioned only in passing in Passage B.
+- C: Both treat acquittals as final; neither proposes appeals.
+- D: Only Passage A discusses this, as an example.
+- E: Neither passage compares interpretation by legislatures and courts.
+
+=== rc05-2 | RD | 2
+? According to Passage A, which one of the following is true of a jury's verdict of acquittal?
+A) It must be explained to the judge.
+B) It may be reviewed by a higher court if the evidence was strong.
+C) It is valid only if the jurors were told of their power.
+D) It cannot be appealed or overturned.
+E) It requires the agreement of the prosecutor.
+* D
+> The first sentence of Passage A says the verdict cannot be appealed or overturned.
+- A: Passage B notes that such decisions are explained to no one.
+- B: The opposite of what Passage A says.
+- C: Not stated.
+- E: Not stated.
+
+=== rc05-3 | RX | 3
+? The authors of the two passages would be most likely to disagree about whether
+A) juries have the power to acquit defendants against the evidence
+B) Northern juries before the Civil War refused to convict people charged with helping fugitives
+C) jurors should be told that they may acquit when they believe applying the law would produce a grave injustice
+D) laws are sometimes unjust
+E) a jury's acquittal can be overturned
+* C
+> Passage A calls for exactly this instruction; Passage B says it would invite juries to substitute their preferences for the law.
+- A: Both acknowledge the power.
+- B: Passage B doesn't dispute the historical examples.
+- D: Passage B concedes the law has faults.
+- E: Both treat acquittals as final.
+
+=== rc05-4 | RX | 3
+? Which one of the following is discussed in Passage B but not in Passage A?
+A) Juries that acquitted defendants despite overwhelming evidence that they had committed violent crimes
+B) The finality of a jury's verdict
+C) The idea that juries act as the conscience of the community
+D) What jurors should be told about their power
+E) Juries' refusals to convict under laws regarded as unjust
+* A
+> Passage A's examples all show the power used well; only Passage B cites the Southern acquittals.
+- B: Both mention it.
+- C: Both mention it.
+- D: Both discuss it.
+- E: Passage A gives examples; Passage B refers to them.
+
+=== rc05-5 | RI | 3
+? The author of Passage B would most likely agree with which one of the following?
+A) Prosecutors should bring every case that the evidence supports.
+B) Jurors who express doubts about a law should always be removed.
+C) The historical examples offered by defenders of jury acquittals are inaccurate.
+D) Juries should be required to explain their verdicts in writing.
+E) Changing an unjust law through legislation is preferable to relying on juries to refuse to apply it.
+* E
+> The final sentence says unjust laws should be changed by legislatures, not left to juries.
+- A: Passage B approves of prosecutors who decline cases under unjust laws.
+- B: Not stated.
+- C: Passage B accepts them and adds counterexamples.
+- D: Passage B criticizes the lack of explanation but proposes no such requirement.
+
+=== rc05-6 | RA | 3
+? The attitude of the author of Passage A toward current jury instructions is best described as
+A) approving
+B) critical, on the ground that they mislead jurors about their power
+C) neutral
+D) concerned that they encourage too many acquittals
+E) uncertain whether they are lawful
+* B
+> Passage A calls the instructions "at best, misleading," because no one can compel a juror's verdict.
+- A: The author criticizes them.
+- C: The author takes a clear position.
+- D: The author thinks they discourage acquittals.
+- E: Legality isn't questioned.
+
+=== rc05-7 | RX | 4
+? Which one of the following most accurately describes the relationship between the two passages?
+A) Passage B provides historical evidence that supports the proposal made in Passage A.
+B) Passage A responds to objections raised in Passage B.
+C) Passage B raises a consideration that Passage A does not address and uses it to reject the kind of proposal that Passage A makes.
+D) Both passages argue that jury instructions should be changed, but for different reasons.
+E) Passage A describes a legal power, and Passage B explains its origins.
+* C
+> Passage B points to juries that misused the power, which Passage A doesn't consider, and concludes that jurors shouldn't be invited to use it.
+- A: Passage B's evidence cuts against Passage A.
+- B: Passage A doesn't address Passage B's points.
+- D: Passage B opposes changing the instructions.
+- E: Passage B doesn't discuss origins.

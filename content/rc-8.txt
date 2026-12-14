@@ -1,0 +1,106 @@
+### rc08 | Social science | The promise of microcredit | comp
+Passage A
+
+For most of the world's poor, borrowing has meant turning to moneylenders who charge ruinous rates, because banks will not lend to people who have no collateral and want only small sums. Microcredit changed that. Beginning in the 1970s, lenders in Bangladesh and elsewhere showed that the poor could be reliable borrowers. Loans were small, often made to women, and repaid in frequent installments; borrowers were organized into groups whose members shared responsibility for one another's loans, so that social ties did the work that collateral does for banks. Repayment rates were remarkably high. With a loan, a woman could buy a sewing machine, a cow or a stock of goods to sell, and the income from her business could feed her children, keep them in school and give her a stronger voice in her household. In 2006 one of the best-known lenders and its founder shared the Nobel Peace Prize, and by then microcredit was widely hailed as a powerful tool for ending poverty.
+
+Passage B
+
+The enthusiasm for microcredit ran well ahead of the evidence. Success stories were real, but they could not show what difference the loans made on average: borrowers who prospered might have prospered anyway, and lenders naturally sought out promising clients. To answer that question, researchers conducted randomized evaluations in several countries, offering credit in some neighborhoods, or to some applicants chosen by lottery, and comparing them with otherwise similar groups that were not offered it. The results were strikingly consistent. Access to microcredit modestly increased business activity, as some people started businesses and existing businesses invested more, but it produced no transformative effect, on average, on household income, consumption, children's schooling or women's say in household decisions. The gains were concentrated among people who already ran businesses. None of this makes microcredit worthless: borrowers valued the flexibility it gave them in managing their money, and harmful effects were rare. But a product that helps some people manage money a little better is not a cure for poverty, and claims that it was may have drawn money and attention away from approaches with greater promise.
+
+=== rc08-1 | RX | 2
+? Both passages are primarily concerned with
+A) explaining how group lending works
+B) comparing the interest rates charged by moneylenders and banks
+C) describing the history of banking in Bangladesh
+D) the effects of microcredit on the lives of poor borrowers
+E) evaluating the decisions of the Nobel committee
+* D
+> Passage A describes the benefits microcredit was expected to bring; Passage B reports what careful evaluations actually found.
+- A: Only Passage A explains group lending.
+- B: Only Passage A mentions moneylenders.
+- C: Bangladesh is mentioned only in Passage A.
+- E: Only Passage A mentions the prize, and doesn't evaluate it.
+
+=== rc08-2 | RD | 1
+? According to Passage A, the group responsibility of borrowers served as a substitute for which one of the following?
+A) Collateral
+B) Interest payments
+C) Business training
+D) Government guarantees
+E) Moneylenders' records
+* A
+> "Social ties did the work that collateral does for banks."
+- B: Borrowers still repaid with interest.
+- C: Not mentioned.
+- D: Not mentioned.
+- E: Not mentioned.
+
+=== rc08-3 | RX | 3
+? Which one of the following claims made in Passage A is most directly challenged by the findings described in Passage B?
+A) Banks will not lend to people who lack collateral.
+B) Repayment rates for microloans were high.
+C) The income from a borrower's business could keep her children in school and give her a stronger voice in her household.
+D) Loans were often made to women.
+E) Microcredit lenders began operating in the 1970s.
+* C
+> Passage B reports no transformative average effect on income, schooling or women's say in household decisions.
+- A: Passage B doesn't address bank lending.
+- B: Passage B doesn't dispute repayment.
+- D: Passage B doesn't dispute this.
+- E: Passage B doesn't address the history.
+
+=== rc08-4 | RI | 3
+? The author of Passage B would most likely regard the success stories alluded to in Passage A as
+A) fabricated by lenders
+B) proof that microcredit transforms the lives of most borrowers
+C) irrelevant to any assessment of microcredit
+D) evidence that randomized evaluations are flawed
+E) genuine but inadequate evidence of microcredit's average effect
+* E
+> Passage B says the stories were real but couldn't show the average effect, since successful borrowers might have prospered anyway.
+- A: Passage B calls them real.
+- B: Passage B denies a transformative average effect.
+- C: They're relevant, just not enough.
+- D: Passage B relies on the evaluations.
+
+=== rc08-5 | RX | 4
+? Which one of the following most accurately describes the relationship between the two passages?
+A) Passage A provides evidence that supports the conclusion of Passage B.
+B) Passage B describes evidence that bears on, and largely undercuts, the expectations described in Passage A.
+C) Passage B explains the historical origins of the practice described in Passage A.
+D) Passage A responds to criticisms raised in Passage B.
+E) The passages describe two unrelated programs.
+* B
+> Passage A presents microcredit as a powerful tool against poverty; Passage B's evidence shows its average effects are modest.
+- A: Passage A is the optimistic view Passage B challenges.
+- C: Passage B is about evidence, not origins.
+- D: Passage A doesn't address Passage B.
+- E: Both concern microcredit.
+
+=== rc08-6 | RA | 3
+? The attitude of the author of Passage B toward microcredit is best described as
+A) unqualified enthusiasm
+B) complete rejection
+C) measured: it has real but modest benefits and has been greatly oversold
+D) indifference
+E) suspicion of lenders' motives
+* C
+> Passage B grants its benefits and rare harms, but denies that it's a cure for poverty.
+- A: The author says the enthusiasm ran ahead of the evidence.
+- B: "None of this makes microcredit worthless."
+- D: The author takes a clear view.
+- E: Choosing promising clients is described as natural, not sinister.
+
+=== rc08-7 | RS | 4
+? Which one of the following, if true, would most strengthen the conclusion drawn in Passage B?
+A) Borrowers in the evaluations reported that they valued having access to loans.
+B) Some borrowers in the evaluations doubled their incomes.
+C) Microcredit lenders have expanded into many new countries.
+D) Follow-up studies conducted several years later in the same places found that the average effects on household income were still small.
+E) Repayment rates in the evaluations were as high as those reported earlier.
+* D
+> If the effects remain small over time, it's harder to argue that the benefits simply took longer to appear.
+- A: Passage B already grants this, and it doesn't bear on transformation.
+- B: Individual successes are consistent with small average effects but don't strengthen the point.
+- C: Popularity isn't evidence of impact.
+- E: Repayment doesn't measure impact.

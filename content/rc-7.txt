@@ -1,0 +1,92 @@
+### rc07 | Humanities | Two ways of translating
+In an 1813 lecture, the German theologian Friedrich Schleiermacher described the translator's choice in stark terms. Either the translator leaves the author in peace, as much as possible, and moves the reader toward the author, or leaves the reader in peace and moves the author toward the reader. A translation of the first kind preserves the foreignness of the original, asking readers to stretch toward unfamiliar ways of speaking and thinking; a translation of the second kind recasts the original in the reader's own idiom, so that it reads as if it had been written in the reader's language to begin with.
+
+Nearly two centuries later, the translation scholar Lawrence Venuti revived this distinction under new names, calling the second approach "domestication" and the first "foreignization." Venuti argued that translation into English had long been dominated by domestication. Publishers and reviewers praised translations for reading "smoothly" or "fluently," as though a translator's highest achievement were to disappear. The cost of this preference, in Venuti's view, was that the cultural difference of foreign texts was quietly erased: what readers encountered was a version of the foreign work remade to match their own expectations. He urged translators to adopt foreignizing strategies, retaining unfamiliar syntax, terms and allusions, so that readers would be aware they were reading a translation.
+
+Venuti's critique has been influential, but it has also drawn objections. A text that strikes its original readers as natural and unremarkable may, in a foreignizing translation, strike its new readers as odd and labored. The strangeness the reader perceives is then the translator's, not the author's, and the translation misrepresents the original as surely as a domesticated one does. Some critics add that foreignization can turn other cultures into curiosities, emphasizing their difference at the expense of what they share with the reader's own.
+
+The dispute may rest on a false choice. A translation is not domesticating or foreignizing as a whole; it is made of thousands of decisions, and the best translators decide case by case. A term with no equivalent may be kept and allowed to explain itself through context; an idiom that is unremarkable in the original may be rendered by an equally unremarkable idiom in the translation. What should guide such decisions is not loyalty to the reader or to the author in the abstract but an effort to recreate the relationship between the original text and its first readers: to make the translation strange where the original was strange, and familiar where it was familiar.
+
+=== rc07-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Venuti was right that translation into English has long favored domestication.
+B) Foreignizing translations misrepresent the texts they translate.
+C) Schleiermacher's distinction has been misunderstood by later scholars.
+D) Readers prefer translations that read fluently.
+E) Rather than adopting domestication or foreignization wholesale, translators should decide case by case, aiming to recreate the original's relationship with its first readers.
+* E
+> The passage builds up the debate between the two approaches and then argues, in the last paragraph, that the choice is a false one.
+- A: The author reports Venuti's claim without making it the point.
+- B: That's the critics' objection, and only for some cases.
+- C: Not suggested.
+- D: The passage describes reviewers' praise, not readers' preferences.
+
+=== rc07-2 | RD | 2
+? According to the passage, Venuti objected to domestication on the ground that it
+A) makes translations difficult to read
+B) erases the cultural difference of the texts being translated
+C) is rarely praised by reviewers
+D) requires translators to retain unfamiliar terms
+E) was first described by Schleiermacher
+* B
+> The second paragraph says that, in his view, domestication quietly erased cultural difference.
+- A: Domestication produces smooth reading.
+- C: Reviewers praised it.
+- D: That describes foreignization.
+- E: True, but not his objection.
+
+=== rc07-3 | RF | 3
+? The author mentions reviewers' praise of translations that read "smoothly" or "fluently" primarily in order to
+A) illustrate the preference for domestication that Venuti criticized
+B) show that foreignizing translations are popular with reviewers
+C) argue that reviewers are poor judges of translation
+D) explain Schleiermacher's distinction
+E) suggest that translators should aim to disappear
+* A
+> It's evidence of the dominance of fluent, domesticating translation.
+- B: Fluency is the domesticating ideal.
+- C: The author doesn't judge reviewers.
+- D: Schleiermacher is explained in the first paragraph.
+- E: That's the ideal Venuti criticized.
+
+=== rc07-4 | RI | 4
+? The critics described in the third paragraph would most likely agree with which one of the following?
+A) Translators should always keep the syntax of the original.
+B) Domestication preserves the cultural difference of foreign texts.
+C) A translation can make a text seem stranger to its new readers than the original seemed to its first readers.
+D) Readers of translations should learn the original language.
+E) Venuti's critique has had little influence.
+* C
+> Their objection is exactly that foreignizing can add a strangeness the original didn't have.
+- A: They criticize foreignizing techniques like this.
+- B: Neither side says this.
+- D: Not suggested.
+- E: The passage calls the critique influential.
+
+=== rc07-5 | RA | 3
+? The author's attitude toward Venuti's argument is best described as
+A) wholly dismissive
+B) uncritically accepting
+C) indifferent
+D) appreciative of the concern it raises but doubtful that either approach should be adopted wholesale
+E) hostile to its historical claims
+* D
+> The author calls the critique influential and shares its concern with the original's strangeness, but rejects the all-or-nothing choice.
+- A: The author's own recommendation keeps part of Venuti's concern.
+- B: The author presents objections and a different view.
+- C: The passage engages closely with the argument.
+- E: The history isn't disputed.
+
+=== rc07-6 | RN | 4
+? Which one of the following is most analogous to the approach the author recommends in the last paragraph?
+A) A stage director who updates some details of an old comedy so that its jokes land with a modern audience, while keeping the period details that the play's humor depends on
+B) A museum that displays artifacts exactly as they were found, without labels
+C) A publisher that modernizes the spelling and vocabulary of every classic novel it reprints
+D) A teacher who requires students to read texts only in their original languages
+E) A chef who prepares a foreign dish exactly as it is made in its country of origin, regardless of diners' tastes
+* A
+> The director decides detail by detail, aiming to reproduce the effect the play had on its first audience, as the author recommends.
+- B: Preserving everything unchanged is wholesale foreignizing.
+- C: Updating everything is wholesale domestication.
+- D: This avoids translation altogether.
+- E: Exact reproduction regardless of effect is wholesale foreignizing.

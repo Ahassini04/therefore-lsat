@@ -1,0 +1,566 @@
+=== mc-001 | MC | 1
+Some people say that public libraries are obsolete because so much information is now available online. But libraries do far more than store information: they offer free internet access to people who lack it at home, quiet places to study, and programs for children and seniors. Public libraries, therefore, remain valuable to their communities.
+? Which one of the following most accurately expresses the main conclusion of the argument?
+A) Much information is now available online.
+B) Libraries offer free internet access to people who lack it at home.
+C) Some people believe that public libraries are obsolete.
+D) Public libraries remain valuable to their communities.
+E) Libraries do more than store information.
+* D
+> Everything else supports this claim: the list of services shows that libraries still matter, answering the view that they're obsolete.
+- A: Background for the opposing view.
+- B: One of the services offered as evidence.
+- C: The view the argument rejects.
+- E: A premise; it supports the conclusion.
+
+=== mc-002 | MC | 3
+Critics of the proposed bike-share program argue that it will cost the city too much. Their concern is misplaced. The program's startup costs will be covered by a federal grant, and its operating costs are expected to be paid by rider fees and sponsorships. Of course, ridership could fall short of projections, but the city can end the program at any time without penalty.
+? Which one of the following most accurately expresses the main conclusion of the argument?
+A) The bike-share program's startup costs will be covered by a federal grant.
+B) The concern that the bike-share program will cost the city too much is misplaced.
+C) Ridership of the bike-share program may fall short of projections.
+D) The city can end the bike-share program at any time without penalty.
+E) Rider fees and sponsorships will cover the program's operating costs.
+* B
+> "Their concern is misplaced" is the point; the grant, the fees and the exit option are all reasons for it.
+- A: A premise.
+- C: A concession, which the argument then answers.
+- D: A premise answering the concession.
+- E: A premise.
+
+=== mc-003 | MC | 4
+Historian: It is often said that the printing press caused the Protestant Reformation. This overstates the case. Without the press, reformers' pamphlets could not have spread so quickly. Yet the press had existed for decades before the Reformation began, and presses in Spain and Italy produced no reformations there. The press was a necessary condition for the Reformation as it unfolded, but it was not enough to cause it.
+? Which one of the following most accurately expresses the main conclusion of the historian's argument?
+A) Without the printing press, reformers' pamphlets could not have spread so quickly.
+B) The printing press was a necessary condition for the Reformation as it unfolded.
+C) Printing presses in Spain and Italy did not produce reformations there.
+D) The printing press existed for decades before the Reformation began.
+E) It is an exaggeration to say that the printing press caused the Protestant Reformation.
+* E
+> The historian's target is the popular claim, judged an overstatement. The last sentence spells out why: the press was necessary but not sufficient.
+- A: Evidence that the press mattered at all.
+- B: Only half of the final sentence, and that sentence supports the verdict that the claim overstates the case.
+- C: Evidence that the press wasn't sufficient.
+- D: Evidence that the press wasn't sufficient.
+
+=== mc-004 | MC | 3
+Nutritionist: Many people believe that eating late at night causes weight gain. But studies that track total daily calories find that when people eat has little effect on their weight. Those who eat late tend to gain weight because late-night snacks are often added on top of a full day's meals. So the belief that the timing of meals itself causes weight gain is mistaken.
+? Which one of the following most accurately expresses the main conclusion of the nutritionist's argument?
+A) The timing of meals does not itself cause weight gain.
+B) Many people believe that eating late at night causes weight gain.
+C) Late-night snacks are often eaten in addition to a full day's meals.
+D) People who eat late tend to gain weight.
+E) Studies track people's total daily calories.
+* A
+> The "so" sentence rejects the belief that timing itself causes weight gain. A states that conclusion directly.
+- B: The view under attack.
+- C: Part of the alternative explanation.
+- D: Something the argument explains rather than concludes.
+- E: A description of the evidence.
+
+=== mc-005 | MC | 4
+Architect: The city's new design rules require every downtown building to have a stone facade, supposedly to preserve the area's historic character. But most of downtown's historic buildings are faced with brick. Moreover, stone facades are so expensive that the rule will discourage the renovation of older buildings, which is what really preserves historic character. The rules will thus undermine the very goal they were meant to serve.
+? Which one of the following most accurately expresses the main conclusion of the architect's argument?
+A) Most of downtown's historic buildings are faced with brick.
+B) Stone facades are expensive.
+C) The new design rules will work against preserving downtown's historic character.
+D) Renovating older buildings is what really preserves historic character.
+E) The rules were intended to preserve the area's historic character.
+* C
+> The final sentence pulls the points together: the rules defeat their own purpose.
+- A: Evidence that stone isn't the historic style.
+- B: Evidence about the rule's side effects.
+- D: A premise about what preservation requires.
+- E: Background: the rules' stated purpose.
+
+=== mc-006 | MC | 5
+Economist: Critics contend that raising the national minimum wage will lead businesses to cut jobs. That contention is not borne out by the evidence, so lawmakers should not let it deter them from raising the wage. In the dozen states that raised their minimum wages over the past five years, employment grew at least as fast as in states that did not. Admittedly, a very large increase might cost jobs, but the proposed increase is modest.
+? Which one of the following most accurately expresses the main conclusion of the economist's argument?
+A) The claim that raising the minimum wage leads to job cuts is not supported by the evidence.
+B) Lawmakers should not be deterred from raising the minimum wage by the claim that doing so will lead businesses to cut jobs.
+C) Employment grew as fast in states that raised their minimum wages as in states that did not.
+D) A very large increase in the minimum wage might cost jobs.
+E) The proposed increase in the minimum wage is modest.
+* B
+> The evidence about states supports the claim that critics are wrong, and that in turn supports what lawmakers should do. The recommendation is the end point.
+- A: An intermediate conclusion: it's supported by the state data and supports B.
+- C: The evidence.
+- D: A concession.
+- E: The answer to the concession.
+
+=== mc-007 | MC | 2
+Park ranger: Visitors often feed the ducks at Lake Ainsley, believing they are helping them. In fact, they are not. Bread, the most common food visitors offer, lacks the nutrients ducks need, and ducks that fill up on bread eat less of their natural food. Worse, uneaten bread rots in the water and feeds algae that harm the lake.
+? Which one of the following most accurately expresses the main conclusion of the ranger's argument?
+A) Visitors believe they are helping the ducks.
+B) Bread lacks the nutrients ducks need.
+C) Uneaten bread feeds algae that harm the lake.
+D) Ducks that eat bread eat less of their natural food.
+E) Feeding the ducks at Lake Ainsley does not help them.
+* E
+> "In fact, they are not" is the ranger's point: feeding doesn't help. The rest gives reasons.
+- A: The belief being corrected.
+- B: A reason.
+- C: An additional reason why feeding is harmful.
+- D: A reason.
+
+=== mc-008 | MC | 4
+Some philosophers hold that it is never permissible to lie. Yet consider a person hiding refugees from soldiers who ask whether anyone is in the house. Lying would save innocent lives; telling the truth would cost them. Surely in such a case lying is not merely permissible but required. A rule against lying that admits no exceptions cannot be correct.
+? Which one of the following most accurately expresses the main conclusion of the argument?
+A) Lying to the soldiers would save innocent lives.
+B) In some cases lying is required rather than merely permitted.
+C) Some philosophers hold that it is never permissible to lie.
+D) The view that lying is never permissible is mistaken.
+E) Telling the truth to the soldiers would cost innocent lives.
+* D
+> The example establishes that lying can be required in some cases, which is used to reject the exceptionless rule.
+- A: A detail of the example.
+- B: An intermediate conclusion that supports D.
+- C: The view under attack.
+- E: A detail of the example.
+
+=== mc-009 | MC | 3
+Editorial: The governor claims that the new highway will reduce commute times for most residents. This claim is doubtful. The highway will serve only the northern suburbs, where fewer than a third of the state's commuters live, and experience elsewhere shows that new highways tend to fill with new traffic within a few years.
+? Which one of the following most accurately expresses the main conclusion of the editorial?
+A) It is doubtful that the new highway will reduce commute times for most residents.
+B) The highway will serve only the northern suburbs.
+C) Fewer than a third of the state's commuters live in the northern suburbs.
+D) New highways tend to fill with new traffic within a few years.
+E) The governor supports building the new highway.
+* A
+> "This claim is doubtful" is the editorial's verdict on the governor's claim; the rest explains why.
+- B: Evidence.
+- C: Evidence.
+- D: Evidence.
+- E: Not stated; the editorial disputes a claim about the highway's effects.
+
+=== mc-010 | MC | 3
+Columnist: Some argue that since electric cars produce no tailpipe emissions, switching to them will eliminate the pollution caused by driving. That would be true only if the electricity used to charge them came from clean sources. In our region, most electricity is generated by burning coal. So, here at least, switching to electric cars will not eliminate the pollution caused by driving, though it may reduce it.
+? Which one of the following most accurately expresses the main conclusion of the columnist's argument?
+A) Electric cars produce no tailpipe emissions.
+B) Switching to electric cars would eliminate driving pollution only if the electricity used to charge them came from clean sources.
+C) In the columnist's region, switching to electric cars will not eliminate the pollution caused by driving.
+D) Most electricity in the columnist's region is generated by burning coal.
+E) Switching to electric cars may reduce the pollution caused by driving.
+* C
+> The "so" sentence states the conclusion; its final clause is a qualification, not the main point.
+- A: The opponents' premise.
+- B: The condition the columnist uses as a premise.
+- D: A premise.
+- E: A concession attached to the conclusion.
+
+=== rl-001 | RL | 1
+Dietitian: Fruit juice is often marketed as a healthy drink, but it should be treated more like soda than like fruit. Juice contains nearly as much sugar per glass as soda does, and juicing removes most of the fiber that makes whole fruit filling.
+? The claim that juice contains nearly as much sugar per glass as soda does plays which one of the following roles in the dietitian's argument?
+A) It is offered as support for the argument's main conclusion.
+B) It is the argument's main conclusion.
+C) It is a view that the argument sets out to refute.
+D) It is a concession to those who would reject the argument's conclusion.
+E) It is a conclusion that the argument uses to support a further conclusion.
+* A
+> The conclusion is that juice should be treated like soda. The sugar comparison is one of two reasons given.
+- B: The conclusion is about how juice should be treated.
+- C: The dietitian asserts it.
+- D: It supports the dietitian rather than conceding anything.
+- E: Nothing supports it within the argument.
+
+=== rl-002 | RL | 3 | NUM
+Some economists claim that the recent rise in housing prices is a bubble that will soon burst. But a bubble occurs when prices rise far beyond what buyers can afford, and in our region the ratio of home prices to household income is no higher than it was twenty years ago. So the rise in prices is unlikely to be a bubble.
+? The claim that the recent rise in housing prices is a bubble that will soon burst plays which one of the following roles in the argument?
+A) It is the argument's main conclusion.
+B) It is a premise offered in support of the main conclusion.
+C) It is a position that the argument opposes.
+D) It is a general principle used to evaluate the economists' claim.
+E) It is a prediction that the argument accepts but qualifies.
+* C
+> The argument's conclusion is that the rise is unlikely to be a bubble, which rejects this claim.
+- A: The conclusion is the opposite.
+- B: It's what the premises argue against.
+- D: The principle is the definition of a bubble.
+- E: The argument rejects the claim rather than qualifying it.
+
+=== rl-003 | RL | 4 | PLAN
+Ecologist: Removing the dam on the Talbot River would let salmon return to their historic spawning grounds. Some argue that the dam must stay because it provides electricity. But the dam supplies less than 1 percent of the region's power, and that amount could easily be replaced by the wind farm now being built. So the dam's electricity is not a good reason to keep it. Since removing the dam would restore the salmon run, the dam should be removed.
+? The claim that the dam's electricity is not a good reason to keep it plays which one of the following roles in the ecologist's argument?
+A) It is the main conclusion of the argument.
+B) It is a premise for which the argument offers no support.
+C) It is the view of the ecologist's opponents.
+D) It is used to explain why the salmon run declined.
+E) It is a subsidiary conclusion that answers an objection to the argument's main conclusion.
+* E
+> The power figures support this claim, which disposes of the opponents' objection and clears the way for the main conclusion that the dam should be removed.
+- A: The main conclusion is that the dam should be removed.
+- B: It's supported by the facts about power supply.
+- C: The opponents hold the opposite.
+- D: The decline of the salmon isn't explained by it.
+
+=== rl-004 | RL | 3
+Many people assume that the number of species on Earth is declining. That assumption is correct, but the rate of decline is often exaggerated. Popular estimates are based on a few well-studied regions with unusually high rates of habitat loss, and careful surveys of less-studied regions show much lower rates of extinction.
+? The statement that the number of species on Earth is declining plays which one of the following roles in the argument?
+A) It is the argument's main conclusion.
+B) It is a claim that the author accepts while disputing a related claim.
+C) It is a claim that the argument is designed to refute.
+D) It is evidence offered for the claim that the rate of decline is exaggerated.
+E) It is a conclusion drawn from careful surveys of less-studied regions.
+* B
+> The author grants that species are declining, then argues that the rate of decline is overstated.
+- A: The main point is about the rate.
+- C: The author accepts it.
+- D: That species are declining doesn't show that the rate is overstated.
+- E: The surveys concern rates, not whether decline is happening.
+
+=== rl-005 | RL | 4
+Literary critic: The novelist Marta Ilves is often described as a writer of light comedies. This reputation is undeserved. Her novels are indeed funny, but beneath the humor they examine grief, betrayal and the loneliness of old age with unusual depth. Readers who stop at the jokes miss what makes her work lasting.
+? The claim that Ilves's novels are indeed funny plays which one of the following roles in the critic's argument?
+A) It is the main conclusion of the argument.
+B) It is offered as evidence that Ilves's reputation is deserved.
+C) It is the critic's reason for thinking that readers miss the point of Ilves's work.
+D) It acknowledges a feature of Ilves's work that fits the reputation the critic disputes.
+E) It is a claim that the critic sets out to refute.
+* D
+> The critic grants that the novels are funny, the basis of the "light comedies" label, before arguing that the label misses their depth.
+- A: The conclusion is that the reputation is undeserved.
+- B: The critic concludes the reputation is undeserved.
+- C: Readers miss the depth beneath the humor; the humor itself isn't the reason.
+- E: The critic agrees the novels are funny.
+
+=== rl-006 | RL | 3 | PLAN
+City manager: We should not install parking meters on Elm Street. Meters would discourage shoppers from visiting Elm Street's stores, and those stores are already struggling. Furthermore, the revenue from meters would be small, since Elm Street has only forty parking spaces.
+? The claim that Elm Street's stores are already struggling plays which one of the following roles in the city manager's argument?
+A) It is the main conclusion.
+B) It is a claim that the city manager argues against.
+C) It is offered to show why discouraging shoppers would be especially harmful.
+D) It is an intermediate conclusion supported by the claim about revenue.
+E) It is used to show that parking meters would produce little revenue.
+* C
+> Discouraging shoppers is bad; doing so to stores that are already struggling is worse. The claim strengthens that reason.
+- A: The conclusion is about the meters.
+- B: The manager asserts it.
+- D: The revenue point is a separate reason.
+- E: Revenue is explained by the number of spaces.
+
+=== rl-007 | RL | 4
+Biologist: Animals that cannot regulate their body temperature internally must rely on their surroundings to keep warm. The marine iguana is such an animal, so it must bask in the sun after feeding in cold ocean water. This explains why marine iguanas feed only in the middle of the day: feeding at other times would leave them chilled, with no sun to warm them.
+? The claim that the marine iguana must bask in the sun after feeding in cold ocean water plays which one of the following roles in the biologist's reasoning?
+A) It is a conclusion drawn from the first two claims and is then used to explain an observed behavior.
+B) It is the main conclusion and is supported by the claim about when marine iguanas feed.
+C) It is a premise for which no support is offered.
+D) It is a hypothesis that the biologist rejects.
+E) It is an example offered to illustrate a general principle that the argument concludes.
+* A
+> It follows from the general rule plus the fact that iguanas fall under it ("so"), and it then explains the midday feeding.
+- B: It explains the feeding time rather than being supported by it.
+- C: The word "so" marks it as supported.
+- D: The biologist accepts it.
+- E: The general principle is a premise, not a conclusion.
+
+=== rl-008 | RL | 3 | SRC
+Consumer advocate: Bottled water companies claim their products are safer than tap water. But tap water in this country is tested more often than bottled water and is held to stricter standards. Indeed, about a quarter of bottled water is simply tap water that has been bottled. There is no reason, then, to pay a premium for bottled water on safety grounds.
+? The claim that about a quarter of bottled water is simply tap water that has been bottled functions in the argument as
+A) the main conclusion
+B) a claim that the advocate argues against
+C) a concession that weakens the advocate's position
+D) an explanation of why tap water is held to stricter standards
+E) additional support for the conclusion that safety does not justify paying more for bottled water
+* E
+> "Indeed" adds a further reason: much bottled water is the very tap water it's supposed to be safer than.
+- A: The conclusion is about paying a premium.
+- B: The advocate asserts it.
+- C: It helps the advocate.
+- D: It doesn't explain the standards.
+
+=== rl-009 | RL | 4
+Philosopher: It is sometimes argued that because we cannot be certain that any of our beliefs are true, we have no knowledge at all. But this argument assumes that knowledge requires certainty. If it did, no one could know even that they are reading these words, which is absurd. So knowledge does not require certainty, and the argument fails.
+? The claim that no one could know even that they are reading these words plays which one of the following roles in the philosopher's argument?
+A) It is the main conclusion of the argument.
+B) It is the premise of the argument that the philosopher attacks.
+C) It is a claim that the philosopher accepts as true.
+D) It is a consequence that the philosopher says would follow from a view, offered to show that the view is false.
+E) It is an example of a belief that can be held with certainty.
+* D
+> If knowledge required certainty, this absurd result would follow, so the philosopher rejects the requirement.
+- A: The conclusion is that knowledge doesn't require certainty and the argument fails.
+- B: The attacked argument's premise is that we can't be certain.
+- C: The philosopher calls it absurd.
+- E: The point is that we know it without certainty.
+
+=== rl-010 | RL | 1
+Coach: Our team should practice in the mornings this season. Most of our players say they feel more alert in the morning, and the field is free then, whereas in the afternoons we share it with two other teams.
+? The claim that the field is free in the mornings plays which one of the following roles in the coach's argument?
+A) It is the main conclusion.
+B) It is one of the reasons offered for the main conclusion.
+C) It is a claim that the coach argues is false.
+D) It is a conclusion supported by the claim that players feel more alert in the morning.
+E) It is a concession to an opposing view.
+* B
+> It's the second of two reasons to practice in the mornings.
+- A: The conclusion is to practice in the mornings.
+- C: The coach asserts it.
+- D: The two reasons are independent.
+- E: It favors the coach's view.
+
+=== mr-001 | MR | 2 | ANA
+Daria: The new parking garage downtown has failed. It's half empty most days.
+Felix: It's only been open a month. The garage at the train station was half empty its first month too, and now it's full every day.
+? Felix responds to Daria by
+A) questioning the accuracy of Daria's evidence
+B) suggesting by means of a parallel case that Daria's conclusion is premature
+C) offering a different standard for evaluating parking garages
+D) arguing that the garage's success should be judged by its profits
+E) conceding Daria's conclusion but disputing her evidence
+* B
+> Felix accepts that the garage is half empty but points to another garage that started the same way and succeeded, so it's too soon to call this one a failure.
+- A: He accepts her evidence.
+- C: He uses the same standard, usage, over a longer period.
+- D: Profits aren't mentioned.
+- E: He disputes her conclusion, not her evidence.
+
+=== mr-002 | MR | 3 | ANA
+Some critics say the new museum's design is too modern for its historic neighborhood. But every building in the neighborhood was considered modern when it was built: the Gothic church, the Beaux-Arts bank, even the Victorian row houses. So the museum's modernity is no reason to think it doesn't belong there.
+? The argument proceeds by
+A) showing that the critics have misdescribed the museum's design
+B) appealing to the authority of architectural experts
+C) questioning the critics' motives
+D) arguing that historic buildings are less important than new ones
+E) pointing out that buildings now regarded as fitting the neighborhood were once open to the same objection
+* E
+> Every building now considered part of the neighborhood's character was once new and modern. If modernity didn't disqualify them, it shouldn't disqualify the museum.
+- A: The argument grants the design is modern.
+- B: No experts are cited.
+- C: Motives aren't discussed.
+- D: The argument values the historic buildings.
+
+=== mr-003 | MR | 4 | SRC
+Scientist: Some have argued that the fossil shows the earliest known feathers, since the impressions along its arms resemble feathers. But similar impressions are made by the collagen fibers that support skin, and the fossil shows no sign of the branching structure that true feathers have. Until such structure is found, the claim that these are feathers is premature.
+? The scientist's argument proceeds by
+A) rejecting a claim on the grounds that those who make it are biased
+B) showing that a claim, if accepted, would lead to a contradiction
+C) offering an alternative explanation of the evidence and noting the absence of evidence that would favor the original explanation
+D) arguing that because a claim has not been proven, it must be false
+E) appealing to the views of other scientists
+* C
+> Collagen could explain the impressions, and the telltale feather structure is missing, so the feather claim is premature.
+- A: No bias is alleged.
+- B: No contradiction is shown.
+- D: The scientist calls the claim premature, not false.
+- E: No other scientists' views are cited in support.
+
+=== mr-004 | MR | 3 | ANA
+Rhea: Our town should ban gas-powered leaf blowers. They're loud, and they pollute the air.
+Tomas: Then we should ban gas lawn mowers too, since they're just as loud and pollute just as much. But no one here would support banning lawn mowers.
+? Tomas responds to Rhea's argument by
+A) suggesting that her reasons, if accepted, would also support a conclusion that she would probably reject
+B) disputing the evidence that leaf blowers are loud
+C) offering evidence that leaf blowers pollute less than lawn mowers
+D) arguing that leaf blowers are necessary for keeping the town clean
+E) questioning whether a ban could be enforced
+* A
+> Tomas applies Rhea's reasons to lawn mowers, reaching a conclusion no one accepts, to suggest her reasoning proves too much.
+- B: He grants they're loud.
+- C: He says they pollute just as much.
+- D: He doesn't defend leaf blowers' usefulness.
+- E: Enforcement isn't raised.
+
+=== mr-005 | MR | 4 | CAU
+Researcher: It is widely believed that people who live near the sea are healthier because they swim more. But in our study, coastal residents who never swim were just as healthy as those who swim often. Something about coastal life other than swimming must account for the difference.
+? The researcher's argument proceeds by
+A) disputing that coastal residents are healthier than others
+B) arguing that swimming has no health benefits
+C) generalizing from a single coastal town to all coastal areas
+D) presenting evidence that a proposed cause is absent in cases where the effect is still present
+E) showing that the widely held belief is held mainly by coastal residents
+* D
+> Non-swimmers on the coast are just as healthy, so swimming can't be what explains coastal health.
+- A: The researcher accepts that coastal residents are healthier.
+- B: The claim is only that swimming doesn't explain the difference.
+- C: The study isn't described as a single town.
+- E: Who holds the belief isn't discussed.
+
+=== mr-006 | MR | 4 | ANA
+Ethicist: Some argue that eating meat is wrong because animals can suffer. But plants respond to damage too: they release chemicals and alter their growth. If responding to damage were enough to make eating something wrong, we could eat nothing at all. So the argument against eating meat fails.
+? The ethicist's reasoning is best described as
+A) showing that the opponents' premises are false
+B) appealing to the common practice of most people
+C) offering a counterexample to a general claim made by the opponents
+D) arguing that plants can suffer just as animals can
+E) arguing that the opponents' reasoning, applied consistently to anything that responds to damage, would have an absurd consequence
+* E
+> The ethicist extends the opponents' criterion to plants and shows it would forbid eating anything. (Whether "responding to damage" is the same as suffering is the weak point.)
+- A: The ethicist doesn't deny that animals suffer.
+- B: Common practice isn't invoked.
+- C: The move is reducing a criterion to absurdity, not citing a case where a general claim fails.
+- D: The ethicist says plants respond to damage, not that they suffer.
+
+=== mr-007 | MR | 2 | SRC
+Maya: You shouldn't trust Dr. Lin's study of the new allergy drug. She received funding from the drug's manufacturer.
+Omar: The study was reviewed by independent scientists, and its results have been confirmed by two research teams with no ties to the manufacturer.
+? Omar responds to Maya by
+A) questioning Maya's motives for doubting the study
+B) offering evidence that the study's results do not depend on Dr. Lin's possible bias
+C) arguing that funding from manufacturers never biases research
+D) conceding that the study is unreliable
+E) questioning whether Dr. Lin received the funding
+* B
+> Independent review and confirmation by unconnected teams suggest the results hold whatever Lin's ties.
+- A: Omar doesn't discuss Maya's motives.
+- C: He makes no general claim about funding.
+- D: He defends the study.
+- E: He doesn't dispute the funding.
+
+=== mr-008 | MR | 3 | PLAN
+Planner: If we build the new school on the east side, students on the west side will face long bus rides. If we build it on the west side, east-side students will. If we build it in the center of town, the cost of land will exceed our budget. Since the school must be built somewhere, we must either raise the budget or accept long bus rides for some students.
+? The planner's argument proceeds by
+A) rejecting a proposal on the grounds that its costs outweigh its benefits
+B) relying on the opinions of residents
+C) considering a set of options and drawing a conclusion about what any choice among them will require
+D) arguing that a problem has no solution
+E) inferring a general rule from a series of examples
+* C
+> Each site carries a cost, so whatever the choice, the city must accept one of those costs.
+- A: No single proposal is rejected.
+- B: No opinions are cited.
+- D: The planner identifies what any solution will cost.
+- E: No general rule is drawn.
+
+=== pi-001 | PI | 2 | PLAN
+Jana: Our city should add more bike lanes. More people would cycle to work, which would reduce traffic.
+Victor: Bike lanes wouldn't reduce traffic. Most of our commuters live too far from work to cycle.
+? Jana and Victor disagree over whether
+A) more people should cycle to work
+B) the city has too few bike lanes
+C) most commuters live too far from work to cycle
+D) traffic in the city is a problem
+E) adding bike lanes would reduce traffic
+* E
+> Jana says the lanes would reduce traffic; Victor says they wouldn't.
+- A: Victor doesn't say whether more people should cycle.
+- B: Victor doesn't address how many lanes there are.
+- C: Jana says nothing about commuting distances.
+- D: Both seem to treat traffic as a problem.
+
+=== pi-002 | PI | 3 | CAU
+Marisol: The restaurant's new menu is a success. Sales have risen 20 percent since it was introduced.
+Devon: Sales have risen, but that's because a new office building opened next door. The menu itself has drawn plenty of complaints.
+? The dialogue provides the most support for the claim that Marisol and Devon disagree over whether
+A) the new menu is responsible for the rise in sales
+B) sales have risen since the new menu was introduced
+C) a new office building opened next door
+D) customers have complained about the new menu
+E) the restaurant should change its menu again
+* A
+> Marisol credits the menu for the higher sales; Devon credits the office building.
+- B: They agree sales rose.
+- C: Marisol doesn't address it.
+- D: Marisol doesn't address it.
+- E: Neither says so.
+
+=== pi-003 | PI | 3
+Professor Haas: Students should be allowed to use calculators on the math exam. In the real world, no one does long division by hand.
+Professor Ngata: The exam tests whether students understand arithmetic, not whether they can solve practical problems. A student who relies on a calculator can't show that understanding. So calculators should not be allowed.
+? Haas and Ngata disagree over whether
+A) people in the real world do long division by hand
+B) the exam tests students' understanding of arithmetic
+C) students should be permitted to use calculators on the math exam
+D) understanding arithmetic is important
+E) calculators make math exams easier
+* C
+> Haas says calculators should be allowed; Ngata says they shouldn't.
+- A: Ngata doesn't dispute it.
+- B: Haas doesn't address what the exam tests.
+- D: Neither denies it.
+- E: Neither discusses difficulty.
+
+=== pi-004 | PI | 2 | SRC
+Lucia: The documentary about the coal miners' strike is biased. It interviews dozens of miners but only one company official.
+Peter: It isn't biased. The company refused to make any other officials available, and the film says so. The filmmakers did what they could.
+? Lucia and Peter disagree over whether
+A) the documentary interviews only one company official
+B) the company refused to make other officials available
+C) documentaries should always interview both sides of a dispute
+D) the documentary is biased
+E) the filmmakers sympathized with the miners
+* D
+> Lucia says it's biased; Peter says it isn't.
+- A: They agree on this.
+- B: Lucia doesn't address it.
+- C: Neither states this as a general rule.
+- E: Neither discusses sympathy.
+
+=== pi-005 | PI | 5 | CAU
+Anika: The town's new recycling program is working. The amount of trash sent to the landfill has dropped by a third since it began.
+Bruno: That amount has dropped, but mostly because the town's largest factory closed. Still, the program is worth keeping: residents are recycling more than they used to.
+? Anika and Bruno disagree over whether
+A) the recycling program should be continued
+B) the recycling program is mainly responsible for the drop in the amount of trash sent to the landfill
+C) residents are recycling more than they used to
+D) the town's largest factory closed
+E) the amount of trash sent to the landfill has dropped
+* B
+> Anika cites the drop as proof the program works; Bruno attributes most of it to the factory closing. They agree on almost everything else.
+- A: Both support keeping it.
+- C: Anika doesn't address it.
+- D: Anika doesn't address it.
+- E: Both agree it dropped.
+
+=== pi-006 | PI | 3 | VAL
+Hector: Children shouldn't be given smartphones before age thirteen. The devices distract them from schoolwork and expose them to harmful content.
+Ines: Smartphones can distract children, but parental controls can block harmful content and limit use during school hours. With such controls, there's no reason to deny children smartphones.
+? Hector and Ines disagree over whether
+A) children under thirteen should be given smartphones
+B) smartphones can distract children
+C) parental controls can block harmful content
+D) children should do their schoolwork
+E) smartphones are harmful to adults
+* A
+> Hector says no smartphones before thirteen; Ines says, with controls, there's no reason to withhold them.
+- B: They agree.
+- C: Hector doesn't address controls.
+- D: Neither disputes it.
+- E: Neither discusses adults.
+
+=== pi-007 | PI | 3 | PLAN
+Carla: The new law requiring all cyclists to wear helmets will save lives. Helmets greatly reduce the risk of death in a crash.
+Doug: Helmets do reduce that risk. But in cities that passed such laws, many people stopped cycling, and with fewer cyclists on the road, drivers became less careful around those who remained. Deaths per cyclist actually rose.
+? Carla and Doug disagree over whether
+A) helmets reduce the risk of death in a crash
+B) many people stopped cycling in other cities
+C) drivers should be more careful around cyclists
+D) cycling is good exercise
+E) requiring all cyclists to wear helmets will save lives
+* E
+> Carla predicts the law will save lives; Doug's evidence suggests it won't.
+- A: Doug agrees.
+- B: Carla doesn't address it.
+- C: Neither makes this claim.
+- D: Not discussed.
+
+=== pi-008 | PI | 4 | CAU
+Rafael: Since the city began posting restaurant inspection grades in restaurant windows, the number of restaurants with serious violations has fallen. Posting the grades has made restaurants safer.
+Sun-hee: The number has fallen because inspectors now visit each restaurant twice a year instead of once. Posting the grades had nothing to do with it.
+? The dialogue most strongly supports the claim that Rafael and Sun-hee disagree over whether
+A) the number of restaurants with serious violations has fallen
+B) inspectors now visit restaurants twice a year
+C) posting inspection grades contributed to the decline in serious violations
+D) restaurants should be inspected more often
+E) customers pay attention to inspection grades
+* C
+> Rafael credits the grades; Sun-hee says they had nothing to do with it.
+- A: Both agree.
+- B: Rafael doesn't address it.
+- D: Neither says so.
+- E: Neither discusses it.
+
+=== pi-009 | PI | 4 | VAL
+Ella: The Hargrove Prize should go to the novel most likely to be read a century from now. That's the only true measure of literary achievement.
+Tariq: No one can know what will be read in a century. The prize should go to the year's best novel, judged by the standards we have now. Of course, the novel I'd choose by today's standards may well be read in a century too.
+? Ella and Tariq disagree over whether
+A) the novel Tariq would choose will be read a century from now
+B) literary achievement can be measured
+C) the Hargrove Prize should be awarded every year
+D) the Hargrove Prize should be awarded on the basis of how likely a novel is to be read a century from now
+E) some novels will still be read a century from now
+* D
+> Ella wants the prize based on future readership; Tariq rejects that basis because it can't be known.
+- A: Ella doesn't address Tariq's choice.
+- B: Both think the prize can be judged by some standard.
+- C: Neither discusses frequency.
+- E: Neither denies it; Tariq allows his choice might be.

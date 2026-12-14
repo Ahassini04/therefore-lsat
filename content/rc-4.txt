@@ -1,0 +1,106 @@
+### rc04 | Social science | Defaults and retirement saving
+Economists long assumed that it would make little difference whether employees had to sign up for a workplace retirement plan or were enrolled automatically unless they declined. A rational employee, the reasoning went, would weigh the benefits of saving against its costs and choose accordingly; the few minutes needed to fill out a form, or to decline, were trivial next to decades of accumulated savings.
+
+Studies of companies that switched from requiring employees to opt in to enrolling them automatically overturned this assumption. Participation among newly hired employees rose dramatically, in some cases from well under half to the great majority. Researchers have offered several explanations: people put off decisions that offer no immediate reward; many find investment choices bewildering and avoid making them; and some take the default as an implicit recommendation from an employer who presumably knows something about retirement planning.
+
+The same studies revealed a less celebrated effect. Many automatically enrolled employees remained for years at the default contribution rate and in the default investment fund, even when that rate was lower than the one most employees had chosen under the old system. Some employees who, under opt-in, would have signed up and saved at a higher rate instead drifted along at the low default. The default did not simply help people do what they already wanted to do; it shaped what they did, and not always for the better.
+
+Advocates of using defaults as "nudges" argue that since every plan must have some default (even requiring employees to opt in is a default of not saving), policymakers might as well choose one that serves most people while leaving everyone free to choose otherwise. Critics answer that the power of defaults is exactly why choosing one is not a modest act: whoever sets the default largely determines the outcome for everyone who does not actively choose, and those people are not a random sample but disproportionately the busy, the confused and the poorly informed. Some critics favor "active choice," which requires every employee to state a preference before starting work. That approach avoids imposing a default, but at the price of burdening people who would rather not decide and of forcing hurried choices from people with no basis for making them. The real question raised by this research, then, is not whether institutions should influence the choices people make, since they cannot avoid doing so, but how they can take responsibility for an influence they cannot escape.
+
+=== rc04-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Automatic enrollment has been an unqualified success in increasing retirement saving.
+B) Economists were wrong to assume that employees behave rationally in every respect.
+C) Because defaults powerfully shape saving, in harmful as well as helpful ways, choosing a default is a consequential act for which institutions must take responsibility.
+D) Active choice is the best alternative to automatic enrollment.
+E) Employees who do not actively choose a retirement plan are poorly informed.
+* C
+> The passage shows that defaults raise participation but also hold some savers down, and ends by asking how institutions can take responsibility for an influence they can't avoid.
+- A: The third paragraph describes a cost.
+- B: Too broad; the passage concerns defaults specifically.
+- D: The author lists the costs of active choice and doesn't endorse it.
+- E: The critics say such people are disproportionately poorly informed, not that all are.
+
+=== rc04-2 | RD | 1
+? According to the passage, many automatically enrolled employees
+A) withdrew from the plan within a year
+B) remained at the default contribution rate for years
+C) chose contribution rates higher than the default
+D) complained that the default rate was too high
+E) switched to riskier investment funds
+* B
+> The third paragraph says many stayed at the default rate and in the default fund for years.
+- A: Not stated.
+- C: The passage describes the opposite tendency.
+- D: Not stated.
+- E: They stayed in the default fund.
+
+=== rc04-3 | RI | 2
+? It can be inferred that the economists described in the first paragraph would have expected a switch to automatic enrollment to
+A) have little effect on how many employees participate
+B) greatly increase participation among new employees
+C) reduce the average contribution rate
+D) lead employees to choose riskier investments
+E) increase employees' trust in their employers
+* A
+> They thought the enrollment method would make little difference because rational employees would choose the same either way.
+- B: This is what actually happened, against their expectation.
+- C: They expected no change.
+- D: Not suggested.
+- E: Not suggested.
+
+=== rc04-4 | RF | 3
+? The author's discussion of "active choice" in the last paragraph serves primarily to
+A) recommend it as the solution to the problem the passage identifies
+B) show that the critics of nudges contradict themselves
+C) explain why participation rose under automatic enrollment
+D) argue that employees should not be allowed to decline enrollment
+E) present an alternative that avoids imposing a default but carries costs of its own
+* E
+> Active choice escapes the problem of defaults but burdens those who'd rather not decide and forces hurried choices.
+- A: The author lists its costs and doesn't endorse it.
+- B: No contradiction is alleged.
+- C: Participation is explained in the second paragraph.
+- D: Nothing suggests removing the option to decline.
+
+=== rc04-5 | RA | 4
+? The author's attitude toward the advocates of nudges is best described as
+A) dismissive of their claim that some default is unavoidable
+B) fully persuaded that their approach serves everyone
+C) convinced that they underestimate how rational employees are
+D) in agreement that some default is unavoidable but wary of treating the choice of a default as a modest one
+E) hostile to any attempt by institutions to influence choices
+* D
+> The author accepts that influence is unavoidable (last sentence) but stresses that defaults decide outcomes for those least equipped to choose.
+- A: The author accepts that some influence can't be avoided.
+- B: The third paragraph shows that defaults don't serve everyone.
+- C: The research suggests employees are less coolly rational than once assumed.
+- E: The author says influence can't be avoided.
+
+=== rc04-6 | RS | 4
+? Which one of the following, if true, would most strengthen the critics' position as described in the last paragraph?
+A) Employees who actively choose their contribution rates report greater satisfaction with their plans.
+B) Most employees who remain at a default contribution rate say they intend to review it soon.
+C) Employees who remained at their plans' defaults were disproportionately those with the least financial knowledge, and many of them would have chosen differently with good advice.
+D) Companies that adopted automatic enrollment saw no change in employee turnover.
+E) The default investment funds in most plans charge low fees.
+* C
+> The critics argue that defaults decide outcomes mainly for people poorly placed to choose. C confirms both parts of that claim.
+- A: Satisfaction with active choice doesn't show who is governed by defaults.
+- B: Plans to review suggest defaults may matter less.
+- D: Turnover is irrelevant.
+- E: Low fees make defaults look better.
+
+=== rc04-7 | RN | 4
+? Which one of the following is most analogous to the "less celebrated effect" described in the third paragraph?
+A) A city that switches to opt-out organ donation sees registrations rise sharply.
+B) A cafeteria that serves a standard portion finds that diners who would have taken larger or smaller helpings now eat the standard one.
+C) A school that requires every student to choose a foreign language finds that most choose Spanish.
+D) A store that offers a discount to customers who sign up for its newsletter sees sign-ups increase.
+E) A theater that sells tickets online finds that more customers buy in advance.
+* B
+> The effect is that a default level pulls people toward it, including people who would otherwise have done more. A standard portion works the same way.
+- A: This parallels the celebrated effect, higher participation.
+- C: A required choice with no default is "active choice."
+- D: An incentive, not a default.
+- E: Convenience, not a default level.

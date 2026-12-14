@@ -1,0 +1,106 @@
+### rc06 | Science | The origin of the Moon
+For most of the twentieth century, the origin of the Moon was an embarrassment to planetary science, because each of the leading hypotheses faced a serious objection. If the Moon had been captured by Earth's gravity as it passed by, it would have had to shed an implausible amount of energy at exactly the right moment. If it had split off from a rapidly spinning Earth, the early Earth would have had to spin faster than any plausible process could explain. And if it had formed alongside Earth from the same cloud of material, it should have had a large iron core like Earth's, yet the Moon is unusually poor in iron.
+
+By the late 1980s, most researchers had come to favor a different account: early in the solar system's history, a body roughly the size of Mars struck the young Earth a glancing blow, throwing vast quantities of material into orbit, where it collected to form the Moon. The hypothesis explained a great deal. Because the ejected material would have come mostly from the rocky outer layers of the colliding bodies, the Moon's small iron core was to be expected. The energy of the impact accounted for evidence from lunar samples that the Moon's surface was once a sea of molten rock. And computer models showed that such a collision could leave Earth and Moon with the combined spin and orbital motion they have today.
+
+The hypothesis soon faced a difficulty of its own. Bodies that formed in different regions of the early solar system carry distinctive chemical signatures, most clearly in the proportions of the different isotopes of oxygen; rocks from Mars and most meteorites differ measurably from Earth's. Simulations of the impact predicted that most of the Moon's material should have come from the impactor rather than from Earth, so unless the impactor happened to share Earth's signature, the Moon should differ from Earth as Mars does. Yet precise measurements of lunar samples found the Moon's isotopes nearly identical to Earth's, not only for oxygen but for several other elements.
+
+Researchers have responded in several ways. Some propose that the impactor formed close to Earth and so shared its composition, though this seems to require a coincidence. Others have modeled more violent collisions in which the material of both bodies was thoroughly mixed, even vaporized into a spinning cloud from which Earth and Moon both condensed, so that the two would inevitably end up alike. Still others suggest that the Moon was assembled from debris thrown off by a series of smaller impacts. That the giant-impact idea has survived these revisions is a mark of its explanatory power: the core claim, that the Moon was born of a collision, remains far better supported than any rival. But each revision was devised largely to accommodate a single troublesome finding, and until one of them makes a new prediction that is then confirmed, the details of the Moon's origin are better regarded as open than as settled.
+
+=== rc06-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) The giant-impact hypothesis has been refuted by measurements of lunar isotopes.
+B) The Moon formed from debris produced by a series of smaller impacts rather than a single collision.
+C) Hypotheses that require coincidences should be rejected.
+D) The idea that the Moon formed from a collision remains well supported, but the isotopic match between Earth and Moon has prompted revisions whose details remain unsettled.
+E) Planetary scientists could not explain the Moon's origin until the late 1980s.
+* D
+> The passage tells how the impact idea won out, describes the isotope problem, and concludes that the core claim survives while the details stay open.
+- A: The author says the core claim remains far better supported than any rival.
+- B: This is one of several responses, and the author endorses none.
+- C: The author notes a coincidence but doesn't state this rule.
+- E: True as history, but not the main point.
+
+=== rc06-2 | RD | 1
+? According to the passage, which one of the following was an objection to the hypothesis that the Moon formed alongside Earth from the same material?
+A) The Moon is unusually poor in iron.
+B) The Moon's surface was once molten.
+C) The Moon's isotopes match Earth's.
+D) Earth would have had to spin too fast.
+E) The Moon would have had to shed a great deal of energy.
+* A
+> A Moon formed alongside Earth should have had a large iron core like Earth's.
+- B: Evidence for the impact hypothesis.
+- C: A problem for the impact hypothesis.
+- D: The objection to the splitting-off hypothesis.
+- E: The objection to the capture hypothesis.
+
+=== rc06-3 | RI | 3
+? It can be inferred from the passage that if the impactor had formed in a region of the solar system far from Earth, then according to the simulations of the original impact scenario, the Moon's isotopes would be expected to
+A) match Earth's exactly
+B) differ measurably from Earth's
+C) match those of Mars
+D) show that the Moon was never molten
+E) be impossible to measure
+* B
+> Most of the Moon would come from the impactor, which would carry its own region's signature.
+- A: That's the surprising result the scenario can't easily explain.
+- C: Mars is only an example of a body with a different signature.
+- D: Isotopes don't bear on whether the Moon was molten.
+- E: Nothing suggests this.
+
+=== rc06-4 | RF | 3
+? The author mentions rocks from Mars and most meteorites primarily in order to
+A) suggest that the impactor came from Mars
+B) explain why the Moon is poor in iron
+C) cast doubt on measurements of lunar samples
+D) support the capture hypothesis
+E) show that bodies formed in different regions of the solar system have different isotopic signatures
+* E
+> They illustrate the general fact that makes the Earth-Moon match surprising.
+- A: The impactor is described only as Mars-sized.
+- B: Iron is discussed elsewhere.
+- C: The measurements aren't questioned.
+- D: Capture was rejected in the first paragraph.
+
+=== rc06-5 | RA | 3
+? The author's attitude toward the revised versions of the giant-impact hypothesis is best described as
+A) dismissive, because each one requires a coincidence
+B) enthusiastic, because they have settled the question
+C) cautiously open: they show the hypothesis's resilience, but none has yet been confirmed by a successful new prediction
+D) indifferent, because the core claim does not depend on them
+E) hostile, because they were devised to accommodate a single finding
+* C
+> The author calls their survival a mark of explanatory power but says the details remain open until a revision makes a confirmed prediction.
+- A: Only the first response is said to seem to require a coincidence.
+- B: The author says the details are not settled.
+- D: The author cares about them enough to assess them.
+- E: The author notes this as a reason for caution, not hostility.
+
+=== rc06-6 | RS | 4
+? Which one of the following, if true, would most weaken the first of the responses described in the last paragraph?
+A) Computer models show that a violent collision could vaporize both bodies.
+B) Rocks believed to come from bodies that formed near Earth's orbit have isotopic signatures noticeably different from Earth's.
+C) The Moon's iron core is even smaller than earlier estimates suggested.
+D) Several moons of other planets appear to have been captured.
+E) Lunar samples show that the Moon's surface cooled slowly.
+* B
+> The first response assumes that a body formed near Earth would share its signature. If such bodies differ, the response loses its footing.
+- A: This supports the second response, not the first.
+- C: Iron doesn't bear on the isotope question.
+- D: Capture elsewhere doesn't affect this response.
+- E: Cooling rates don't bear on composition.
+
+=== rc06-7 | RO | 3
+? Which one of the following most accurately describes the organization of the passage?
+A) A long-standing problem is described; a solution and its support are presented; a difficulty for that solution is explained; and responses to the difficulty are surveyed and assessed.
+B) Three hypotheses are presented and evaluated, and the author concludes that all three are false.
+C) A hypothesis is presented, and evidence is offered that conclusively confirms it.
+D) A historical controversy is described, and the author explains why it was never resolved.
+E) Two rival hypotheses are compared, and the author endorses the older one.
+* A
+> The four paragraphs follow exactly this sequence.
+- B: The old hypotheses are set aside in one paragraph; most of the passage concerns the impact hypothesis.
+- C: The author says the details remain open.
+- D: The core question is largely resolved in favor of an impact.
+- E: The author favors the newer impact hypothesis.

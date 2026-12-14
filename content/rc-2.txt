@@ -1,0 +1,106 @@
+### rc02 | Science | The "wood wide web"
+Beneath most forests lies a dense web of fungal threads. Many of these fungi are mycorrhizal: they colonize the roots of plants, supplying water and soil nutrients in exchange for sugars that the plants produce by photosynthesis. Because a single fungus can colonize the roots of several trees at once, and a single tree can host many fungi, the roots of neighboring trees may be linked into what researchers call common mycorrhizal networks. Over the past quarter century these networks have become the basis of a striking picture of forest life. Trees, on this view, use the networks to share carbon with one another, to warn neighbors of insect attack and, in the case of large "mother trees," to nourish seedlings growing in their shade. Popularized as the "wood wide web," the picture has been embraced in books, documentaries and even proposals for forest management.
+
+The evidence behind the picture is more modest than its popularity suggests. That such networks exist is not in doubt. But demonstrating that a network actually links particular trees in the field is difficult: fungal threads are microscopic and fragile, easily broken when soil is excavated, and few studies have mapped the connections on which their conclusions depend. Experiments in which carbon labeled with a rare isotope was fed to one tree and later detected in another have been widely cited as proof of sharing. Yet the label could have traveled through the soil, through grafts between roots, or through fungi that belong to no shared network. Where researchers have tried to rule out these routes, the amounts transferred have usually been small, and whether the receiving tree used the carbon, rather than the fungus retaining it, has seldom been shown.
+
+The claim that networks help seedlings fares little better. Field studies comparing seedlings that could connect to a network with seedlings that could not have reported benefits, harms and no effect in roughly equal measure. A seedling growing near a large tree may do better because of the network, or because of the tree's shade, its fallen leaves or the fungi in the surrounding soil. Critics have also observed that some of the most frequently cited studies are cited for conclusions their authors did not draw, and that papers reporting positive findings are cited far more often than those that do not, a pattern that can make an idea appear better established than the data warrant.
+
+None of this shows that the networks are unimportant. The critics' point is narrower: the leap from "fungi connect trees" to "trees cooperate through fungi" has outrun the evidence, and policies built on the stronger claim, such as guidelines that would preserve large trees specifically to sustain their connections to seedlings, rest on uncertain ground. Ironically, the image of a cooperative forest may obscure what is most interesting about these partnerships. Fungi are organisms with interests of their own, and a network that moves carbon from one tree to another may be serving the fungus rather than either tree. Seen this way, the forest floor is less a commune than a marketplace, and the questions worth asking concern who pays, who profits and under what conditions.
+
+=== rc02-1 | RMP | 2
+? Which one of the following most accurately expresses the main point of the passage?
+A) Common mycorrhizal networks matter less to forest ecosystems than researchers once believed.
+B) Isotope-labeling experiments have established that trees share carbon through fungal networks.
+C) Although fungal networks linking trees do exist, the popular claim that trees cooperate through them goes beyond what the field evidence shows.
+D) Forest managers should stop protecting large trees, since the networks connecting them to seedlings do not exist.
+E) Fungi exploit the trees they colonize, taking carbon from them at the expense of the forest's health.
+* C
+> The author grants that the networks exist and may matter, but argues that the step from connection to cooperation has outrun the evidence.
+- A: The last paragraph says the critique does not show the networks are unimportant.
+- B: The second paragraph argues these experiments are open to other explanations.
+- D: The author questions policies built on the strong claim but never says the networks don't exist.
+- E: The fungus's interests are raised as a question worth asking, not as a finding that fungi harm forests.
+
+=== rc02-2 | RD | 1
+? According to the passage, which one of the following makes it difficult to show that a network links particular trees in the field?
+A) Fungal threads are easily broken when soil is dug up.
+B) Isotope labels fade before they can be detected.
+C) Most forests contain only a single species of fungus.
+D) Trees linked by networks grow too slowly to be studied.
+E) Seedlings rarely grow near large trees.
+* A
+> The second paragraph says the threads are microscopic and fragile, easily broken when soil is excavated.
+- B: The labels were detected; the problem is the route they took.
+- C: The passage says a single tree can host many fungi.
+- D: Growth rates aren't mentioned as an obstacle.
+- E: The passage discusses seedlings growing near large trees.
+
+=== rc02-3 | RI | 3
+? The author would be most likely to agree with which one of the following statements about the isotope-labeling experiments discussed in the second paragraph?
+A) They were designed to test whether fungi benefit from moving carbon between trees.
+B) They demonstrated that seedlings benefit from carbon supplied by large trees.
+C) They showed that carbon cannot travel through soil.
+D) Their results are consistent with explanations that do not involve a shared network.
+E) They have been ignored by critics of the "wood wide web" picture.
+* D
+> The label could have moved through soil, root grafts or unconnected fungi, so finding it in a second tree doesn't prove that the trees shared it through a network.
+- A: They were meant to show sharing between trees.
+- B: Seedling benefits are discussed in the third paragraph, with mixed results.
+- C: The author names soil as a possible route.
+- E: The critics discuss them directly.
+
+=== rc02-4 | RF | 2
+? The author mentions a large tree's shade and fallen leaves (third paragraph) primarily in order to
+A) explain how fungi colonize the roots of seedlings
+B) argue that large trees harm the seedlings growing near them
+C) point out other factors that could explain why seedlings near large trees grow better
+D) describe the ways in which "mother trees" nourish seedlings through networks
+E) show that networks are rare in mature forests
+* C
+> They are alternative explanations: a seedling near a big tree might thrive for reasons unrelated to any network.
+- A: Colonization isn't the topic here.
+- B: The point concerns what explains better growth, not harm.
+- D: They are alternatives to the network explanation.
+- E: The passage says the networks exist.
+
+=== rc02-5 | RA | 3
+? The author's attitude toward the "wood wide web" picture of forest life is best described as
+A) enthusiastic endorsement of its main claims
+B) complete rejection of the idea that trees are connected underground
+C) indifference to whether it is accurate
+D) uncertainty about whether fungi colonize tree roots at all
+E) skepticism about its strongest claims combined with acceptance that the underlying networks exist
+* E
+> The author accepts that networks exist but argues that claims of cooperation go beyond the evidence.
+- A: The author is critical.
+- B: The author accepts that the networks exist.
+- C: The author cares about accuracy, including its effects on policy.
+- D: The passage states that fungi colonize roots.
+
+=== rc02-6 | RN | 4
+? Which one of the following is most analogous to the "marketplace" view of mycorrhizal networks described in the last paragraph?
+A) Two neighbors who share a garden and divide the harvest equally
+B) A parent who gives part of her income to a child each week
+C) A charity that distributes donated food to families in need
+D) A shipping company that carries goods between two towns and keeps part of each shipment as its fee
+E) A road that connects two towns but belongs to neither
+* D
+> On the marketplace view, the fungus is a party with its own interests that moves carbon between trees and may profit from doing so, like a carrier that takes a cut.
+- A: Equal sharing between partners is the cooperative picture the author questions.
+- B: This matches the "mother tree" picture.
+- C: Charity is altruism, not an intermediary serving itself.
+- E: A road has no interests of its own; the point is that the fungus does.
+
+=== rc02-7 | RS | 4
+? Which one of the following findings, if true, would most strengthen the critics' position as the passage describes it?
+A) When the fungal connections between trees were cut in a field experiment, leaving roots and soil otherwise undisturbed, the amount of labeled carbon reaching neighboring trees did not change.
+B) Seedlings that could connect to a network grew faster than unconnected seedlings in many carefully controlled field studies.
+C) A new technique allows fungal threads in soil to be photographed without disturbing them.
+D) Large trees drop more leaves each year than small trees do.
+E) Some species of fungi colonize the roots of only one species of tree.
+* A
+> If cutting the network leaves the transfer unchanged, the carbon must travel some other way, which is exactly the alternative the critics raise.
+- B: This supports the claim that networks help seedlings, against the critics.
+- C: A better tool doesn't by itself favor either side.
+- D: Leaf fall doesn't bear on whether networks transfer carbon.
+- E: Fungal specificity doesn't settle whether trees share carbon.

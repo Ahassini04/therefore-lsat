@@ -1,0 +1,106 @@
+### rc09 | Law | The right to be forgotten
+In 1998 a Spanish newspaper published notices announcing the auction of a man's property to pay off his debts. More than a decade later, anyone who searched for his name online still found those notices among the first results, though the debts had long since been settled. The man asked that the links be removed, and in 2014 the Court of Justice of the European Union agreed that he was entitled to ask. Search engines, the court held, process personal data and must, on request, remove links to information about a person that is inadequate, irrelevant or no longer relevant, unless the public has a stronger interest in finding it. The newspaper's archive was untouched; what changed was only whether a search for the man's name would lead to it.
+
+Critics, particularly in the United States, denounced the decision as a form of censorship: true, lawfully published information would be made harder to find at the request of the person it concerned. But the ruling rests on a distinction that such criticism overlooks, between publishing information and making it effortlessly retrievable. Before search engines, an old newspaper notice was available to anyone willing to visit an archive and page through old issues; in practice, few would. The U.S. Supreme Court itself recognized something similar in 1989, when it held that a person has a privacy interest in a compiled record of facts even though each of those facts was publicly available somewhere, an interest sometimes described as "practical obscurity." A search engine does to a person's past what that compilation did: it gathers scattered information and places it, permanently, a few keystrokes away. The harm of old information lies less in its existence than in that ease of retrieval.
+
+This is not to say that the court's approach is free of difficulty. The decisions about which links to remove are made in the first instance not by courts but by the search companies themselves, which must weigh privacy against the public interest across enormous numbers of requests, without public scrutiny and with an incentive to grant requests rather than risk penalties. The publishers whose articles are delisted are not ordinarily entitled to be heard. And the standard of relevance is elastic: information that seems irrelevant today may matter later, as when a person who has put a scandal behind him seeks public office.
+
+Still, these are objections to how the balance is struck, not to the idea that a balance is needed. A legal system that treated every lawfully published fact as permanently and equally accessible would not be neutral. It would simply have decided, by default, that the interest in finding information always outweighs the interest in being able to move beyond one's past.
+
+=== rc09-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) The 2014 decision was a form of censorship and should be reversed.
+B) Search engines should be required to remove any link that a person asks them to remove.
+C) The U.S. Supreme Court's 1989 decision anticipated every feature of the 2014 ruling.
+D) Newspapers should delete old articles that are no longer relevant.
+E) Although the way the 2014 decision is applied raises real difficulties, its underlying distinction between publishing information and making it easy to retrieve is sound.
+* E
+> The author defends the ruling's central distinction, acknowledges problems with its application, and concludes that these don't undermine the need for a balance.
+- A: The author rejects the censorship charge.
+- B: The ruling allows removal only of certain links and only absent a stronger public interest.
+- C: The author says the Court recognized "something similar," not everything.
+- D: The ruling leaves archives untouched, and the author approves of that.
+
+=== rc09-2 | RD | 1
+? According to the passage, the 2014 decision affected which one of the following?
+A) The newspaper's archive of the notices
+B) Whether a search for the man's name would lead to the notices
+C) The man's obligation to pay his debts
+D) The newspaper's right to publish auction notices
+E) The law of the United States
+* B
+> "What changed was only whether a search for the man's name would lead to it."
+- A: The archive was untouched.
+- C: The debts had long been settled.
+- D: The ruling didn't restrict publication.
+- E: It's a European ruling.
+
+=== rc09-3 | RF | 3
+? The author refers to the 1989 decision of the U.S. Supreme Court primarily in order to
+A) show that U.S. law forbids the publication of compiled records
+B) argue that the 2014 ruling should be adopted in the United States
+C) illustrate the kind of censorship that critics feared
+D) suggest that the distinction underlying the 2014 ruling has been recognized even in the country where criticism of the ruling was strongest
+E) explain why search engines process personal data
+* D
+> The criticism came mainly from the United States, and the author points out that its own Supreme Court recognized a similar privacy interest.
+- A: The decision concerned a privacy interest, not a ban on publication.
+- B: Not argued.
+- C: The decision supports the ruling's logic.
+- E: That's the European court's holding.
+
+=== rc09-4 | RI | 3
+? It can be inferred from the passage that the search companies, in deciding removal requests, are likely to
+A) err on the side of granting requests
+B) deny most requests in order to protect publishers
+C) seek court approval for each decision
+D) consult the publishers of the articles concerned
+E) apply a fixed and precise standard of relevance
+* A
+> The third paragraph says they have an incentive to grant requests rather than risk penalties.
+- B: Their incentive runs the other way.
+- C: Decisions are made by the companies in the first instance.
+- D: Publishers are not ordinarily heard.
+- E: The standard is described as elastic.
+
+=== rc09-5 | RA | 3
+? The author's attitude toward the claim that the 2014 decision amounts to censorship is best described as
+A) agreement
+B) uncertainty
+C) rejection, on the ground that the claim overlooks the difference between publishing information and making it easy to retrieve
+D) rejection, on the ground that the information in question was false
+E) indifference
+* C
+> The second paragraph answers the charge by pointing to the distinction the critics overlook.
+- A: The author disagrees.
+- B: The author's view is firm.
+- D: The passage says the notices were true.
+- E: The author engages with the claim directly.
+
+=== rc09-6 | RS | 4
+? Which one of the following, if true, would most strengthen the concern raised in the third paragraph about how removal decisions are made?
+A) Search companies publish statistics on the number of requests they receive.
+B) An independent review found that search companies granted many requests that the court's standard would have required them to refuse, mostly in cases they had little time to examine.
+C) Most people who request the removal of links are private individuals.
+D) Some newspapers have voluntarily deleted old articles.
+E) The 2014 decision has been widely discussed in the press.
+* B
+> This shows the predicted over-removal actually happening under rushed, private decision-making.
+- A: Publishing totals doesn't show how decisions are made.
+- C: Who asks doesn't show the decisions are poor.
+- D: Voluntary deletion is a separate issue.
+- E: Press coverage doesn't bear on the concern.
+
+=== rc09-7 | RO | 3
+? Which one of the following most accurately describes the organization of the passage?
+A) A legal decision is described; a criticism of it is answered; difficulties in applying it are acknowledged; and the author concludes that these difficulties do not undermine its central idea.
+B) Two legal decisions are compared, and the author concludes that the later one was wrongly decided.
+C) A legal principle is proposed, and evidence is offered that courts have applied it consistently.
+D) A historical event is described, and its causes are analyzed.
+E) A criticism is presented, and the author accepts it while proposing a remedy.
+* A
+> The four paragraphs follow exactly this sequence.
+- B: The author defends the later decision.
+- C: No consistent application is claimed.
+- D: The focus is legal, not causal history.
+- E: The author rejects the criticism.
