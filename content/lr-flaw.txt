@@ -1,0 +1,179 @@
+=== fl-001 | FL | 2 | CAU
+Columnist: Over the last decade, childhood obesity rates fell faster in towns that opened a farmers' market than in towns that did not. Local governments that want healthier children should therefore do whatever they can to help farmers' markets open.
+? The columnist's reasoning is most vulnerable to criticism on the grounds that it
+A) fails to consider that children in towns without farmers' markets may also eat fresh produce
+B) overlooks the possibility that the towns that opened farmers' markets differ from the other towns in some further way that explains the faster decline
+C) presumes, without providing justification, that childhood obesity is a more serious problem than adult obesity
+D) draws a conclusion about what local governments should do from evidence about towns rather than about governments
+E) takes for granted that farmers' markets cannot succeed without help from local governments
+* B
+> The columnist treats a correlation as proof that markets cause healthier children. Towns that open farmers' markets may be wealthier or more health-minded to begin with, and that difference, not the market, could explain the faster decline.
+- A: Children elsewhere eating produce doesn't explain the difference between the two groups of towns.
+- C: The argument compares nothing to adult obesity, so it needs no such presumption.
+- D: Using evidence about towns to recommend local policy is reasonable, not a flaw.
+- E: The argument recommends help; it doesn't assume markets fail without it.
+
+=== fl-002 | FL | 3 | CON
+Everyone who qualifies for the city's first-time homebuyer grant has lived in the city for at least five years. Marisol has lived in the city for seven years. So Marisol qualifies for the grant.
+? The reasoning in the argument is flawed because the argument
+A) takes for granted that someone who has lived in the city for seven years has lived there for at least five
+B) fails to consider that Marisol might not wish to buy a home
+C) overlooks the possibility that some people who have lived in the city for less than five years also qualify for the grant
+D) treats a condition that everyone who qualifies must meet as if meeting it were enough to qualify
+E) relies on a general rule to reach a conclusion about a particular person
+* D
+> Five years of residence is necessary for the grant, not sufficient. Marisol meets that requirement, but she may fail another one, such as being a first-time buyer.
+- A: That inference is valid: seven years includes five.
+- B: Whether she wants to buy has nothing to do with whether she qualifies.
+- C: The premise rules this out: everyone who qualifies has lived there five years.
+- E: Applying a general rule to one person is fine; the problem is which way the rule runs.
+
+=== fl-003 | FL | 2 | SAM
+A survey of subscribers to Trail and Summit, a magazine for hikers, found that 82 percent of those who responded oppose the proposed toll on the road into Ridgeline State Park. Clearly, most of the state's residents oppose the toll.
+? Which one of the following most accurately describes a flaw in the argument?
+A) It draws a conclusion about the state's residents from a group whose views on the toll are unlikely to be typical of residents in general.
+B) It treats the views of avid hikers as more authoritative than the views of park officials.
+C) It takes for granted that people who oppose the toll will stop visiting the park if the toll is adopted.
+D) It overlooks the possibility that the toll would reduce traffic in the park.
+E) It assumes that the magazine's editors share the views of its subscribers.
+* A
+> Hikers who read a hiking magazine, and who chose to answer its survey, are the people most likely to care about a toll on a park road. Their views can't be projected onto the state's residents as a whole.
+- B: The argument makes no comparison with park officials.
+- C: Whether opponents keep visiting is irrelevant to whether most residents oppose the toll.
+- D: Benefits of the toll don't bear on what residents think of it.
+- E: The editors play no role in the argument.
+
+=== fl-004 | FL | 3 | TERM
+Critic: The museum's director boasts that the new exhibit is popular, citing record attendance. But popular art, as everyone knows, is made to please untrained tastes and has no serious artistic merit. So the director has, in effect, admitted that the exhibit lacks serious artistic merit.
+? The critic's reasoning is flawed in that it
+A) attacks the director's motives instead of addressing the director's claim
+B) assumes that record attendance can result only from heavy advertising
+C) relies on a shift in the meaning of a key term between the evidence and the conclusion
+D) treats the museum's director as an authority on artistic merit
+E) concludes that a claim is false merely because it has not been proven true
+* C
+> The director called the exhibit popular in the sense of well attended. The critic then switches to "popular art" in the sense of art made for untrained tastes. Being well attended doesn't make an exhibit popular art in that second sense.
+- A: The critic never discusses why the director made the claim.
+- B: Advertising is never mentioned or presupposed.
+- D: The critic doesn't defer to the director; the critic turns the director's words against the exhibit.
+- E: The critic doesn't argue from a lack of proof.
+
+=== fl-005 | FL | 1 | SRC
+Councilmember Reyes argues that the city should lower parking fees downtown to help struggling small businesses. But Reyes owns a restaurant downtown and would profit from lower fees. So the city should reject the proposal.
+? The reasoning in the argument is flawed because the argument
+A) fails to consider that lower parking fees might reduce the city's revenue
+B) assumes that all small businesses downtown are struggling
+C) takes for granted that Reyes's restaurant is a small business
+D) presumes that the city council has the authority to set parking fees
+E) rejects a proposal because of who proposed it rather than because of its merits
+* E
+> Reyes's stake in the outcome is a reason to look hard at the proposal, not a reason to reject it. Whether lower fees would help small businesses has to be judged on the evidence, whoever proposes it.
+- A: Lost revenue would support rejecting the proposal, so overlooking it doesn't weaken this argument.
+- B: The argument says nothing about how many businesses are struggling.
+- C: Whether the restaurant is small doesn't matter to the reasoning.
+- D: The conclusion doesn't depend on who sets the fees.
+
+=== fl-006 | FL | 3 | CAU
+Students who belong to Westfield High's debate club have a higher average grade than students who do not. Clearly, the skills students practice in debate, such as building arguments and anticipating objections, raise their grades in other subjects.
+? The argument is most vulnerable to criticism on the grounds that it fails to consider the possibility that
+A) students who already earn high grades are more likely than other students to join the debate club
+B) some students who do not belong to the debate club have high grades
+C) the debate club meets only once a week
+D) building arguments is a skill that some students learn outside school
+E) a few members of the debate club have below-average grades
+* A
+> The evidence is a correlation, and it could run the other way: strong students may be the ones who choose debate. If so, high grades explain club membership rather than the reverse.
+- B: Some nonmembers having high grades is consistent with the averages and doesn't touch the causal claim.
+- C: Meeting once a week doesn't show the club has no effect.
+- D: Learning the skill elsewhere doesn't explain why members have higher grades.
+- E: Averages allow for exceptions; a few low-scoring members don't undercut the comparison.
+
+=== fl-007 | FL | 4 | NUM
+Campus police report that last year 40 percent of all bicycle thefts on campus occurred at the north parking lot, and only 12 percent occurred at the south lot. So a student who parks a bicycle at the north lot is more likely to have it stolen than a student who parks at the south lot.
+? The reasoning in the argument is flawed because the argument
+A) assumes that the thefts at the two lots were committed by the same people
+B) takes for granted that every bicycle theft on campus was reported to the police
+C) overlooks the possibility that some bicycles were stolen from places other than the two lots
+D) ignores the possibility that many more bicycles are parked at the north lot than at the south lot
+E) presumes that students who park at the north lot are less careful than other students
+* D
+> A lot's share of all thefts says nothing about the risk to any one bicycle. If the north lot holds far more bicycles, a smaller fraction of them could be stolen there than at the south lot.
+- A: Who committed the thefts doesn't affect the comparison of risk.
+- B: Unreported thefts would affect both lots; the argument doesn't need every theft reported.
+- C: The percentages already allow for thefts elsewhere; they add up to well under 100.
+- E: The argument doesn't speculate about why thefts happen.
+
+=== fl-008 | FL | 3 | CON
+If the reservoir's level falls below the intake pipe, Millbrook will have to buy water from the neighboring county. This year's heavy rainfall has kept the reservoir well above the intake pipe. So Millbrook will not have to buy water from the neighboring county this year.
+? Which one of the following most accurately describes a flaw in the argument's reasoning?
+A) It treats a prediction about rainfall as though it were a statement of fact.
+B) It overlooks the possibility that Millbrook might have to buy water for some reason other than a low reservoir.
+C) It assumes that the neighboring county would be willing to sell water to Millbrook.
+D) It takes for granted that the reservoir is Millbrook's only source of water.
+E) It presumes that rainfall next year will be as heavy as rainfall this year.
+* B
+> The premise names one situation that would force Millbrook to buy water; it doesn't say that is the only one. Contamination or a surge in demand could also force a purchase. The argument treats a sufficient condition as if it were necessary.
+- A: The rainfall claim describes what has already happened.
+- C: Whether the county would sell has no bearing on whether Millbrook must buy.
+- D: The argument doesn't rely on this; the gap is other reasons to buy, not other sources.
+- E: The conclusion is only about this year.
+
+=== fl-009 | FL | 2 | SRC
+The novelist Dana Whitfield, whose books have won several major literary prizes, says that the Harvest Plan diet lowers the risk of heart disease. Given Whitfield's achievements, we can be confident that the diet does lower that risk.
+? The argument is flawed because it
+A) attacks Whitfield's character rather than addressing her claim
+B) presumes that a diet that lowers the risk of heart disease must be healthy in other ways
+C) generalizes from too few people who have tried the diet
+D) confuses the claim that the diet lowers a risk with the claim that it eliminates that risk
+E) treats someone's distinction in one field as grounds for accepting her claim about a different field
+* E
+> Literary prizes show skill at writing novels, not expertise in nutrition or cardiology. The argument gives no reason to think Whitfield's view on heart disease is reliable.
+- A: The argument praises Whitfield; it doesn't attack her.
+- B: The argument says nothing about other health effects.
+- C: No group of dieters is cited, so there is no sample to be too small.
+- D: The conclusion repeats "lowers the risk"; it never claims the risk disappears.
+
+=== fl-010 | FL | 3 | TERM
+Each violinist and cellist the Harbor Symphony hired this year is an outstanding soloist. So the orchestra's string section will play outstandingly as an ensemble this season.
+? The reasoning in the argument is flawed in that the argument
+A) assumes that musicians who play different instruments cannot work well together
+B) takes for granted that orchestras rarely hire outstanding soloists
+C) presumes that because each member of a group has a certain quality, the group as a whole has that quality
+D) overlooks the possibility that some of the new musicians are not outstanding soloists
+E) fails to consider that the orchestra may hire more musicians later in the season
+* C
+> Playing superbly alone is not the same as playing superbly together. Ensemble playing depends on blend, timing and listening, so a section full of fine soloists could still be mediocre as a group. The argument moves from the parts to the whole.
+- A: The argument assumes nothing about instruments clashing; if anything, it assumes the opposite.
+- B: How often orchestras hire soloists has no bearing on the reasoning.
+- D: The premise says each new musician is an outstanding soloist; doubting a premise isn't naming a flaw.
+- E: Later hires don't affect the reasoning about the section's quality.
+
+=== fl-011 | FL | 4 | CAU
+Ecologist: Some biologists blame the decline of frog populations in the Tamsin Valley on a fungal infection. Yet in several valley ponds where frog numbers have fallen sharply, researchers found no trace of the fungus. So the fungus cannot be what is causing the frogs' decline anywhere in the valley.
+? The ecologist's argument is most vulnerable to criticism on the grounds that it
+A) relies on the findings of researchers who may have been biased
+B) presumes that a fungal infection would affect all frog species equally
+C) treats the absence of evidence that the fungus is present as proof that the fungus is harmless
+D) overlooks the possibility that the decline has different causes in different ponds
+E) takes for granted that the valley's frog populations were stable before the decline began
+* D
+> The evidence shows only that the fungus isn't behind the decline in the ponds that were checked. Frogs could be declining for one reason there and because of the fungus elsewhere, so the evidence can't rule out the fungus across the whole valley.
+- A: Nothing suggests the researchers were biased; doubting them isn't the gap.
+- B: The argument says nothing about different species.
+- C: The ecologist concludes only that the fungus isn't causing the decline, not that it is harmless.
+- E: Earlier stability is background, not something the argument needs.
+
+=== fl-012 | FL | 2 | VAL
+Property manager: Lakeview Properties raised rents in its buildings by 9 percent this year. State law permits landlords to raise rents by as much as 10 percent a year. So, although some of Lakeview's tenants are upset, the increase is fair to them.
+? The property manager's reasoning is flawed because it
+A) assumes that the tenants' anger is the only reason to doubt that the increase is fair
+B) infers that an action is fair from the fact that it is legally permitted
+C) overlooks the possibility that other landlords raised rents by more than 9 percent
+D) relies on a law that may be changed in the future
+E) treats the tenants' complaints as evidence that the increase is unfair
+* B
+> The law sets the most a landlord may charge, not what is fair. An increase can be legal and still unfair, for instance if the landlord's costs didn't rise at all.
+- A: The argument doesn't depend on anger being the only possible reason for doubt.
+- C: Larger increases elsewhere would, if anything, help the manager's case.
+- D: A future change in the law doesn't affect this year's increase.
+- E: The manager sets the complaints aside; the argument doesn't treat them as evidence.

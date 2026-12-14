@@ -1,0 +1,106 @@
+### rc01 | Law | Oral histories as evidence
+When the Gitxsan and Wet'suwet'en peoples went to court to establish their rights to a large territory in northern British Columbia, much of their evidence took a form the trial judge found difficult to assess. The nations' histories of their territories and lineages, the Gitxsan adaawk and the Wet'suwet'en kungax, are not written documents but formal oral accounts, recited and handed down across generations. The trial judge gave them little weight, treating them largely as hearsay: secondhand statements that, in his view, could not establish what had happened on the land centuries earlier. In its 1997 decision in Delgamuukw v. British Columbia, the Supreme Court of Canada held that this approach was an error. Because Indigenous societies had recorded their past orally, the Court reasoned, refusing to credit oral histories would impose an impossible burden of proof on them; such histories had to be placed on an equal footing with the documentary evidence courts were accustomed to weighing.
+
+The trial judge's skepticism reflected a familiar assumption: that written records, fixed at the time of the events they describe, are inherently more trustworthy than accounts repeated aloud over many generations. Yet the documentary record of colonial North America was produced largely by surveyors, traders, and government officials whose interests often lay in minimizing Indigenous claims to land. A document does not become reliable merely by being written down; it, too, reflects the purposes and perspective of its author. To treat colonial records as presumptively neutral while treating oral histories as presumptively suspect is not to apply a single standard of reliability but to apply two.
+
+Nor are the adaawk and kungax the loose, ever-shifting tales that skeptics imagine. They are performed in the feast hall before assembled houses and chiefs, who have a stake in their content and the standing to object if a recitation departs from what they know. The accounts are tied to particular territories, crests, and names, so that an error would be noticed by those whose own claims depend on the same history. These practices give oral traditions a discipline of their own, one that resembles, more than it differs from, the scrutiny a historian's claims receive from other historians.
+
+The Court did not hold that oral histories must be accepted at face value, and critics who warned that the decision would require courts to treat every tradition as fact misread it. What the decision demands is that courts evaluate oral evidence on its own terms rather than measuring it against standards designed for documents. Its deeper significance may lie less in any rule of evidence than in its recognition that rules of evidence are not culturally neutral: they encode assumptions about how a society preserves its past, and those assumptions can quietly decide a case before any evidence has been weighed.
+
+=== rc01-1 | RMP | 2
+? Which one of the following most accurately expresses the main point of the passage?
+A) The Supreme Court of Canada rightly rejected the assumption that oral histories are inherently less reliable than written documents, and its decision shows how rules of evidence can embed cultural assumptions.
+B) The trial judge in Delgamuukw misjudged the adaawk and kungax because he was unfamiliar with the practices of the feast hall.
+C) Oral histories are generally more reliable than written records, because written records reflect the interests of their authors.
+D) Critics of the Delgamuukw decision were correct that it requires courts to accept oral traditions as fact.
+E) The documentary record of colonial North America is so biased that courts should give it little weight in land claims.
+* A
+> The author defends the Court's rejection of the trial judge's approach (paragraphs 1 through 3) and closes by arguing that the decision's real significance is its recognition that evidence rules are not culturally neutral. Only A captures both parts.
+- B: The passage never says the judge was unfamiliar with the feast hall, and this covers only one detail.
+- C: The author argues for one standard for both kinds of evidence, not for ranking oral histories above documents.
+- D: The author says these critics misread the decision.
+- E: The author says documents reflect their authors' purposes, not that they deserve little weight.
+
+=== rc01-2 | RD | 1
+? According to the passage, the trial judge gave the oral histories little weight because he regarded them as
+A) recent inventions created for the purposes of the lawsuit
+B) secondhand statements that could not establish events of the distant past
+C) inconsistent with the written records produced by surveyors and traders
+D) too sacred to be examined in open court
+E) the private property of particular houses and chiefs
+* B
+> The first paragraph says the judge treated them "largely as hearsay: secondhand statements" that "could not establish what had happened on the land centuries earlier."
+- A: Nothing suggests the judge thought the histories were invented for the case.
+- C: The passage never says the histories conflicted with colonial records.
+- D: Sacredness is never mentioned.
+- E: The link between accounts and houses comes from the author's defense in the third paragraph, not from the judge.
+
+=== rc01-3 | RF | 3
+? The author mentions surveyors, traders, and government officials in the second paragraph primarily in order to
+A) identify the witnesses on whom the trial judge relied most heavily
+B) suggest that most written records of the colonial period are inaccurate
+C) show that documentary evidence also reflects its authors' interests and so should not be presumed more reliable than oral evidence
+D) explain why the Gitxsan and Wet'suwet'en chose not to rely on written records
+E) argue that colonial officials deliberately falsified records of Indigenous land use
+* C
+> The point is that documents "too" reflect the purposes of their authors, so treating documents as neutral and oral histories as suspect applies a double standard.
+- A: The passage doesn't say whose evidence the judge relied on.
+- B: The author says documents aren't automatically reliable, not that most are inaccurate.
+- D: The passage doesn't discuss why the nations relied on oral evidence.
+- E: The author mentions interests, not deliberate falsification.
+
+=== rc01-4 | RN | 4
+? Which one of the following is most analogous to the feast hall practice described in the third paragraph?
+A) One relative writes down a family's history without consulting anyone else.
+B) A newspaper prints a correction after a reader writes in to point out an error.
+C) A professor gives the same lecture every year from notes made decades ago.
+D) A museum labels an artifact on the basis of its curator's research.
+E) The minutes of a meeting are read aloud at the next meeting, where members who attended can correct them before they are approved.
+* E
+> The feast hall practice is a public recitation of a record before people who know the facts, have a stake in them, and can object to errors. Approving minutes in front of the people who were there has the same structure.
+- A: One person writing without checks lacks the public scrutiny the passage describes.
+- B: A correction prompted by one reader comes after the fact, not through a regular recitation before everyone with a stake.
+- C: Repetition with no one able to object is the opposite of the passage's point.
+- D: A single expert's label has no audience of stakeholders who can challenge it.
+
+=== rc01-5 | RA | 2
+? The author's attitude toward the Supreme Court's decision is best described as
+A) qualified skepticism about its practical effects
+B) approval of its reasoning, together with a belief that its significance extends beyond the rule it announced
+C) reluctant acceptance of a result the author considers legally unavoidable
+D) enthusiasm tempered by concern that lower courts will misapply it
+E) neutrality, since the author presents arguments on both sides without taking a position
+* B
+> The author defends the Court against the trial judge's view and its critics, then argues that its "deeper significance" lies in recognizing that rules of evidence aren't culturally neutral.
+- A: The author never doubts the decision's effects.
+- C: Nothing suggests reluctance; the author endorses the decision.
+- D: The author treats the critics' worry as a misreading rather than sharing it.
+- E: The author clearly takes a side.
+
+=== rc01-6 | RI | 3
+? The passage most strongly supports which one of the following?
+A) The Supreme Court ruled that the Gitxsan and Wet'suwet'en had established their rights to the territory they claimed.
+B) Before Delgamuukw, Canadian courts had never admitted oral histories as evidence.
+C) The author believes that historians' claims are subject to checking by other historians.
+D) The trial judge was personally biased against the Gitxsan and Wet'suwet'en.
+E) Oral histories are more reliable when recited by chiefs than when recited by other members of a community.
+* C
+> In the third paragraph the author compares the feast hall's discipline to "the scrutiny a historian's claims receive from other historians," which presupposes that historians check one another's claims.
+- A: The passage reports the Court's ruling on evidence, not on who holds the land.
+- B: The passage describes this trial, not the whole history of Canadian courts.
+- D: The author criticizes the judge's assumption, not his impartiality.
+- E: The passage never ranks reciters by status.
+
+=== rc01-7 | RO | 3
+? Which one of the following most accurately describes the organization of the passage?
+A) A legal decision is described; an assumption behind the approach it rejected is challenged; a practice is described to support that challenge; and a misreading of the decision is corrected before its broader significance is stated.
+B) Two competing legal standards are described, and the author declines to choose between them.
+C) A historical event is described, its causes are analyzed, and its likely effects are predicted.
+D) A theory is stated, objections to it are raised, and the theory is abandoned.
+E) A problem is identified, several solutions are evaluated, and one of them is recommended.
+* A
+> Paragraph 1 describes the decision, paragraph 2 challenges the trial judge's assumption about documents, paragraph 3 describes the feast hall, and paragraph 4 corrects the critics and states the decision's deeper significance.
+- B: The author clearly favors one approach.
+- C: Nothing is predicted, and causes aren't the focus.
+- D: No theory is abandoned.
+- E: The passage doesn't weigh several solutions.

@@ -1,0 +1,10 @@
+node_modules
+dist
+src/data/bank.json
+coverage
+*.log
+*.tsbuildinfo
+.DS_Store
+.wrangler
+.claude
+.env*
