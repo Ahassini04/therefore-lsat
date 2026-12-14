@@ -26,7 +26,7 @@ export function Tests() {
             <h1>Practice test</h1>
             <p className="lede">
               Real test conditions: {unscored ? 'four' : 'three'} 35-minute sections in the split-screen layout of the digital LSAT, with a highlighter, flags,
-              cross-outs and a 10-minute intermission. Scored on the 120–180 scale.
+              cross-outs and a 10-minute intermission. Scored on the 120–180 scale. This is the format the LSAT uses through June 2027.
             </p>
             <div className="btns">
               {active ? (

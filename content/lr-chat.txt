@@ -1,0 +1,44 @@
+=== wk-019 | WK | 3 | CAU
+A survey at Dalton Corp. found that employees who regularly attended the company's optional mindfulness workshops rated their job satisfaction much higher than employees who did not attend. Dalton's HR director concluded that the workshops increase job satisfaction, and recommended making them mandatory for all employees.
+? Which one of the following, if true, most seriously weakens the HR director's argument?
+A) The workshops are held during paid work hours.
+B) Some employees who attended the workshops rated their job satisfaction lower than some employees who did not attend.
+C) Other companies that offer mindfulness workshops report high job satisfaction among their employees.
+D) Employees who are already satisfied with their jobs are more likely than others to sign up for optional company programs of any kind.
+E) Making the workshops mandatory would require Dalton to hire more instructors.
+* D
+> The director treats a correlation (attendees are more satisfied) as cause and effect. D gives the reverse explanation: satisfied employees choose to attend, so the satisfaction may have come first and the workshops may have done nothing.
+- A: When the workshops are held doesn't bear on whether they cause satisfaction.
+- B: The trap. The survey compares groups, so a few individuals who go against the trend don't weaken the conclusion.
+- C: If anything, this slightly supports the argument.
+- E: Cost is outside the argument's reasoning.
+
+=== na-017 | NA | 4
+Archaeologist: The pottery shards found at the Kessa site have a glaze that scholars thought was developed only in the coastal city of Varn. But Kessa lies more than 300 kilometers inland, and there is no evidence that Kessa and Varn ever traded with each other. So the people of Kessa must have developed this glaze technique on their own.
+? The archaeologist's argument depends on which one of the following assumptions?
+A) The glaze technique was developed at Kessa before it was developed at Varn.
+B) The glaze technique did not reach Kessa through some other settlement that had contact with both Varn and Kessa.
+C) Settlements that show no evidence of trading with each other never actually traded.
+D) No settlement besides Varn and Kessa used the glaze technique.
+E) The glaze on the Kessa shards is chemically identical to the glaze used at Varn.
+* B
+> The argument rules out only direct trade with Varn, then concludes that Kessa invented the glaze. Negate B: if the technique reached Kessa through a middleman settlement, Kessa didn't develop it on its own, and the argument falls apart.
+- A: Kessa could have developed the glaze independently even if it did so later than Varn.
+- C: The main trap. It's far stronger than the argument needs, and even if true it covers only direct trade, leaving the middleman route open.
+- D: Other settlements using the glaze wouldn't stop Kessa from inventing it independently.
+- E: Different glazes would, if anything, support independent development; the argument doesn't need them to be identical.
+
+=== pf-009 | PF | 4 | CON
+If a restaurant earns a Michelin star, it must have an exceptional head chef. Every restaurant with an exceptional head chef has a long waiting list. Luciano's has a long waiting list, so it must have earned a Michelin star.
+? Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+A) Every athlete selected for the national team trains with a certified coach. Everyone who trains with a certified coach follows a strict diet. Marta was not selected for the national team, so she must not follow a strict diet.
+B) Most houses on Elm Street were built before 1950. Most houses built before 1950 have lead pipes. So most houses on Elm Street must have lead pipes.
+C) Every museum that receives federal funding offers free admission one day a week. Every museum with a free admission day sees higher attendance. The Hollis Museum has not seen higher attendance, so it must not receive federal funding.
+D) Any employee promoted to manager completes leadership training. Anyone who completes leadership training receives a bonus. Priya was promoted to manager, so she must have received a bonus.
+E) Any novel that wins the Calder Prize gets reviewed in national newspapers. Every novel reviewed in national newspapers sells at least 10,000 copies. Ripple Season sold more than 10,000 copies, so it must have won the Calder Prize.
+* E
+> Map the chain: star → exceptional chef → waiting list. The argument sees the last link and concludes the first, running the whole chain backward. E does the same: prize → reviewed → 10,000 copies, then it sees the sales and concludes the prize.
+- A: Flawed in a different way: it denies the first link and concludes that the last one fails.
+- B: The sneakiest trap. It's flawed, but the flaw is chaining two "most" statements, which needn't overlap, not reversing a chain of conditionals.
+- C: Valid: this is the chain's contrapositive.
+- D: Valid: it follows the chain forward.
