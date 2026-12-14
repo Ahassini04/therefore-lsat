@@ -1,0 +1,464 @@
+=== mbt-001 | MBT | 2 | CON
+Every apartment in the Linden Tower has a balcony, and some apartments in the Linden Tower have two bedrooms. All of the apartments with balconies face the river.
+? If the statements above are true, which one of the following must also be true?
+A) Every apartment that faces the river is in the Linden Tower.
+B) All two-bedroom apartments face the river.
+C) Some two-bedroom apartments face the river.
+D) No apartment without a balcony faces the river.
+E) Some apartments in the Linden Tower do not face the river.
+* C
+> The two-bedroom apartments in the Linden Tower have balconies, and every apartment with a balcony faces the river. So at least those two-bedroom apartments face it.
+- A: This reverses the chain; apartments elsewhere could face the river.
+- B: Two-bedroom apartments outside the tower are unaccounted for.
+- D: The premises say nothing about apartments without balconies.
+- E: Every apartment in the tower faces the river, so this is false.
+
+=== mbt-002 | MBT | 3 | NUM
+In the Harwell school district, the average size of elementary school classes fell this year, even though the total number of elementary students in the district rose.
+? If the statements above are true, which one of the following must also be true?
+A) The Harwell district has more elementary school classes this year than last year.
+B) The district hired more elementary teachers this year.
+C) At least one elementary school in the district has smaller classes this year than last year.
+D) Most elementary classes in the district are smaller this year than last year.
+E) The district is spending more on elementary education this year.
+* A
+> Average class size is students divided by classes. If students went up and the average went down, the number of classes must have gone up.
+- B: More classes don't require more teachers; existing teachers could take on extra classes.
+- C: Surprisingly, not guaranteed: if more students moved into schools that already had small classes, the district average could fall while no school's average did.
+- D: An average can fall even if most classes grew.
+- E: Spending isn't connected to the numbers given.
+
+=== mbt-003 | MBT | 2 | CON
+Ms. Duarte will hire Ken only if he agrees to work weekends. Ken will agree to work weekends only if he receives a raise. Ken will not receive a raise.
+? If the statements above are true, which one of the following must also be true?
+A) Ken does not want to work weekends.
+B) If Ken receives a raise, Ms. Duarte will hire him.
+C) Ms. Duarte does not give raises to new employees.
+D) Ken would agree to work weekends if he received a raise.
+E) Ms. Duarte will not hire Ken.
+* E
+> No raise means Ken won't agree to weekends, and without that agreement Duarte won't hire him.
+- A: Whether Ken wants to work weekends is different from whether he'll agree to.
+- B: A raise is necessary for this chain, not sufficient.
+- C: The policy behind the lack of a raise isn't stated.
+- D: This reverses the second premise.
+
+=== mbt-004 | MBT | 3 | NUM
+Last year the Fernhill bookstore sold more copies of mystery novels than of any other genre. Yet its revenue from mystery novels was lower than its revenue from science fiction novels.
+? If the statements above are true, which one of the following must also be true?
+A) Science fiction novels cost more to produce than mystery novels.
+B) Last year the bookstore's average selling price for a science fiction novel was higher than its average selling price for a mystery novel.
+C) The bookstore sold fewer science fiction novels than romance novels.
+D) Most of the bookstore's revenue came from science fiction novels.
+E) The bookstore discounted its mystery novels last year.
+* B
+> The store sold fewer science fiction novels but earned more from them, so each one must have brought in more on average.
+- A: Production costs aren't revenue.
+- C: Nothing compares science fiction with romance.
+- D: Science fiction beat mysteries, but other genres could have brought in more.
+- E: Discounts are one possible reason, not a necessity.
+
+=== mbt-005 | MBT | 2 | CON
+No one may serve on the city's planning board while holding any other city office, and every member of the planning board is a resident of the city. Rosa Lim, who holds office as a member of the city council, is a resident of the city.
+? If the statements above are true, which one of the following must also be true?
+A) Every resident of the city is eligible to serve on the planning board.
+B) Rosa Lim will never serve on the planning board.
+C) No member of the planning board has ever held another city office.
+D) Rosa Lim is not a member of the planning board.
+E) Some members of the city council are not residents of the city.
+* D
+> Lim holds another city office right now, so she can't be serving on the planning board right now.
+- A: Being a resident is required, not enough.
+- B: She could leave the council and serve later.
+- C: The rule concerns holding offices at the same time, not past offices.
+- E: Nothing is said about other council members.
+
+=== mbt-006 | MBT | 3 | NUM
+At Brightline Software, 60 percent of employees work on the engineering team and 50 percent have worked at the company for more than five years.
+? If the statements above are true, which one of the following must also be true?
+A) Some members of the engineering team have worked at the company for more than five years.
+B) Most employees who have worked at the company for more than five years are on the engineering team.
+C) Half of the engineering team has worked at the company for more than five years.
+D) No one outside the engineering team has worked at the company for more than five years.
+E) Some employees who are not on the engineering team have worked at the company for five years or less.
+* A
+> Sixty percent plus 50 percent is 110 percent, so the two groups must overlap by at least 10 percent of the company.
+- B: The overlap could be as small as 10 percent of employees, a minority of the long-serving group.
+- C: The overlap could be anywhere from 10 to 50 percent of employees.
+- D: Up to 40 percent could be long-serving non-engineers.
+- E: All of the non-engineers could be long-serving.
+
+=== mbt-007 | MBT | 3 | CON
+All of the paintings in the gallery's east wing are by living artists, and none of the paintings by living artists is for sale. Some of the paintings in the gallery are for sale.
+? Which one of the following can be properly inferred from the statements above?
+A) None of the gallery's paintings are by living artists.
+B) All of the paintings outside the east wing are for sale.
+C) Some of the gallery's paintings are not in the east wing.
+D) Some paintings by living artists are not in the east wing.
+E) Most of the gallery's paintings are for sale.
+* C
+> The paintings that are for sale can't be by living artists, so they can't be in the east wing. They must be elsewhere in the gallery.
+- A: The east wing's paintings are by living artists.
+- B: Some paintings outside the east wing may not be for sale.
+- D: Possible, but nothing requires it.
+- E: "Some" doesn't give us "most."
+
+=== mbt-008 | MBT | 4 | CON
+At Kessler College, every student who majors in chemistry takes organic chemistry, and no student who takes organic chemistry takes the course in film history. Some students in the film history course are biology majors.
+? If the statements above are true, which one of the following must also be true?
+A) No biology major takes organic chemistry.
+B) No chemistry major is also a biology major.
+C) Some students who take organic chemistry are biology majors.
+D) Every biology major takes the film history course.
+E) Some biology majors are not chemistry majors.
+* E
+> Film history students don't take organic chemistry, so they can't be chemistry majors. The biology majors in film history are therefore biology majors who aren't chemistry majors.
+- A: Biology majors outside film history could take organic chemistry.
+- B: A double major who skips film history is possible.
+- C: Possible, but nothing requires it.
+- D: Only some biology majors are known to take it.
+
+=== mbt-009 | MBT | 2 | NUM
+In 2010, 30 percent of the households in Linwood owned a dog. In 2020, 40 percent did. Linwood had the same number of households in both years.
+? If the statements above are true, which one of the following must also be true?
+A) There were more dogs in Linwood in 2020 than in 2010.
+B) Most households in Linwood owned a pet in 2020.
+C) Some households that owned a dog in 2010 also owned one in 2020.
+D) More of Linwood's households owned a dog in 2020 than in 2010.
+E) Linwood had the same population in 2010 and 2020.
+* D
+> With the same number of households, a larger share means a larger number.
+- A: Households could own fewer dogs each.
+- B: Forty percent isn't most, and other pets aren't mentioned.
+- C: The two groups could be entirely different households.
+- E: Households can grow or shrink while their number stays the same.
+
+=== mbt-010 | MBT | 3 | CON
+Unless a bill is approved by the finance committee, it cannot be brought to a vote in the legislature. The finance committee approves no bill that increases the budget deficit. The education bill was brought to a vote in the legislature.
+? If the statements above are true, which one of the following must also be true?
+A) The education bill was passed by the legislature.
+B) The education bill does not increase the budget deficit.
+C) Every bill approved by the finance committee is brought to a vote.
+D) The finance committee approved the education bill unanimously.
+E) The finance committee approves every bill that does not increase the deficit.
+* B
+> A vote required committee approval, and the committee never approves a bill that increases the deficit.
+- A: Being brought to a vote doesn't mean passing.
+- C: This reverses the first premise.
+- D: Nothing says how the committee voted.
+- E: This reverses the second premise.
+
+=== mbt-011 | MBT | 4 | CON
+Every trial run at the Oakmont Institute must be approved by its ethics board, and the board approves no trial that pays volunteers more than $500. The influenza challenge trial will succeed only if it recruits at least 40 volunteers, and it cannot recruit 40 volunteers unless it pays each of them more than $500.
+? If the statements above are true, which one of the following must also be true?
+A) The influenza challenge trial will not be run at the Oakmont Institute.
+B) No trial run at the Oakmont Institute recruits 40 volunteers.
+C) If the influenza challenge trial pays volunteers more than $500, it will succeed.
+D) The ethics board will not approve the influenza challenge trial.
+E) If the influenza challenge trial is run at the Oakmont Institute, it will not succeed.
+* E
+> Follow the chain: run at Oakmont, so approved, so pays $500 or less, so can't recruit 40, so can't succeed.
+- A: It could be run there and fail.
+- B: Other trials may need less pay to recruit volunteers.
+- D: The board could approve a low-paying version.
+- C: This reverses the last condition; paying more is necessary, not sufficient.
+
+=== mbt-012 | MBT | 1 | CON
+At the Pinecrest Inn, every room on the third floor has an ocean view, and every room with an ocean view costs more than $200 a night. The Kaplans are staying in a room at the Pinecrest Inn that costs $180 a night.
+? If the statements above are true, which one of the following must also be true?
+A) The Kaplans' room does not have a view.
+B) Every room that costs more than $200 a night has an ocean view.
+C) The Kaplans are not staying on the third floor.
+D) Rooms on the second floor cost less than $200 a night.
+E) The Pinecrest Inn has no rooms that cost less than $180 a night.
+* C
+> A third-floor room would have an ocean view and cost over $200. The Kaplans pay $180, so their room isn't on the third floor.
+- A: It just can't have an ocean view; a garden view is possible.
+- B: This reverses the second premise.
+- D: Nothing is said about other floors.
+- E: Nothing is said about the cheapest rooms.
+
+=== mbt-013 | MBT | 2 | NUM
+Over the past decade, the number of people working on farms in Calvia has fallen by 20 percent, while the total amount of food produced by Calvia's farms has risen by 10 percent.
+? If the statements above are true, which one of the following must also be true?
+A) The amount of food produced per farm worker in Calvia has risen over the past decade.
+B) Calvia's farms use more machinery than they did a decade ago.
+C) Calvia has fewer farms than it did a decade ago.
+D) Calvia imports less food than it did a decade ago.
+E) Farm workers in Calvia earn more than they did a decade ago.
+* A
+> More food from fewer workers means more food per worker.
+- B: Machinery is one likely explanation, not a necessity.
+- C: The number of farms isn't given.
+- D: Imports aren't mentioned.
+- E: Wages aren't mentioned.
+
+=== mbt-014 | MBT | 3 | CON
+In the Riverbend chess league, every player who wins the spring tournament is invited to the national qualifier, and no one who was invited to the national qualifier played in the league's summer exhibition. Dana played in the summer exhibition, and Malik won the spring tournament.
+? If the statements above are true, which one of the following must also be true?
+A) Dana did not play in the spring tournament.
+B) Malik will compete in the national qualifier.
+C) Everyone who played in the summer exhibition lost in the spring tournament.
+D) Malik did not play in the summer exhibition.
+E) Only players who won the spring tournament were invited to the national qualifier.
+* D
+> Malik won, so he was invited; no one invited played in the summer exhibition.
+- A: Dana can't have won, but she could have played and lost.
+- B: Being invited doesn't mean competing.
+- C: Some exhibition players may not have entered the spring tournament.
+- E: This reverses the first premise.
+
+=== mss-001 | MSS | 2 | CAU
+The hummingbirds that visit the feeders in Calloway Garden prefer red feeders to yellow ones, even when both hold identical sugar water. But when the red feeders were moved into the shade, the hummingbirds visited them far less often, while visits to the yellow feeders, which stayed in the sun, did not change.
+? Which one of the following is most strongly supported by the information above?
+A) Hummingbirds prefer yellow feeders to red ones when both are in the shade.
+B) Something other than a feeder's color affects how often hummingbirds visit it.
+C) Hummingbirds cannot see the color red in the shade.
+D) Hummingbirds prefer sugar water that has been warmed by the sun.
+E) Most hummingbirds in the garden visit only red feeders.
+* B
+> Moving the red feeders changed visits even though their color didn't change, so color isn't the only factor.
+- A: No test put both colors in the shade.
+- C: Possible, but the facts don't single this out.
+- D: Warmth is one guess among several.
+- E: Nothing suggests most birds avoid yellow feeders entirely.
+
+=== mss-002 | MSS | 4 | NUM
+For a decade, roughly the same number of new restaurants have opened in Drayton each year. Over the same period, however, the average number of years that a Drayton restaurant stays open has fallen sharply.
+? Which one of the following is most strongly supported by the information above?
+A) Restaurant rents in Drayton have risen over the past decade.
+B) Fewer people in Drayton eat at restaurants than did a decade ago.
+C) Most restaurants that opened in Drayton in the past decade have already closed.
+D) Drayton probably has fewer restaurants operating at any one time than it did a decade ago.
+E) New restaurants in Drayton are less successful than those in other cities.
+* D
+> If the same number open each year but each lasts a shorter time, fewer are open at any given moment.
+- A: Rents are one possible cause, but nothing points to them.
+- B: Customer numbers aren't given.
+- C: Shorter average lifespans don't tell us how many have closed.
+- E: No other cities are discussed.
+
+=== mss-003 | MSS | 1 | CAU
+In a study, two groups of students spent the same total time studying the same material. One group studied in a single three-hour session; the other studied in three one-hour sessions on different days. A week later, the second group remembered significantly more of the material.
+? Which one of the following is most strongly supported by the study's results?
+A) How study time is spread out can affect how much students remember.
+B) Students prefer to study in shorter sessions.
+C) Studying for more than an hour at a time is a waste of time.
+D) The students in the second group were more intelligent.
+E) Students who study for longer remember more.
+* A
+> Total time and material were the same; only the schedule differed, and recall differed with it.
+- B: Preferences weren't measured.
+- C: Far too strong; the long session still produced learning.
+- D: Nothing suggests the groups differed in ability.
+- E: Both groups studied for the same length of time.
+
+=== mss-004 | MSS | 3 | CAU
+Ecologist: In the lakes of the Ossa region, native trout populations declined wherever a nonnative perch was introduced, and nowhere else. In every one of those lakes, the perch feed heavily on the insect larvae that young trout depend on.
+? Which one of the following is most strongly supported by the ecologist's statements?
+A) The perch prey directly on adult trout.
+B) The trout will recover if the perch are removed.
+C) Trout in the Ossa region eat nothing but insect larvae.
+D) The perch were introduced in order to control the trout.
+E) Competition with the perch for food probably contributed to the trout's decline.
+* E
+> The declines track the perch exactly, and the perch eat what young trout need. Competition for food is the natural inference.
+- A: Nothing says the perch eat trout.
+- B: Recovery is a prediction the facts don't support.
+- C: Young trout depend on the larvae; that doesn't mean all trout eat nothing else.
+- D: Why the perch were introduced isn't stated.
+
+=== mss-005 | MSS | 3 | CAU
+Survey researcher: People who say they prefer locally grown produce do not, on average, buy more of it than people who express no preference. Yet in grocery stores that label which produce is locally grown, sales of local produce are higher than in stores that do not label it.
+? The researcher's statements most strongly support which one of the following?
+A) Most shoppers who prefer locally grown produce shop at stores that label it.
+B) Locally grown produce is fresher than other produce.
+C) Whether produce is labeled as locally grown can affect how much of it shoppers buy.
+D) Shoppers who express no preference buy more local produce than those who prefer it.
+E) Stores that label local produce charge less for it.
+* C
+> Stated preferences don't predict buying, but labeling goes with higher sales. That points to the label itself influencing purchases.
+- A: Where these shoppers shop isn't given.
+- B: Freshness isn't mentioned.
+- D: The groups buy about the same; neither buys more.
+- E: Prices aren't mentioned.
+
+=== mss-006 | MSS | 4 | NUM
+In Corran County, the percentage of adults with a college degree rose from 25 percent to 35 percent between 2000 and 2020. Over the same period, the number of adults in the county without a college degree also rose.
+? Which one of the following is most strongly supported by the information above?
+A) Most adults who moved to Corran County during that period had college degrees.
+B) Corran County's adult population was larger in 2020 than in 2000.
+C) More adults in the county earned a degree during the period than moved away.
+D) Colleges in Corran County enrolled more students in 2020 than in 2000.
+E) The percentage of adults in the county without a degree rose.
+* B
+> Adults without degrees fell from 75 to 65 percent of the total, yet their number rose. That's only possible if the total grew.
+- A: Growth could come from residents aging into adulthood rather than from newcomers.
+- C: Degree-earning and moving away aren't compared.
+- D: Enrollment isn't mentioned.
+- E: It fell from 75 to 65 percent.
+
+=== mss-007 | MSS | 4 | SRC
+Historian: A diary attributed to the merchant Tobias Wren describes a fire that destroyed Callow's town hall in 1652. Town records show that the hall burned in 1658 and record no earlier fire. The records also show that Wren died in 1655.
+? If the historian's statements are true, which one of the following is most strongly supported?
+A) Callow's town hall burned twice in the 1650s.
+B) The diary was written after 1658 by someone who had read the town records.
+C) The town records misstate the date of Wren's death.
+D) Diaries are generally less reliable than town records.
+E) If the town records are accurate and complete, Wren did not write the diary's account of the fire as an eyewitness.
+* E
+> If the records are right, there was no fire in 1652, and the 1658 fire came after Wren's death. Either way, he couldn't have watched the fire he describes.
+- A: The records mention no earlier fire.
+- B: One possibility among several; nothing points to the records.
+- C: Possible, but nothing favors this over other explanations.
+- D: A general claim the facts don't support.
+
+=== mss-008 | MSS | 1 | CAU
+Chef: When I cook pasta in a large pot with plenty of water, it rarely sticks together. When I use a small pot with little water, it often does, even if I stir it just as often.
+? The chef's statements most strongly support which one of the following?
+A) The amount of water pasta is cooked in can affect whether it sticks together.
+B) Stirring pasta does nothing to keep it from sticking.
+C) Pasta cooked in a large pot tastes better.
+D) Pasta should never be cooked in a small pot.
+E) Small pots heat water more slowly than large pots.
+* A
+> Stirring was held constant and the pot and water changed, along with the sticking.
+- B: Stirring was the same in both cases, so its effect wasn't tested.
+- C: Taste isn't mentioned.
+- D: Too strong; the chef only says it often sticks.
+- E: Heating speed isn't mentioned.
+
+=== mss-009 | MSS | 4 | VAL
+Most people who regularly give to charity say they give because they want to help others. Yet in experiments, people asked to donate in private, where no one would learn whether they gave, gave far less on average than people asked in front of their coworkers.
+? Which one of the following is most strongly supported by the information above?
+A) Most people who give to charity are lying about their motives.
+B) People give to charity only to impress others.
+C) Giving in front of coworkers makes people feel better about themselves.
+D) What people say motivates their giving does not fully explain how much they give.
+E) Charities should ask for donations only in public.
+* D
+> If helping others were the whole story, being watched wouldn't matter. Since it does, something beyond the stated motive affects giving.
+- A: Lying is too strong; people can be sincere and still be influenced by an audience.
+- B: "Only" is far too strong; people gave in private too.
+- C: Feelings weren't measured.
+- E: A recommendation the facts don't support.
+
+=== mss-010 | MSS | 3 | NUM
+For the past five summers, the Bellport ferry has carried more passengers each summer than the summer before. Yet the ferry company's summer revenue has fallen each year, even though it has never lowered its fares.
+? Which one of the following is most strongly supported by the information above?
+A) The ferry company has lost money each summer.
+B) The ferry's fares are higher than those of competing ferries.
+C) The average amount paid per summer passenger has fallen over the past five years.
+D) Fewer passengers rode the ferry in the winter.
+E) The ferry company will soon raise its fares.
+* C
+> More passengers and less revenue means less revenue per passenger. Unless the company's other income fell sharply, passengers must be paying less on average, perhaps through discounts or cheaper trips.
+- A: Revenue isn't profit; costs aren't given.
+- B: No competitors are mentioned.
+- D: Winter isn't discussed.
+- E: A prediction the facts don't support.
+
+=== mss-011 | MSS | 5 | CON
+Microbiologist: Every veltrin-resistant strain of bacteria we have tested carries both the gene marker R7 and a second gene, K2. Every tested strain that carries R7 but is not resistant to veltrin lacks K2.
+? Which one of the following is most strongly supported by the microbiologist's statements?
+A) Every tested strain that carries both R7 and K2 is resistant to veltrin.
+B) Every tested strain that carries K2 is resistant to veltrin.
+C) Most strains that carry R7 are resistant to veltrin.
+D) Strains that lack R7 cannot become resistant to veltrin.
+E) The K2 gene causes resistance to veltrin.
+* A
+> Take a tested strain with both genes. If it weren't resistant, it would be an R7 strain that isn't resistant, and those all lack K2. So it must be resistant. This actually follows with certainty.
+- B: A strain with K2 but not R7 could be non-resistant.
+- C: Proportions aren't given.
+- D: The claim is about tested strains, not about what's possible.
+- E: The data show association, not cause.
+
+=== mss-012 | MSS | 3 | PLAN
+Officials expected a new bypass around the town of Elkford to cut traffic on Elkford's Main Street in half. A year after the bypass opened, traffic on Main Street had fallen by only 10 percent, but the bypass carried far more traffic than officials had predicted.
+? Which one of the following is most strongly supported by the information above?
+A) The bypass was built in the wrong place.
+B) Most drivers prefer Main Street to the bypass.
+C) Traffic on Main Street will fall further in the coming years.
+D) Officials overestimated the number of drivers who use Main Street.
+E) Much of the bypass's traffic did not come from drivers who would otherwise have used Main Street.
+* E
+> Main Street lost far less traffic than expected while the bypass gained far more. The extra bypass traffic can't have come mostly from Main Street.
+- A: Location isn't evaluated.
+- B: Ninety percent still use it, but that doesn't show preference.
+- C: A prediction the facts don't support.
+- D: Nothing suggests the counts were wrong.
+
+=== mbf-001 | MBF | 3 | CON
+Every member of the Hilltop hiking club has climbed Mount Avery, and no one who has climbed Mount Avery is afraid of heights. Some members of the Hilltop hiking club are also members of the Eastside cycling club.
+? If the statements above are true, which one of the following CANNOT be true?
+A) Some members of the Eastside cycling club are afraid of heights.
+B) Some people who have climbed Mount Avery do not belong to the Hilltop club.
+C) Every member of the Eastside cycling club has climbed Mount Avery.
+D) Every member of the Eastside cycling club is afraid of heights.
+E) No member of the Eastside cycling club is afraid of heights.
+* D
+> The cyclists who are also Hilltop hikers have climbed Mount Avery, so they aren't afraid of heights. Not every cyclist can be.
+- A: Cyclists outside the hiking club could be.
+- B: Nothing limits climbing to club members.
+- C: Possible; nothing rules it out.
+- E: Possible; nothing rules it out.
+
+=== mbf-002 | MBF | 2 | NUM
+At Ridgeway High School, 70 percent of the seniors take calculus and 60 percent take physics.
+? If the statements above are true, which one of the following CANNOT be true?
+A) No senior takes both calculus and physics.
+B) Every senior who takes physics also takes calculus.
+C) Some seniors take neither calculus nor physics.
+D) Exactly half of the seniors take both courses.
+E) Most seniors who take calculus also take physics.
+* A
+> Seventy plus sixty is 130 percent, so at least 30 percent of seniors must take both.
+- B: Physics students could all be within the calculus group.
+- C: If the groups overlap heavily, up to 30 percent could take neither.
+- D: The overlap can be anywhere from 30 to 60 percent.
+- E: An overlap of 60 percent would be most of the calculus group.
+
+=== mbf-003 | MBF | 4 | CON
+A museum's policy allows it to lend a painting to another institution only if the painting is fully insured and has been examined by a conservator within the past year. No painting in the museum's collection that is more than three hundred years old has been examined by a conservator within the past year.
+? If the museum follows its policy and the statements above are true, which one of the following CANNOT be true?
+A) The museum lent a two-hundred-year-old painting to another institution today.
+B) A painting in the collection that is more than three hundred years old is fully insured.
+C) Today the museum lent a painting from its collection that is more than three hundred years old to another institution.
+D) Some paintings examined by a conservator within the past year are not insured.
+E) The museum has never lent a painting that is more than three hundred years old.
+* C
+> A loan today needs an examination within the past year, and no painting that old has had one.
+- A: Younger paintings may have been examined.
+- B: Insurance alone isn't restricted.
+- D: Nothing requires examined paintings to be insured.
+- E: Possible; nothing requires such a loan.
+
+=== mbf-004 | MBF | 4 | NUM
+In the town of Dunmore, the average household income rose last year while the median household income fell. No households moved into or out of Dunmore last year.
+? If the statements above are true, each of the following could be true EXCEPT:
+A) Some households in Dunmore had lower incomes last year than the year before.
+B) The incomes of Dunmore's highest-earning households rose sharply last year.
+C) Most households in Dunmore earned less last year than the year before.
+D) The total income of all Dunmore households rose last year.
+E) No household in Dunmore had a higher income last year than the year before.
+* E
+> With the same households, a rising average means total income rose, so at least one household must have earned more.
+- A: Consistent: the falling median suggests many did.
+- B: This is a typical way the average rises while the median falls.
+- C: Consistent: gains at the top can outweigh many small losses.
+- D: Must be true, since the average rose with the same number of households.
+
+=== mbf-005 | MBF | 2 | CON
+Every applicant for the Westlake fellowship must submit a writing sample, and any applicant whose writing sample is longer than twenty pages is automatically rejected. Joaquin was awarded the Westlake fellowship.
+? If the statements above are true, which one of the following must be false?
+A) Joaquin's writing sample was shorter than ten pages.
+B) Joaquin submitted a writing sample of twenty-five pages.
+C) Some applicants whose writing samples were under twenty pages were rejected.
+D) Joaquin applied for the fellowship in a previous year.
+E) Every applicant whose writing sample was under twenty pages was awarded the fellowship.
+* B
+> A sample over twenty pages means automatic rejection, and Joaquin wasn't rejected.
+- A: Short samples are allowed.
+- C: Short samples can still be rejected for other reasons.
+- D: Earlier applications aren't addressed.
+- E: Unlikely, but nothing makes it impossible.

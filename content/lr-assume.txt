@@ -1,0 +1,419 @@
+=== na-001 | NA | 2 | CAU
+Biologist: The population of red foxes in the Calder Valley has doubled since the valley's last wolf pack disappeared fifteen years ago. Wolves compete with foxes for prey and occasionally kill them. So the disappearance of the wolves is what allowed the fox population to grow.
+? Which one of the following is an assumption required by the biologist's argument?
+A) Foxes in the Calder Valley have no predators other than wolves.
+B) Wolves were the main cause of death among foxes before the wolf pack disappeared.
+C) The fox population would not have doubled over the past fifteen years if the wolves had remained in the valley.
+D) Fox populations in nearby valleys where wolves remain have not grown.
+E) The prey that wolves and foxes compete for has become more plentiful in the past fifteen years.
+* C
+> Negate C: the foxes would have doubled even with the wolves around. Then the wolves' disappearance wasn't what allowed the growth, and the conclusion collapses.
+- A: The argument works even if foxes have other predators; wolves only need to have been holding the population down.
+- B: Wolves needn't be the main cause of fox deaths to have limited the population.
+- D: Evidence from other valleys would help, but the argument doesn't depend on it.
+- E: More prey would be a rival explanation for the growth, so this hurts the argument rather than being assumed by it.
+
+=== na-002 | NA | 3 | PLAN
+Library director: Our branch's evening hours draw few visitors, yet staffing them costs more than any other part of our schedule. If we close at 6 p.m. instead of 9 p.m., the savings will let us buy far more new books, which will draw new visitors. So ending evening hours will increase the total number of people who use the library.
+? The library director's argument depends on assuming which one of the following?
+A) Most of the library's current visitors would rather have more new books than longer hours.
+B) The people who now visit the library in the evening will come during the day instead.
+C) Buying new books is the most effective way to attract new visitors.
+D) The new books will draw more new visitors than the number of evening visitors the library will lose.
+E) No other branch in the library system is open in the evening.
+* D
+> The plan gains some visitors and loses others. For the total to rise, the gain has to exceed the loss. Negate D and the total stays flat or falls.
+- A: The conclusion is about how many people use the library, not what current visitors prefer.
+- B: Helpful, but not required: the plan can still raise the total if the new visitors outnumber those lost.
+- C: The books only need to draw enough visitors, not be the best possible way to draw them.
+- E: Other branches have no bearing on how many people use this one.
+
+=== na-003 | NA | 2 | PLAN
+Many customers who buy Kestrel's electric kettle return it within a month, complaining that it is too loud. Kestrel's engineers have designed a new model that operates at half the volume of the current one. Therefore, once the new model replaces the current one, the rate at which Kestrel's kettles are returned will fall.
+? Which one of the following is an assumption on which the argument relies?
+A) The new model will not be returned for other reasons often enough to keep the overall return rate from falling.
+B) Most people who buy kettles care more about how loud a kettle is than about its price.
+C) The new model is quieter than any kettle sold by Kestrel's competitors.
+D) Customers who returned the current model will buy the new model.
+E) The current model is louder than the average electric kettle.
+* A
+> Fewer noise complaints only lower the overall return rate if the new model doesn't create new reasons for returns, such as a leaky lid, that cancel out the gain.
+- B: Noise only needs to be a reason for returns; it needn't outrank price for most buyers.
+- C: The comparison is with Kestrel's old kettle, not with competitors.
+- D: The return rate concerns whoever buys the new model, not past customers.
+- E: The old model only needs to be loud enough to prompt returns.
+
+=== na-004 | NA | 3 | TERM
+Editor: Our magazine should not publish Hollis's essay on urban gardening. We publish only essays whose factual claims are well supported, and the essay makes several claims about soil contamination for which Hollis offers no evidence.
+? The editor's argument requires assuming which one of the following?
+A) Hollis has no training in soil science.
+B) Readers of the magazine are not interested in soil contamination.
+C) Every essay the magazine has published offers evidence for each of its factual claims.
+D) If the essay's claims about soil contamination were well supported, the magazine would publish it.
+E) The essay's claims about soil contamination, for which Hollis offers no evidence, are not well supported.
+* E
+> The policy is about whether claims are well supported, but the evidence is only that the essay doesn't supply support. Those can come apart: a claim can be well established even if an essay doesn't cite the research. The editor has to assume they don't here.
+- A: Hollis's training doesn't decide whether the claims are well supported.
+- B: The argument rests on the magazine's standards, not on reader interest.
+- C: The past record isn't needed; the argument concerns the current policy.
+- D: This runs the policy backward. The editor only needs the essay to fail the standard.
+
+=== na-005 | NA | 3 | NUM
+Last year the Halvorsen Company replaced its diesel delivery trucks with electric vans, and the fleet's spending on fuel and electricity fell by 40 percent. Clearly, operating the electric vans costs Halvorsen less than operating the diesel trucks did.
+? Which one of the following is an assumption required by the argument?
+A) Electric vans can make as many deliveries per day as diesel trucks can.
+B) The fleet's other operating costs, such as maintenance and insurance, did not rise by more than its spending on fuel and electricity fell.
+C) The price of diesel fuel rose last year.
+D) Most delivery companies that switch to electric vans save money.
+E) Halvorsen's customers prefer to have their goods delivered by electric vehicles.
+* B
+> Energy is only one cost of running a fleet. If maintenance, insurance or other costs rose by more than energy spending fell, the vans would cost more to operate, not less.
+- A: The conclusion is about operating cost, which can fall even if the vans make fewer deliveries.
+- C: Fuel prices last year don't affect the comparison between the vans and the trucks.
+- D: The argument is about Halvorsen; other companies' results aren't needed.
+- E: Customer preferences have nothing to do with operating costs.
+
+=== na-006 | NA | 4 | CON
+Ecologist: A wetland can recover from a chemical spill only if the spill is contained within a week. The spill at Marsh Point was contained within five days, so the Marsh Point wetland will recover.
+? The ecologist's argument depends on assuming which one of the following?
+A) Most chemical spills in wetlands are contained within a week.
+B) The spill at Marsh Point involved less of the chemical than most spills do.
+C) A wetland that recovers from a spill will be as healthy as it was before the spill.
+D) Prompt containment is the only condition the Marsh Point wetland must meet in order to recover from the spill.
+E) If a spill is not contained within a week, the wetland will not recover.
+* D
+> The premise gives a necessary condition for recovery, and the argument treats it as enough. That works only if nothing else stands in the way, for example the type of chemical. Negate D and recovery is no longer guaranteed.
+- A: What happens with most spills is irrelevant to this one.
+- B: Size could matter, but the argument doesn't say the spill was small and doesn't need it.
+- C: The conclusion says the wetland will recover, not that it will return to full health.
+- E: This just restates the premise, so it isn't an unstated assumption.
+
+=== na-007 | NA | 2 | ANA
+Sixty years ago, Port Avery's waterfront district was revitalized after the city built a public market there. Today the Riverside neighborhood, like the waterfront then, has many empty storefronts. So building a public market in Riverside would revitalize the neighborhood.
+? Which one of the following is an assumption on which the argument relies?
+A) Riverside does not lack any feature that was essential to the market's success in revitalizing the waterfront district.
+B) Riverside has more empty storefronts than the waterfront district had sixty years ago.
+C) The public market on the waterfront is still operating today.
+D) Building a public market is the least expensive way to revitalize a neighborhood.
+E) Riverside residents would shop at a public market more often than at other stores.
+* A
+> An argument by analogy needs the two cases to be alike in the ways that matter. If Riverside lacks something the waterfront had, such as foot traffic from the port, the market may not work there.
+- B: The argument needs the neighborhoods to be similar, not Riverside to be worse off.
+- C: The market only needs to have revitalized the waterfront, whether or not it survives.
+- D: Cost isn't part of the argument.
+- E: Too strong. Residents needn't prefer the market to every other store for it to help.
+
+=== na-008 | NA | 3 | CAU
+A survey of 2,000 randomly selected employees of large companies found that those who work from home at least three days a week report higher job satisfaction than those who work in the office every day. So allowing employees to work from home at least three days a week would raise job satisfaction at large companies.
+? Which one of the following is an assumption required by the argument?
+A) Most employees of large companies would choose to work from home if allowed to.
+B) Employees of small companies are less satisfied with their jobs than employees of large companies.
+C) The higher satisfaction reported by those who work from home is not entirely due to differences between their jobs and the jobs of those who work in the office.
+D) Employees who report high job satisfaction are more productive than other employees.
+E) The survey also asked employees about their pay.
+* C
+> The survey shows a correlation. If the gap comes entirely from the kinds of jobs that allow remote work, such as senior or better-paid positions, then letting other employees work from home wouldn't change how satisfied they are.
+- A: Satisfaction can rise among those who take the option even if most employees wouldn't.
+- B: Small companies are outside the argument.
+- D: Productivity isn't part of the argument.
+- E: What else the survey asked doesn't affect the inference.
+
+=== na-009 | NA | 2 | PLAN
+Transit official: To reduce crowding on Line 4 during the morning rush, we will add two trains to the rush-hour schedule. The platforms can handle the extra trains, and we have enough cars and operators to run them. So the change will make rush-hour trains on Line 4 less crowded.
+? The official's argument depends on assuming which one of the following?
+A) Line 4 is more crowded during rush hour than any other line in the system.
+B) Most riders of Line 4 would rather have more frequent trains than lower fares.
+C) The fares paid by riders of the additional trains will cover the cost of running them.
+D) Some people now avoid Line 4 during rush hour because the trains are so crowded.
+E) The additional trains will not attract so many new riders that the trains remain as crowded as they are now.
+* E
+> More trains spread riders out only if ridership doesn't rise to fill them. If better service draws enough new riders, the trains stay just as crowded.
+- A: Line 4 only needs to be crowded, not the most crowded line.
+- B: Rider preferences don't affect whether the trains get less crowded.
+- C: Cost is a different question from crowding.
+- D: This points to riders who might come back, which threatens the plan rather than supporting it.
+
+=== na-010 | NA | 4 | TERM
+Critic: The film Harbor Lights won the festival's top prize, but it does not deserve to be called a masterpiece. A masterpiece must reward repeated viewing, and most critics who saw Harbor Lights a second time reported enjoying it less than they had the first time.
+? Which one of the following is an assumption on which the critic's argument depends?
+A) Most films that win the festival's top prize are masterpieces.
+B) That most critics enjoyed Harbor Lights less on a second viewing indicates that the film does not reward repeated viewing.
+C) Any film that rewards repeated viewing is a masterpiece.
+D) Critics who saw Harbor Lights only once enjoyed it more than critics who saw it twice.
+E) The festival's judges saw Harbor Lights only once.
+* B
+> The premise is about enjoyment; the standard is about rewarding repeated viewing. A film can be less fun the second time and still reward it with things you missed. The critic has to assume the first shows the second.
+- A: The prize is mentioned only as a contrast; the argument doesn't depend on it.
+- C: This reverses the critic's standard and isn't needed to show the film falls short.
+- D: The argument compares each critic's first and second viewings, not two groups of critics.
+- E: How the judges watched it has no bearing on whether it rewards repeated viewing.
+
+=== na-011 | NA | 3 | CAU
+Researchers found that among adults over 65, those who regularly do crossword puzzles score higher on memory tests than those who do not. The researchers concluded that doing crossword puzzles helps older adults preserve their memory.
+? The researchers' conclusion requires assuming which one of the following?
+A) The difference in scores is not entirely due to older adults with good memories being more likely to take up crossword puzzles.
+B) Crossword puzzles are the most effective activity for preserving memory.
+C) Adults under 65 who do crossword puzzles also score higher on memory tests.
+D) Older adults who do crossword puzzles also do other kinds of puzzles.
+E) The memory tests used by the researchers took less time than a typical crossword puzzle.
+* A
+> The causation might run the other way: people with sharp memories may simply enjoy crosswords more. If that explains the whole difference, the puzzles aren't preserving anything.
+- B: The puzzles only need to help, not to help most.
+- C: The conclusion is only about older adults.
+- D: If anything this raises the possibility that the other puzzles are responsible, so the argument doesn't assume it.
+- E: How long the tests took doesn't bear on what causes the difference in scores.
+
+=== na-012 | NA | 3 | VAL
+Some residents argue that the town should ban leaf blowers because they are noisy. But the town has never banned anything merely for being noisy: lawn mowers, motorcycles and fireworks are all legal here. So the town should not ban leaf blowers.
+? Which one of the following is an assumption required by the argument?
+A) Most residents do not object to the noise of leaf blowers.
+B) Leaf blowers are quieter than lawn mowers.
+C) The town has banned some things that are quieter than leaf blowers.
+D) Leaf blowers do not have some feature other than their noise that would justify banning them.
+E) If the town bans leaf blowers, it will also have to ban lawn mowers.
+* D
+> The argument only shows that noise alone has never been grounds for a ban. If leaf blowers have another problem, such as the dust and exhaust they throw up, a ban could be justified anyway.
+- A: The argument rests on the town's practice, not residents' feelings.
+- B: Too strong. Leaf blowers only need to be no worse than things the town allows.
+- C: This would undercut the argument, not support it.
+- E: The argument doesn't predict what a ban would lead to.
+
+=== na-013 | NA | 1 | PLAN
+To attract more young families, the town of Elm Ridge plans to build a new playground in Central Park. Since young families value safe places for children to play, the new playground will make the town more attractive to them.
+? The argument depends on assuming which one of the following?
+A) Central Park is the largest park in Elm Ridge.
+B) Young families value safe places to play more than they value good schools.
+C) Young families will regard the new playground as a safe place for children to play.
+D) The playground will be finished before any other new park facility.
+E) Most families who now live in Elm Ridge have young children.
+* C
+> The premise says families value safe places to play. That only helps if they see the new playground as one; if they think it's unsafe, it adds nothing.
+- A: The park's size isn't part of the argument.
+- B: The playground only needs to make the town more attractive, not matter more than schools.
+- D: Timing relative to other facilities doesn't matter.
+- E: The argument is about attracting new families, not who lives there now.
+
+=== na-014 | NA | 4 | NUM
+Over the past five years, the number of reported cases of a rare tick-borne illness in Ashford County has tripled. Public health officials conclude that the ticks that carry the illness have become more common in the county.
+? Which one of the following is an assumption on which the officials' conclusion depends?
+A) The illness is more dangerous than any other tick-borne illness found in the county.
+B) Ticks that carry the illness are more common in Ashford County than in neighboring counties.
+C) Most cases of the illness in the county are reported.
+D) The population of Ashford County has not grown at all in the past five years.
+E) The rise in reported cases is not due solely to doctors testing for the illness more often than they did five years ago.
+* E
+> Reported cases can rise because more cases are being caught, not because there are more cases. If more frequent testing explains the whole increase, it says nothing about the ticks.
+- A: The illness's severity isn't part of the argument.
+- B: The conclusion compares the county with its own past, not with its neighbors.
+- C: Even if only a fraction of cases is reported, a steady fraction would still show a real rise.
+- D: Too strong. A small rise in population couldn't explain a tripling, so some growth is compatible with the argument.
+
+=== na-015 | NA | 5 | CON
+Ethicist: A promise is binding only if the person who made it did so freely, and no one acts freely when acting under threat. Senator Dale promised to vote for the bill only after its sponsor threatened to expose a scandal. So Dale's promise is not binding.
+? The ethicist's argument requires assuming which one of the following?
+A) A promise made freely is always binding.
+B) Senator Dale was acting under the threat when making the promise.
+C) The sponsor would have exposed the scandal if Dale had refused to promise.
+D) Senator Dale would not have promised to vote for the bill had there been no threat.
+E) Threatening to expose a scandal is itself morally wrong.
+* B
+> The premises establish only that the promise came after the threat. To reach "not made freely," the ethicist needs Dale to have been under the threat when promising, rather than, say, after it had been withdrawn.
+- A: This reverses the first principle and could never show that a promise is not binding.
+- C: A threat can coerce whether or not it would actually have been carried out.
+- D: The principle turns on acting under threat, not on what Dale would have done otherwise, so the argument doesn't need this.
+- E: The wrongness of the threat plays no role in the reasoning.
+
+=== na-016 | NA | 3 | SAM
+Food critic: Restaurant guides that rank restaurants by diners' online reviews are unreliable, because the diners who bother to post reviews are mostly those who had an unusually good or unusually bad meal. The Gourmand Guide, by contrast, relies on anonymous visits by its own trained inspectors, so its rankings are reliable.
+? Which one of the following is an assumption required by the food critic's argument?
+A) Restaurants are generally unable to recognize the Gourmand Guide's inspectors and give them special treatment.
+B) The Gourmand Guide's inspectors visit more restaurants than the typical diner does.
+C) Diners who post reviews know less about food than trained inspectors do.
+D) Most diners rely on restaurant guides when choosing where to eat.
+E) Some restaurant guides that rely on diners' reviews are reliable.
+* A
+> The critic's worry about online reviews is that they reflect untypical meals. If restaurants can spot inspectors and give them the best table and the best cooking, the Guide's rankings rest on untypical meals too.
+- B: The number of visits isn't what makes the critic think the Guide is reliable.
+- C: The critic faults reviews for being unrepresentative, not uninformed.
+- D: How many diners use guides has nothing to do with whether a guide is reliable.
+- E: This conflicts with the critic's first claim.
+
+=== sa-001 | SA | 1 | CON
+Every member of the Ridgeview chess club has played in a regional tournament, and everyone who has played in a regional tournament has a national rating. So Tomás has a national rating.
+? The conclusion follows logically if which one of the following is assumed?
+A) Tomás has played in at least one tournament.
+B) Tomás is a member of the Ridgeview chess club.
+C) Most players with a national rating belong to a chess club.
+D) Everyone with a national rating has played in a regional tournament.
+E) Tomás has played against members of the Ridgeview chess club.
+* B
+> The premises form a chain: club member, then regional tournament, then national rating. Put Tomás at the start of the chain and he ends up with a rating.
+- A: "At least one tournament" needn't mean a regional one.
+- C: "Most" can't guarantee anything about Tomás.
+- D: This reverses the second premise and doesn't connect Tomás to the chain.
+- E: Playing against members doesn't make him one.
+
+=== sa-002 | SA | 3 | SAM
+Physician: Any treatment that reduces patients' pain without causing serious side effects should be offered to patients with chronic back pain. Calmora reduces pain, and in clinical trials no patient taking it had a serious side effect. So Calmora should be offered to patients with chronic back pain.
+? Which one of the following, if assumed, enables the physician's conclusion to be properly drawn?
+A) Calmora reduces pain more than any other treatment for chronic back pain.
+B) Most patients with chronic back pain would choose Calmora over other treatments.
+C) The clinical trials of Calmora included patients with chronic back pain.
+D) Any treatment that should be offered to patients with chronic back pain reduces their pain.
+E) If no patient in the clinical trials of a treatment had a serious side effect, the treatment does not cause serious side effects.
+* E
+> The principle needs a treatment that doesn't cause serious side effects; the evidence is only that none showed up in trials. E bridges exactly that gap, and the conclusion then follows.
+- A: The principle doesn't require the treatment to be the best.
+- B: Patient preference isn't part of the principle.
+- C: Who was in the trials doesn't establish that Calmora causes no serious side effects.
+- D: This reverses the principle and can't show that Calmora should be offered.
+
+=== sa-003 | SA | 3 | CON
+Some of the paintings in the Oberlin collection were painted by Vanne, and none of the paintings in the Oberlin collection is worth more than $10,000. Therefore, some of Vanne's paintings are not masterpieces.
+? The conclusion follows logically if which one of the following is assumed?
+A) Every masterpiece is worth more than $10,000.
+B) Every painting worth more than $10,000 is a masterpiece.
+C) Most of Vanne's paintings are in the Oberlin collection.
+D) No painting by Vanne is worth more than $10,000.
+E) Some masterpieces are worth less than $10,000.
+* A
+> Some Vanne paintings are worth $10,000 or less. If every masterpiece is worth more than that, those paintings can't be masterpieces.
+- B: This runs the wrong way: being cheap would then tell us nothing about being a masterpiece.
+- C: How many of Vanne's paintings are in the collection doesn't connect value to masterpieces.
+- D: Still says nothing about what counts as a masterpiece.
+- E: This makes the conclusion harder to reach, not easier.
+
+=== sa-004 | SA | 3 | CON
+Councilor: If the city raises parking fees downtown, more people will take the bus downtown. And if more people take the bus downtown, the bus system's revenue will rise. So if the city raises downtown parking fees, the bus system will be able to extend its evening service.
+? Which one of the following, if assumed, allows the councilor's conclusion to be properly inferred?
+A) If the bus system extends its evening service, more people will take the bus downtown.
+B) The bus system cannot extend its evening service unless its revenue rises.
+C) Raising parking fees is the only way to increase the number of people who take the bus downtown.
+D) Any rise in the bus system's revenue will enable it to extend its evening service.
+E) Most people who drive downtown would take the bus if parking fees were raised.
+* D
+> The premises carry us from higher fees to higher revenue. D supplies the last link, from higher revenue to extended service.
+- A: This runs from extended service to ridership, the wrong direction.
+- B: This makes revenue necessary for extended service, not enough for it.
+- C: Whether fees are the only way doesn't connect revenue to service.
+- E: Adds nothing beyond the first premise.
+
+=== sa-005 | SA | 4 | VAL
+Ethicist: It is wrong to deceive people in a way that harms them. When the Brightwater Clinic advertised its weight-loss program as "clinically proven," it deceived its patients, since no clinical trial of the program had ever been conducted. So the clinic acted wrongly.
+? The ethicist's conclusion follows logically if which one of the following is assumed?
+A) Some patients enrolled in the program because of the clinic's advertisement.
+B) The program was no more effective than other weight-loss programs.
+C) The deception in the clinic's advertisement harmed at least some of the clinic's patients.
+D) It is not wrong to deceive people in a way that does not harm them.
+E) Clinics have a greater duty than other businesses not to deceive.
+* C
+> The principle condemns deception that harms. The premises establish deception but never harm. C supplies it.
+- A: Enrolling because of the ad doesn't show anyone was harmed; the program might have worked well.
+- B: Being no better than other programs isn't the same as causing harm.
+- D: This addresses harmless deception, which can't establish that this deception was wrong.
+- E: Comparing duties doesn't establish harm.
+
+=== sa-006 | SA | 2 | CON
+Every newspaper columnist who has won the Garner Prize has written about local politics. Lena Okoye has never written about local politics. So she has not won the Garner Prize.
+? The conclusion follows logically if which one of the following is assumed?
+A) Lena Okoye is a newspaper columnist.
+B) Some newspaper columnists who have written about local politics have not won the Garner Prize.
+C) Most winners of the Garner Prize have also written about national politics.
+D) Lena Okoye has written about state politics.
+E) Everyone who has written about local politics has won the Garner Prize.
+* A
+> The rule covers only columnists. If Okoye is a columnist, then winning would mean she wrote about local politics, which she hasn't, so she hasn't won.
+- B: This says nothing about Okoye.
+- C: National politics doesn't connect to the rule.
+- D: State politics isn't local politics, so it changes nothing.
+- E: This reverses the rule and says nothing about people who haven't written about local politics.
+
+=== sa-007 | SA | 4 | CON
+Ecologist: No species can survive in the Tarn Basin unless it can tolerate long droughts, and every species that can tolerate long droughts either stores water or goes dormant in dry periods. The marsh warbler does neither. So the marsh warbler will not be found in the Tarn Basin.
+? Which one of the following, if assumed, enables the ecologist's conclusion to be properly drawn?
+A) Some species that can tolerate long droughts neither store water nor go dormant.
+B) The marsh warbler cannot tolerate long droughts.
+C) Every species that stores water can survive in the Tarn Basin.
+D) The Tarn Basin has long droughts more often than any nearby region does.
+E) A species will be found in the Tarn Basin only if it can survive there.
+* E
+> The premises show that the warbler can't survive in the basin, but the conclusion is that it won't be found there. A migrating bird could pass through a place it can't live in. E closes that gap.
+- A: This contradicts the second premise.
+- B: This already follows from the premises, so it adds nothing; the gap is between surviving and being found.
+- C: This concerns species that store water, which the warbler doesn't.
+- D: The comparison with other regions doesn't matter.
+
+=== sa-008 | SA | 3 | PLAN
+Economist: Norland will cut its income tax rate next year. Every time Norland has cut its income tax rate, consumer spending there has risen the following year. So consumer spending in Norland will rise the year after next.
+? The economist's conclusion follows logically if which one of the following is assumed?
+A) Consumer spending in Norland has never fallen in a year following an income tax cut.
+B) Any cut in Norland's income tax rate will be followed by a rise in consumer spending in Norland the following year.
+C) Consumer spending in Norland rises only in years following an income tax cut.
+D) Next year's cut will be larger than any previous cut.
+E) Most economists expect consumer spending in Norland to rise the year after next.
+* B
+> A past pattern doesn't guarantee the future. B turns the pattern into a rule that covers next year's cut, and the conclusion follows.
+- A: Still about the past, and "never fallen" is weaker than "risen."
+- C: This makes a cut necessary for a rise, not sufficient.
+- D: A larger cut doesn't guarantee anything without a rule linking cuts to spending.
+- E: Expectations aren't guarantees.
+
+=== sa-009 | SA | 3 | VAL
+Some patrons object that the Stillwater Library's new data-collection policy violates their privacy. But the policy collects only information that patrons voluntarily provide when they sign up for a library card. So the policy does not violate patrons' privacy.
+? Which one of the following, if assumed, allows the conclusion to be properly drawn?
+A) Most patrons are not concerned about their privacy.
+B) The library does not share patrons' information with anyone.
+C) Patrons are told about the policy when they sign up for a library card.
+D) Collecting only information that people have voluntarily provided never violates their privacy.
+E) Some library policies violate patrons' privacy.
+* D
+> The premise describes the policy; the conclusion classifies it as not violating privacy. D is the principle that connects the two.
+- A: Whether patrons are concerned doesn't settle whether their privacy is violated.
+- B: Helpful, but not enough: collecting information could violate privacy even if it isn't shared.
+- C: Being told about a policy doesn't make it acceptable.
+- E: This doesn't say anything about this policy.
+
+=== sa-010 | SA | 4 | NUM
+Last year, 40 percent of the residents of Corvale who bought a new car bought an electric one. This year, the same number of residents bought a new car as last year. So more residents of Corvale bought an electric car this year than last year.
+? The conclusion follows logically if which one of the following is assumed?
+A) Sales of electric cars in Corvale have risen every year for the past five years.
+B) Electric cars cost less this year than last year.
+C) This year, more than 40 percent of the residents of Corvale who bought a new car bought an electric one.
+D) Fewer residents of Corvale bought gasoline-powered cars this year than last year.
+E) Corvale's population grew this year.
+* C
+> With the same number of buyers both years, more electric buyers means a larger share. C supplies that larger share.
+- A: A trend doesn't guarantee this year's numbers.
+- B: Lower prices make it likely, not certain.
+- D: Fewer gasoline cars doesn't mean more electric ones; the difference could be hybrids.
+- E: The number of buyers is already fixed, so population doesn't matter.
+
+=== sa-011 | SA | 4 | CON
+Philosopher: Anyone who is truly wise knows the limits of their own knowledge, and no one who knows the limits of their own knowledge is dogmatic. It follows that no one who seeks fame is truly wise.
+? The philosopher's conclusion follows logically if which one of the following is assumed?
+A) Anyone who knows the limits of their own knowledge is truly wise.
+B) Everyone who seeks fame is dogmatic.
+C) Most people who seek fame are dogmatic.
+D) Some people who are dogmatic do not seek fame.
+E) Anyone who is dogmatic seeks fame.
+* B
+> Chain it backward: dogmatic, so not aware of their limits, so not wise. If everyone who seeks fame is dogmatic, nobody who seeks fame is wise.
+- A: This reverses the first premise and doesn't involve fame.
+- C: "Most" leaves room for a wise fame-seeker.
+- D: This doesn't say anything about people who seek fame.
+- E: This reverses what's needed: it says nothing about fame-seekers who aren't dogmatic.
+
+=== sa-012 | SA | 4 | SRC
+Historian: Any account of an event written by someone who did not witness it is secondhand. The chronicle of the Siege of Veria was written thirty years after the siege ended. Therefore, the chronicle is a secondhand account.
+? Which one of the following, if assumed, enables the historian's conclusion to be properly drawn?
+A) Most accounts written long after an event are secondhand.
+B) Secondhand accounts are less reliable than firsthand ones.
+C) The author of the chronicle relied on the reports of people who witnessed the siege.
+D) Any account written by someone who witnessed the event it describes is firsthand.
+E) The author of the chronicle was born after the Siege of Veria ended.
+* E
+> Writing thirty years later doesn't mean the author wasn't there; a witness could write a memoir decades on. If the author was born after the siege, they couldn't have witnessed it, and the rule applies.
+- A: "Most" can't guarantee this case.
+- B: Reliability is irrelevant to whether the account is secondhand.
+- C: Relying on witnesses is consistent with also being one.
+- D: This addresses firsthand accounts and can't show that this one is secondhand.

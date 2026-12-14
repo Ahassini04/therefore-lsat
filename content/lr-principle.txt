@@ -1,0 +1,239 @@
+=== pa-001 | PA | 3 | VAL
+A journalist should not publish information obtained from a confidential source unless the information concerns a matter of public importance and the journalist has confirmed it with at least one other source.
+? Which one of the following judgments most closely conforms to the principle above?
+A) Reyes should publish what her confidential source told her about the mayor's health, since she confirmed it with the mayor's doctor.
+B) Chen should not publish what a confidential source told him about the governor's budget plans, since no one else has been willing to confirm it.
+C) Ito should publish a confidential source's account of a city contract, because it concerns a matter of public importance.
+D) Okafor should not publish what she learned from public records about a factory's safety violations, because she has not confirmed it.
+E) Malik should publish what a confidential source told him about a school board vote, since he confirmed it with two board members.
+* B
+> The principle only lists conditions that must be met before publishing. Chen fails one, confirmation, so the principle says he shouldn't publish.
+- A: The principle never says when a journalist should publish, only when they shouldn't.
+- C: The principle can't require publication, and this information hasn't been confirmed anyway.
+- D: Public records aren't a confidential source, so the principle doesn't apply.
+- E: Again, meeting the conditions doesn't make publishing required.
+
+=== pa-002 | PA | 3 | VAL
+An employer is justified in requiring employees to work overtime only if the employer pays them a higher rate for the extra hours and gives them at least a week's notice.
+? Which one of the following judgments is most strongly supported by the principle above?
+A) Sun Bakery was justified in requiring overtime last month, since it paid employees a higher rate for the extra hours.
+B) Tri-County Hospital was justified in requiring its nurses to work overtime, since it gave them two weeks' notice and paid them a higher rate.
+C) Delmar Foods was not justified in requiring overtime, since some employees did not want the extra hours.
+D) Quill Press was not justified in paying a higher rate for overtime, since it gave no notice.
+E) Ortiz Construction was not justified in requiring its crew to work overtime last weekend, since it told them about the extra hours only two days in advance.
+* E
+> A week's notice is required for overtime to be justified. Two days isn't enough, so the requirement wasn't justified.
+- A: Meeting one condition doesn't satisfy both, and even meeting both wouldn't guarantee justification.
+- B: The principle gives requirements, not a guarantee; meeting them doesn't prove the overtime was justified.
+- C: Employees' wishes aren't part of the principle.
+- D: The principle is about requiring overtime, not about paying for it.
+
+=== pa-003 | PA | 2 | VAL
+People who borrow something should return it in at least as good condition as when they borrowed it, unless the owner has agreed otherwise.
+? Which one of the following judgments conforms most closely to the principle above?
+A) Since his neighbor had not agreed to anything else, Theo should have repaired the scratch he put on the neighbor's ladder before returning it.
+B) Since Hana returned the book she borrowed in better condition than she found it, she need not thank the owner.
+C) Since his sister agreed he could keep her bicycle for a month, Sam does not need to return it.
+D) Since Ruth bought her drill from a friend, she should return it in good condition.
+E) Since Leo's roommate left the dishes dirty, Leo may borrow the roommate's car without asking.
+* A
+> Theo borrowed the ladder, damaged it, and had no agreement excusing him, so the principle says he should have returned it in its original condition.
+- B: Thanking the owner isn't part of the principle.
+- C: The principle concerns the condition of returned items, not whether to return them.
+- D: Ruth bought the drill; she didn't borrow it.
+- E: The principle says nothing about when borrowing is allowed.
+
+=== pa-004 | PA | 3 | VAL
+A government agency should release a document to the public if doing so would serve the public interest, unless releasing it would endanger someone's safety or reveal private information about an individual.
+? Which one of the following judgments is most strongly supported by the principle above?
+A) The transport agency should not release its report on the city's bridges, since the report criticizes the agency.
+B) The health agency should release the medical records of the first patient in a disease outbreak, since the public is curious about the outbreak.
+C) The housing agency should not release its inspection reports, since no one has asked for them.
+D) The environmental agency should release its study of pollution in the city's river, since the study would help residents protect their health and contains nothing private or dangerous to anyone.
+E) The police should release the name of a witness to a crime, since doing so would serve the public interest.
+* D
+> The study serves the public interest, and neither exception applies, so the principle calls for releasing it.
+- A: Criticism of the agency isn't an exception.
+- B: Medical records are private information, which the principle excludes.
+- C: Whether anyone asked is irrelevant under the principle.
+- E: Naming a witness could endanger the witness, which is an exception.
+
+=== pa-005 | PA | 4 | VAL
+When two people claim the same object and neither can prove it belongs to them, it should go to the one who has cared for it longer, unless the other person needs it more urgently.
+? Which one of the following judgments most closely conforms to the principle above?
+A) Two cousins claim their grandmother's piano, and neither can prove it is theirs. Since Ella plays it more often, she should get it.
+B) Two roommates claim a lamp. Since Jon has a receipt showing he bought it, the lamp should go to Jon.
+C) Two neighbors claim a stray cat that neither can prove is theirs. Maya has fed and sheltered it for two years; Ben has fed it for three months and needs it no more urgently than she does. So the cat should go to Maya.
+D) Two coworkers claim a desk chair that neither can prove is theirs. Since Raj needs it more urgently because of his back, it should go to whoever has used it longer.
+E) Two siblings claim a bicycle that neither can prove is theirs. Since Lena has cared for it longer, she should get it, even though her brother urgently needs it to get to work.
+* C
+> Neither can prove ownership, Maya has cared for the cat longer, and Ben has no more urgent need. The principle gives the cat to Maya.
+- A: How often each uses the piano isn't the test.
+- B: Jon can prove it's his, so the principle doesn't apply.
+- D: The principle would give the chair to Raj, not to whoever used it longer.
+- E: The brother's urgent need is the exception, so the principle favors him.
+
+=== pa-006 | PA | 3 | VAL
+It is wrong to take credit for an idea suggested by someone else, unless that person has agreed to let you present it as your own.
+? Which one of the following judgments most closely conforms to the principle above?
+A) Kim acted wrongly in presenting a plan at the meeting, because the plan had flaws.
+B) Paolo did nothing wrong in presenting his own idea, even though a coworker later had the same idea.
+C) Ines acted wrongly in using a colleague's idea, even though she credited the colleague for it.
+D) Omar did nothing wrong in presenting his intern's suggestion as his own, because he supervises the intern.
+E) Lucia acted wrongly when she told her manager that the cost-cutting plan was her own idea, since her assistant had suggested it and had not agreed to let her claim it.
+* E
+> Lucia took credit for her assistant's idea without the assistant's agreement, which is exactly what the principle condemns.
+- A: Flaws in a plan aren't the issue.
+- B: The principle only identifies wrongs; it can't establish that Paolo did nothing wrong.
+- C: Ines gave credit, so she didn't take it.
+- D: Being a supervisor isn't an exception in the principle.
+
+=== pa-007 | PA | 4 | VAL
+A city should preserve a historic building if it is architecturally significant or is associated with an important historical event, but not if preserving it would cost more than building a comparable new structure, unless the building is the last surviving example of its style in the city.
+? Which one of the following judgments most closely conforms to the principle above?
+A) The city should preserve the Marlowe Theater, an architecturally significant building and the last surviving Art Deco building in the city, even though preserving it would cost more than building a comparable new theater.
+B) The city should preserve Grange Hall, where the city's founding charter was signed, even though preserving it would cost more than building a comparable new hall.
+C) The city should not preserve the Lyle Mansion, since it is not the last surviving example of its style.
+D) The city should preserve the old train depot, since preserving it would cost less than building a new depot.
+E) The city should not preserve the Hart Building, an architecturally significant office tower, since preserving it would cost less than building a comparable new tower.
+* A
+> The theater is significant, and although preservation costs more than new construction, it's the last of its style, so the exception to the exception applies.
+- B: Preservation costs more and the hall isn't said to be the last of its style, so the principle says not to preserve it.
+- C: Not being the last of its style matters only when preservation costs more; we aren't told it does.
+- D: Low cost alone isn't enough; the depot must also be significant or historic.
+- E: A significant building that is cheaper to preserve should be preserved.
+
+=== pj-001 | PJ | 2 | VAL
+Parent: My son's soccer coach benched him for an entire game because he missed a practice to attend his grandmother's birthday party. The coach should not have done that, since my son told the coach in advance that he would miss the practice.
+? Which one of the following principles, if valid, most helps to justify the parent's reasoning?
+A) Coaches should give every player equal playing time.
+B) Family events are more important than sports.
+C) A player who tells the coach in advance that he will miss a practice should not be penalized for missing it.
+D) Coaches should not penalize players for missing practice unless the absence harms the team.
+E) Players who miss a practice should be benched for only part of a game.
+* C
+> The parent's reason is the advance notice. C turns that reason into a rule that makes the benching wrong.
+- A: Equal playing time would condemn the benching, but it ignores the advance notice the parent relies on, and goes much further.
+- B: Ranking family over sports doesn't say what the coach may do.
+- D: We don't know whether the absence harmed the team.
+- E: This would allow some penalty, which the parent rejects.
+
+=== pj-002 | PJ | 3 | VAL
+Ethicist: When Dr. Moreno learned that a drug she had been prescribing might cause liver damage, she told her patients immediately, even though the evidence was preliminary and the drug's manufacturer urged her to wait. She was right to do so.
+? Which one of the following principles, if valid, most helps to justify the ethicist's judgment?
+A) Physicians should tell patients about evidence that a treatment may be harmful as soon as they learn of it, even if the evidence is not yet conclusive.
+B) Physicians should not prescribe drugs that might cause harm.
+C) Drug manufacturers should disclose all of their research on their products.
+D) Patients should seek a second opinion about any drug they take.
+E) Physicians should follow manufacturers' advice about their products.
+* A
+> The judgment praises telling patients right away despite weak evidence. A says exactly that is what physicians should do.
+- B: This concerns prescribing, not informing patients.
+- C: Manufacturers' duties don't justify Moreno's choice.
+- D: Patients' duties don't bear on her choice.
+- E: This would condemn her for not waiting.
+
+=== pj-003 | PJ | 3 | VAL
+Council member: The city should not sell the vacant lot on Third Street to the developer who made the highest offer. The second-highest bidder, a community land trust, would build affordable housing there, and the difference between the two offers is small.
+? Which one of the following principles, if valid, most helps to justify the council member's argument?
+A) Cities should never sell public property to private developers.
+B) A city should always accept the highest offer for public property.
+C) Affordable housing is the most important use of vacant land.
+D) Community land trusts should be given public property free of charge.
+E) When selling public property, a city should accept a somewhat lower offer from a buyer who will use the property in a way that better serves the public.
+* E
+> The argument weighs a small price difference against a public benefit. E says to accept the slightly lower offer in that case.
+- A: Too sweeping, and the argument relies on the small price gap, which this ignores.
+- B: This contradicts the conclusion.
+- C: A ranking of uses doesn't address the price trade-off.
+- D: Nothing in the argument involves giving land away.
+
+=== pj-004 | PJ | 4 | VAL
+Editor: We should not print the letter from the reader who accuses the mayor of taking bribes. The reader offers no evidence, and printing an unsupported accusation of a crime could seriously damage the mayor's reputation.
+? Which one of the following principles, if valid, most helps to justify the editor's reasoning?
+A) A newspaper should print every letter from readers that concerns public officials.
+B) A newspaper should not print an accusation of wrongdoing that is unsupported by evidence if printing it could seriously harm the reputation of the person accused.
+C) A newspaper should print an accusation against a public official only after the official has had a chance to respond.
+D) A newspaper should print accusations only from readers who give their full names.
+E) Readers who make accusations in letters should be required to give their evidence to the police.
+* B
+> B combines the editor's two reasons, no evidence and serious harm, into a rule that forbids printing.
+- A: This contradicts the conclusion.
+- C: Whether the mayor responded isn't part of the editor's reasoning.
+- D: We don't know whether the reader gave a name.
+- E: Police involvement isn't relevant to printing.
+
+=== pj-005 | PJ | 3 | VAL
+Tenant: My landlord should return my security deposit in full. The only damage to the apartment when I moved out was a few small nail holes from hanging pictures, and such holes are the kind of minor wear that comes from ordinary use.
+? Which one of the following principles, if valid, most helps to justify the tenant's argument?
+A) Landlords should inspect apartments before tenants move in.
+B) Tenants should not hang pictures without the landlord's permission.
+C) A security deposit should be returned within thirty days.
+D) A landlord should not withhold any part of a security deposit to pay for minor wear resulting from ordinary use of an apartment.
+E) Tenants are responsible for repairing any damage they cause before moving out.
+* D
+> The tenant classifies the holes as ordinary wear; D says such wear can't reduce the deposit.
+- A: Inspections don't bear on the deposit here.
+- B: This would cut against the tenant.
+- C: Timing isn't the issue; the amount is.
+- E: This would put the repair on the tenant.
+
+=== pj-006 | PJ | 4 | VAL
+Hiring manager: Although Patel scored slightly lower than Ruiz on our written test, we should hire Patel. In the interview, Patel showed a much better grasp of the problems our team faces, and the test measures only general skills.
+? Which one of the following principles, if valid, most helps to justify the manager's reasoning?
+A) When choosing between candidates, an employer should give more weight to evidence of how well each understands the specific job than to a small difference in measures of general ability.
+B) Employers should hire the candidate who scores highest on written tests.
+C) An employer should hire whichever candidate has more experience.
+D) Employers should interview every candidate who takes the written test.
+E) Candidates who score lower on tests should be given a second chance.
+* A
+> The manager trades a slight test gap for a big advantage in job-specific understanding. A says to weigh it that way.
+- B: This favors Ruiz.
+- C: Experience isn't mentioned.
+- D: Interviewing everyone doesn't decide between the two.
+- E: A second chance doesn't justify hiring Patel.
+
+=== pj-007 | PJ | 3 | VAL
+Museum director: Although the painting would sell for millions, we should not sell it to cover our budget shortfall. It was donated on the understanding that it would remain on public display, and selling it would break faith with the donor.
+? Which one of the following principles, if valid, most helps to justify the director's reasoning?
+A) Museums should display every painting they own.
+B) Donors should be consulted before any donated item is displayed.
+C) An institution should not sell a donated item in a way that goes against the understanding on which it was donated, even to meet a financial need.
+D) A museum should sell items from its collection only to other museums.
+E) Budget shortfalls should be covered by raising admission prices.
+* C
+> The director's reason is the donor's understanding, and C makes that override financial need.
+- A: Display policy doesn't address selling.
+- B: Consulting about display isn't the issue.
+- D: This would allow a sale to another museum, which the director rejects regardless of buyer.
+- E: Another way to raise money doesn't make selling wrong.
+
+=== pj-008 | PJ | 4 | VAL
+Teacher: Although Sam's essay contains several factual errors, I should not lower his grade for them. The assignment asked students to argue persuasively for a position, and the errors do not affect the strength of his argument.
+? Which one of the following principles, if valid, most helps to justify the teacher's reasoning?
+A) Factual errors should always lower a student's grade.
+B) Teachers should not grade essays on their persuasiveness.
+C) Students who make factual errors should be allowed to revise their work.
+D) Teachers should correct factual errors in students' essays.
+E) A grade should reflect how well the work meets the goals of the assignment and should not be lowered for flaws that do not bear on those goals.
+* E
+> The teacher ties the grade to the assignment's goal, persuasion, and sets aside flaws that don't affect it. E states that rule.
+- A: This contradicts the teacher.
+- B: The assignment is about persuasiveness.
+- C: Revision isn't at issue.
+- D: Correcting errors is different from grading them.
+
+=== pj-009 | PJ | 3 | VAL
+Ethicist: Grenville knew that his friend's business partner was planning to cheat her, and he said nothing because he did not want to get involved. Although he did nothing to help the partner cheat her, Grenville acted wrongly, since warning his friend would have cost him nothing.
+? Which one of the following principles, if valid, most helps to justify the ethicist's reasoning?
+A) It is wrong to help someone commit a dishonest act.
+B) If someone could prevent harm to a friend at no cost to themselves, it is wrong not to do so.
+C) People should avoid getting involved in their friends' business affairs.
+D) It is wrong to stay silent about wrongdoing only if one benefits from it.
+E) A person is responsible for harm to a friend only if the person caused the harm.
+* B
+> The ethicist's reason is that a warning was free. B makes failing to give a free warning wrong.
+- A: Grenville didn't help.
+- C: This would excuse Grenville.
+- D: He didn't benefit, so this would excuse him.
+- E: He didn't cause the harm, so this would excuse him.

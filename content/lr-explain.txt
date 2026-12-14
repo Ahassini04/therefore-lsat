@@ -1,0 +1,209 @@
+=== px-001 | PX | 2 | CAU
+After the city of Halden lowered the speed limit on its residential streets from 30 to 20 miles per hour, the number of traffic accidents on those streets increased.
+? Which one of the following, if true, most helps to explain the result described above?
+A) Most drivers on residential streets obeyed the new speed limit.
+B) Accidents at lower speeds cause fewer injuries.
+C) Several other cities have lowered their residential speed limits.
+D) Residents had campaigned for lower speed limits for years.
+E) Shortly after the limits were lowered, the main road through the area closed for repairs, sending much of its traffic onto residential streets.
+* E
+> Far more cars on residential streets means more chances for accidents, even if each car is driven more slowly.
+- A: If drivers slowed down, the rise is even more puzzling.
+- B: Severity isn't the puzzle; the number of accidents is.
+- C: Other cities don't explain Halden's result.
+- D: The campaign's history explains the change in limits, not the accidents.
+
+=== px-002 | PX | 3 | CAU
+Over the past decade, the number of people in Corvin diagnosed with skin cancer each year has risen steadily, even though the percentage of Corvin residents who say they regularly use sunscreen has also risen steadily.
+? Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A) Sunscreen is now sold in more stores than it was a decade ago.
+B) Skin cancer typically develops decades after the sun exposure that causes it.
+C) Most people who use sunscreen apply it correctly.
+D) People in Corvin spend more time indoors than they did a decade ago.
+E) Some kinds of skin cancer are more dangerous than others.
+* B
+> Today's diagnoses reflect sun exposure from decades ago, before sunscreen use rose. The benefits of sunscreen wouldn't show up yet.
+- A: Availability doesn't explain rising diagnoses.
+- C: Correct use makes the rise more puzzling.
+- D: Less sun exposure deepens the puzzle.
+- E: Types of cancer don't explain the trend.
+
+=== px-003 | PX | 4 | CAU
+In a study, surgical patients whose hospital rooms had a view of trees needed fewer doses of pain medication than patients whose rooms faced a brick wall. Yet when the hospital later moved all of its surgical patients into rooms with views of trees, the average number of doses per patient did not decline.
+? Which one of the following, if true, most helps to explain why the average did not decline?
+A) Patients said they enjoyed the views of trees.
+B) Most of the hospital's surgical patients are elderly.
+C) Some patients had asked for rooms with views of trees.
+D) In the study, the rooms with views of trees had been used mainly for patients recovering from minor operations.
+E) Pain medication became more expensive after the move.
+* D
+> If the tree-view rooms held patients with minor operations, those patients needed less medication because of their surgery, not their view. Giving everyone a view would change nothing.
+- A: Enjoyment suggests the view should help, deepening the puzzle.
+- B: Age applies to both groups and explains nothing.
+- C: Requests don't explain the lack of change.
+- E: Price doesn't affect how many doses patients need.
+
+=== px-004 | PX | 2 | NUM
+Despite a 30 percent rise in the price of coffee beans last year, the café chain Beanhouse increased its profits on coffee drinks.
+? Which one of the following, if true, most helps to explain how Beanhouse increased its profits?
+A) Beanhouse sold far more coffee drinks last year than the year before, and beans account for only a small part of the cost of each drink.
+B) Other café chains also faced higher prices for coffee beans.
+C) Beanhouse uses higher-quality beans than its competitors.
+D) The price of milk also rose last year.
+E) Beanhouse's profits on food fell last year.
+* A
+> If beans are a small part of each drink's cost, a big jump in their price barely dents the margin, and selling many more drinks raises total profit.
+- B: Rivals' costs don't explain Beanhouse's profits.
+- C: Pricier beans make the result more surprising.
+- D: Another rising cost deepens the puzzle.
+- E: Food profits are a separate matter.
+
+=== px-005 | PX | 3 | CAU
+Mapleton built a public swimming pool to reduce drownings in the river that runs through town, where many residents swim in summer. In the two summers since the pool opened, river drownings have not declined.
+? Which one of the following, if true, most helps to explain why the drownings have not declined?
+A) The pool has been popular with Mapleton's residents.
+B) The pool cost more to build than the town had estimated.
+C) Most of the drownings in the river involve people who were boating or fishing, not swimming.
+D) The river is shallower in summer than in spring.
+E) The pool has lifeguards on duty whenever it is open.
+* C
+> The pool can only draw away swimmers. If most river drownings involve boaters and anglers, it can't do much about them.
+- A: Popularity makes the result more puzzling.
+- B: Cost doesn't affect drownings.
+- D: Seasonal depth doesn't explain why the pool didn't help.
+- E: Lifeguards at the pool don't explain the river.
+
+=== px-006 | PX | 4 | NUM
+Last year the average salary of employees at Corbett Manufacturing rose by 5 percent. Yet every employee who worked at Corbett throughout the year received either no raise or a raise smaller than 5 percent.
+? Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A) Corbett's profits rose last year.
+B) Salaries at other manufacturers rose by more than 5 percent.
+C) Some employees received bonuses in addition to their salaries.
+D) Corbett hired several new employees at entry-level salaries.
+E) Last year Corbett laid off many of its lowest-paid employees.
+* E
+> Removing the lowest salaries raises the average even if no one's pay goes up much.
+- A: Profits don't explain the average.
+- B: Other companies are irrelevant.
+- C: Bonuses aren't salary.
+- D: New low salaries would pull the average down.
+
+=== px-007 | PX | 3 | CAU
+Researchers found that drivers using hands-free phones were just as likely to miss a traffic signal as drivers holding phones to their ears. Yet in regions that banned handheld phones while driving but allowed hands-free ones, accident rates fell after the bans took effect.
+? Which one of the following, if true, most helps to explain the drop in accidents?
+A) After the bans, many drivers in those regions stopped making calls while driving rather than switching to hands-free phones.
+B) Hands-free phones are increasingly built into new cars.
+C) Most drivers believe that hands-free phones are safer than handheld ones.
+D) Drivers who use any kind of phone are more likely to have accidents than those who don't.
+E) The bans were enforced with fines.
+* A
+> The bans helped not by moving drivers to hands-free phones, which are just as distracting, but by getting many to stop calling while driving altogether.
+- B: More hands-free use would not reduce accidents, according to the research.
+- C: Beliefs about safety don't make hands-free phones safer.
+- D: True of phones in general, but it doesn't explain why accidents fell.
+- E: Fines explain compliance, but complying by switching to hands-free wouldn't help.
+
+=== px-008 | PX | 3 | NUM
+A national survey found that people in rural areas report eating more fresh vegetables than people in cities. Yet per person, far more fresh vegetables are sold in city grocery stores than in rural ones.
+? Which one of the following, if true, most helps to reconcile these findings?
+A) City residents eat in restaurants more often than rural residents.
+B) Fresh vegetables cost more in cities.
+C) Rural grocery stores carry a wider variety of vegetables.
+D) Many rural residents get their vegetables from their own gardens or from farm stands rather than from grocery stores.
+E) The survey included more city residents than rural residents.
+* D
+> Grocery sales miss vegetables people grow themselves or buy at farm stands, which are more common in rural areas.
+- A: Restaurant meals would mean less grocery buying in cities, deepening the puzzle.
+- B: Price doesn't explain the quantities.
+- C: Variety would, if anything, mean more rural sales.
+- E: The findings are per person, so group sizes don't matter.
+
+=== px-009 | PX | 3 | CAU
+When the Brookfield Zoo replaced the bars on its gorilla enclosure with glass walls, giving visitors a clearer view, the number of visitors who stopped at the enclosure rose. But the average time visitors spent watching the gorillas fell.
+? Which one of the following, if true, most helps to explain the change in viewing time?
+A) Gorillas are the zoo's most popular animal.
+B) With more people stopping, the area in front of the enclosure became crowded, and visitors moved on sooner so that others could see.
+C) The glass walls are cleaned every morning.
+D) Before the change, most visitors who stopped at the enclosure were children.
+E) The zoo's overall attendance fell after the glass was installed.
+* B
+> The clearer view drew more people, and the crowding that resulted shortened each visit.
+- A: Popularity doesn't explain shorter visits.
+- C: Clean glass would make viewing easier.
+- D: Who used to stop doesn't explain the change.
+- E: Lower attendance would ease crowding, deepening the puzzle.
+
+=== px-010 | PX | 3 | PLAN
+To encourage conservation, the city of Dorran began charging a higher rate for household water use above a set monthly amount. Afterward, residents' total water use fell, but the city's revenue from water charges rose.
+? Which one of the following, if true, most helps to explain the rise in revenue?
+A) Residents' water use had been rising before the new rates.
+B) The city spent the extra revenue on repairing water mains.
+C) Most households cut back only slightly and still used more than the set amount each month.
+D) Some households cut their water use below the set amount.
+E) Commercial water users were not affected by the new rates.
+* C
+> Households still paying the higher rate on much of their water can pay more in total even while using a little less.
+- A: Past trends don't explain this year's revenue.
+- B: How revenue was spent doesn't explain why it rose.
+- D: Those households pay less, deepening the puzzle.
+- E: Commercial users' charges didn't change.
+
+=== px-011 | PX | 5 | NUM
+The overall death rate from heart disease is higher in Varden than in Kessa. Yet in every age group, Varden's death rate from heart disease is lower than Kessa's.
+? Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A) Doctors in Varden are better trained than doctors in Kessa.
+B) Heart disease is the leading cause of death in both places.
+C) Kessa has more hospitals per person than Varden does.
+D) Varden has a larger population than Kessa.
+E) A much larger share of Varden's population is elderly than of Kessa's.
+* E
+> Death rates from heart disease climb steeply with age. If Varden has many more old people, its overall rate can be higher even though each age group does better.
+- A: Better doctors explain the lower rates by age, not the higher overall rate.
+- B: True of both places, so it explains no difference.
+- C: More hospitals in Kessa deepens the puzzle.
+- D: These are rates, so total population doesn't matter.
+
+=== px-012 | PX | 3 | CAU
+Captive parrots are often fed kaolin, a white clay that protects them from toxins in seeds. Yet wild parrots in the Lorell region, whose diet contains few toxic seeds, eat clay from riverbanks more often than wild parrots in regions where toxic seeds are common.
+? Which one of the following, if true, most helps to explain the behavior of the Lorell parrots?
+A) The plants of the Lorell region are low in sodium, and the clay on its riverbanks provides sodium that the parrots' diet lacks.
+B) Kaolin is found in most river valleys.
+C) Captive parrots are usually fed seeds that are not toxic.
+D) Toxic seeds taste bitter to parrots.
+E) Lorell's parrots eat a wider variety of fruit than parrots elsewhere.
+* A
+> Clay can serve more than one purpose. In Lorell, it supplies a nutrient missing from the parrots' food.
+- B: Availability doesn't explain why Lorell's parrots eat more.
+- C: Captive diets don't explain wild behavior.
+- D: Taste explains why parrots avoid toxic seeds, not why they eat clay.
+- E: A varied diet doesn't explain eating clay.
+
+=== px-013 | PX | 2 | PLAN
+Although the Greenway Mall added 500 parking spaces last year, shoppers complain that finding a parking space there has become harder.
+? Which one of the following, if true, most helps to explain the shoppers' complaints?
+A) Most shoppers at the mall arrive by car.
+B) Parking at the mall is free.
+C) Some shoppers come to the mall by bus.
+D) Last year the mall also opened a large movie theater whose patrons often park for hours at a time.
+E) The mall has more stores than any other mall in the area.
+* D
+> Moviegoers parking for hours can take up more spaces than the new lot added.
+- A: True before and after, so it doesn't explain the change.
+- B: Free parking didn't change.
+- C: Bus riders don't take spaces.
+- E: The number of stores didn't change.
+
+=== px-014 | PX | 2 | PLAN
+Lowell Hardware's sales of snow shovels rose sharply this winter, even though the region got less snow than in any winter in the past decade.
+? Which one of the following, if true, most helps to explain the rise in sales?
+A) Lowell Hardware raised the price of its snow shovels this year.
+B) Lowell Hardware's main competitor, which used to sell most of the region's snow shovels, closed last fall.
+C) Last winter brought heavy snow to the region.
+D) Lowell Hardware also sells road salt.
+E) Many residents of the region hire services to clear their driveways.
+* B
+> Even with less demand overall, Lowell could sell more if it inherited its rival's customers.
+- A: Higher prices make higher sales more puzzling.
+- C: A heavy winter last year means people already had shovels.
+- D: Salt doesn't explain shovel sales.
+- E: Hiring help would reduce shovel sales.

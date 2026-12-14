@@ -177,3 +177,183 @@ E) treats the tenants' complaints as evidence that the increase is unfair
 - C: Larger increases elsewhere would, if anything, help the manager's case.
 - D: A future change in the law doesn't affect this year's increase.
 - E: The manager sets the complaints aside; the argument doesn't treat them as evidence.
+
+=== fl-013 | FL | 2 | CON
+Instructor: Any student who scores above 90 on the final exam will receive a certificate of distinction. Priya scored 86 on the final exam, so she will not receive a certificate of distinction.
+? The reasoning in the instructor's argument is flawed because it
+A) fails to explain why a score above 90 deserves a certificate
+B) takes for granted that the final exam was a fair measure of what students learned
+C) overlooks the possibility that a student could earn the certificate in some way other than by scoring above 90 on the final exam
+D) presumes without justification that a score of 86 is lower than a score of 90
+E) treats one instructor's opinion as enough to establish who will receive a certificate
+* C
+> Scoring above 90 is enough to earn the certificate, but the instructor treats it as the only way to earn it. Priya might still qualify by some other route, such as an outstanding project.
+- A: Whether the policy is justified has no bearing on whether the conclusion follows from it.
+- B: The fairness of the exam doesn't affect what follows from the rule as stated.
+- D: 86 is lower than 90; that step is fine.
+- E: The instructor states a rule; no appeal to anyone's opinion is involved.
+
+=== fl-014 | FL | 3 | TERM
+In her annual report, the city auditor praised the committee that drafted the new zoning code as the most efficient committee in the city's history. Therefore, each member of that committee must be an unusually efficient worker.
+? The reasoning in the argument is flawed because the argument
+A) takes for granted that the city auditor is qualified to judge the efficiency of committees
+B) overlooks the possibility that the new zoning code is poorly written
+C) presumes that the committee would have been less efficient with different members
+D) fails to consider that other committees may have been praised in earlier reports
+E) infers that each member of a group has a characteristic merely because the group as a whole has it
+* E
+> A committee can be efficient because of how its work was divided or led, even if some of its members are not efficient workers. What is true of a whole need not be true of each of its parts.
+- A: Relying on the auditor's assessment isn't the problem; even if she is right about the committee, nothing follows about each member.
+- B: The quality of the code is a separate question from how efficient the members were.
+- C: The argument makes no claim about what other members would have done.
+- D: Praise for other committees in other years doesn't affect the inference from the group to its members.
+
+=== fl-015 | FL | 4 | NUM
+Last year cyclists were involved in 12 percent of the traffic accidents in Millbrook, up from 8 percent the year before. Clearly, cycling in Millbrook became more dangerous last year.
+? The argument's reasoning is most vulnerable to criticism on the grounds that it
+A) overlooks the possibility that far more people cycled in Millbrook last year than the year before
+B) takes for granted that accidents involving cyclists are more serious than other traffic accidents
+C) fails to consider that some accidents involve more than one cyclist
+D) presumes that the accident figures for Millbrook are typical of other towns
+E) relies on figures from only two years
+* A
+> A larger share of accidents doesn't show that each ride became riskier. If many more people cycled last year, cyclists would be involved in more accidents even if cycling were no more dangerous per trip, or even less.
+- B: The argument concerns how often cyclists are in accidents, not how serious those accidents are.
+- C: Accidents involving several cyclists don't explain the change in the share.
+- D: The conclusion is only about Millbrook.
+- E: Comparing last year with the year before is exactly what the conclusion is about.
+
+=== fl-016 | FL | 3 | SRC
+The Daily Ledger is the most trustworthy newspaper in the country. After all, a recent Ledger editorial reported that the paper's fact-checking standards are stricter than those of any other newspaper, and a newspaper as trustworthy as the Ledger would not print a false claim about its own standards.
+? The argument's reasoning is flawed because the argument
+A) appeals to the popularity of a newspaper to establish its reliability
+B) generalizes from a single editorial to the newspaper's coverage as a whole
+C) fails to define what makes a newspaper trustworthy
+D) takes for granted the very conclusion it is trying to establish
+E) attacks the reputation of other newspapers instead of defending the Ledger
+* D
+> The evidence for the Ledger's trustworthiness is the Ledger's own claim, and that claim can be believed only if the Ledger is already trustworthy. The argument assumes what it sets out to prove.
+- A: The argument says nothing about how many people read or trust the paper.
+- B: The editorial is cited for what it says about the paper's standards, not as a sample of its coverage.
+- C: However trustworthiness is defined, the reasoning would still be circular.
+- E: Saying the Ledger's standards are stricter than others' is a comparison, not an attack, and it isn't the flaw.
+
+=== fl-017 | FL | 2 | PLAN
+Mayor: The town's budget can no longer cover the cost of running both the public pool and the public library. Since the library serves far more residents than the pool does, we must close the pool.
+? Which one of the following most accurately describes a flaw in the mayor's reasoning?
+A) It assumes that residents who use the pool do not also use the library.
+B) It fails to consider options other than closing one of the two facilities.
+C) It takes for granted that the library costs more to run than the pool does.
+D) It treats the mayor's own preference as though it were the preference of most residents.
+E) It confuses the number of residents who use a facility with the number who could use it.
+* B
+> The mayor presents a choice between closing the pool and closing the library, but there may be other ways to close the gap: shorter hours at both, higher fees, or new revenue.
+- A: Overlap between the two groups of users doesn't undermine the mayor's comparison.
+- C: Nothing in the argument depends on which facility costs more.
+- D: The mayor bases the decision on how many residents each facility serves, not on personal preference.
+- E: The argument concerns actual users throughout.
+
+=== fl-018 | FL | 2 | SRC
+Opponents of the plan to spray the herbicide Clearfield along the roads of the Mill Creek bird sanctuary claim that it endangers songbirds. But no study has ever shown that Clearfield harms songbirds. So spraying it in the sanctuary poses no danger to them.
+? The argument is most vulnerable to criticism on the grounds that it
+A) attacks the motives of the plan's opponents rather than their claim
+B) fails to consider that Clearfield may harm other wildlife in the sanctuary
+C) assumes that what is true of songbirds is true of all birds
+D) relies on studies whose methods it does not describe
+E) treats the lack of evidence that Clearfield is harmful as evidence that it is harmless
+* E
+> That no study has found harm may mean only that no one has looked, or that the studies done didn't involve songbirds. The absence of proof of harm is not proof of safety.
+- A: The argument says nothing about why the opponents object.
+- B: The conclusion concerns songbirds, so harm to other wildlife wouldn't make it false.
+- C: The argument is about songbirds throughout and draws no conclusion about other birds.
+- D: The argument cites no studies at all; its point is that none have found harm.
+
+=== fl-019 | FL | 1 | SRC
+A recent poll found that 70 percent of adults in the country believe that cracking one's knuckles causes arthritis. With so many people in agreement, the belief must be correct.
+? The reasoning in the argument is flawed because the argument
+A) takes the fact that many people hold a belief as enough to show that the belief is true
+B) fails to consider that some people who crack their knuckles never develop arthritis
+C) relies on a poll whose sample may have been too small
+D) presumes that arthritis has only one cause
+E) does not specify how often a person must crack their knuckles to develop arthritis
+* A
+> How widely a belief is held says little about whether it is true. The poll measures opinion, not the medical facts.
+- B: Even a real cause needn't affect everyone, so this wouldn't count against the belief.
+- C: Nothing suggests the sample was small, and even a perfect poll would measure only what people believe.
+- D: The belief is that knuckle cracking causes arthritis, not that it is the only cause.
+- E: A missing detail about frequency isn't what makes the reasoning bad.
+
+=== fl-020 | FL | 4 | TERM
+Researchers reported that a new tutoring method produced a statistically significant improvement in students' reading scores. Since a significant improvement is a large one, schools that adopt the method can expect their students' reading scores to improve dramatically.
+? The argument's reasoning is flawed because the argument
+A) concludes that the new method is better than every other tutoring method
+B) relies on research conducted by people who may have favored the new method
+C) shifts from one sense of the word "significant" to another
+D) overlooks the possibility that some students improved more than others
+E) fails to say how the improvement in reading scores was measured
+* C
+> In statistics, a significant improvement is one that is unlikely to be due to chance, and it can be tiny. The argument slides into the everyday sense, in which significant means large, to predict dramatic gains.
+- A: The argument makes no comparison with other methods.
+- B: Nothing suggests the researchers were biased, and the error doesn't depend on who did the research.
+- D: Variation among students doesn't touch the confusion about what "significant" means.
+- E: Leaving out how scores were measured isn't what makes the conclusion unwarranted.
+
+=== fl-021 | FL | 1 | SAM
+My grandfather smoked a pack of cigarettes a day for sixty years and lived to be 94. So the warnings that smoking shortens people's lives are greatly exaggerated.
+? Which one of the following most accurately describes a flaw in the argument?
+A) It relies on the testimony of a person who may not remember events accurately.
+B) It assumes that the grandfather would have lived longer had he not smoked.
+C) It fails to consider that the warnings may have been issued by reputable organizations.
+D) It draws a general conclusion from a single case that may be unusual.
+E) It presumes that people who live to 94 are healthy throughout their lives.
+* D
+> One long-lived smoker doesn't show that smoking fails to shorten lives in general. The warnings are about risks and averages, which a single, possibly exceptional, case can't refute.
+- A: Nothing suggests the facts about the grandfather are wrong; the problem is what they're used to show.
+- B: The argument implies the opposite: that smoking didn't shorten his life.
+- C: Who issued the warnings has no bearing on whether one case refutes them.
+- E: The argument concerns how long people live, not how healthy they are along the way.
+
+=== fl-022 | FL | 3 | CON
+All of the region's most successful restaurants employ a full-time pastry chef. Since Bellweather Bistro has just hired a full-time pastry chef, it will soon be among the region's most successful restaurants.
+? The reasoning in the argument is flawed because the argument
+A) fails to consider that a restaurant's success depends partly on its location
+B) treats something that all of the most successful restaurants have as though having it were enough to make a restaurant successful
+C) presumes that the region's most successful restaurants all serve the same kind of food
+D) relies on a sample of restaurants that is too small to support a general conclusion
+E) assumes that Bellweather Bistro is not already successful
+* B
+> Employing a pastry chef is something the most successful restaurants have in common: at most a requirement for success, not a guarantee of it. Plenty of struggling restaurants may employ pastry chefs too.
+- A: Location may matter, but the argument would fail even if it didn't; the error is treating a shared feature as a sufficient one.
+- C: The argument says nothing about what kind of food the restaurants serve.
+- D: The premise covers all of the most successful restaurants; no sample is involved.
+- E: The conclusion implies that Bellweather isn't yet among the most successful, but that isn't a flaw.
+
+=== fl-023 | FL | 3 | CAU
+In January, Eastport replaced the streetlights in its downtown district with much brighter ones. Over the next six months, the number of burglaries reported downtown fell by 20 percent compared with the same months a year earlier. The brighter lights must have deterred burglars.
+? The argument is most vulnerable to criticism on the grounds that it
+A) fails to specify how much brighter the new streetlights are
+B) relies on reported burglaries, which may not include every burglary that occurred
+C) assumes that the new lights were installed throughout the entire town
+D) presumes that a 20 percent decline is large enough to matter
+E) overlooks the possibility that burglaries fell just as much in areas where the lights were not replaced
+* E
+> A drop that follows the new lights doesn't show that the lights caused it. If burglaries fell by a similar amount everywhere at the same time, because of the economy or changes in policing, say, the lights are getting credit for a decline that would have happened anyway.
+- A: How much brighter the lights are doesn't settle whether they caused the decline.
+- B: Unreported burglaries were presumably missing from both years' figures, so they don't explain the change.
+- C: The argument concerns only the downtown district.
+- D: The problem is attributing the decline to the lights, not its size.
+
+=== fl-024 | FL | 2 | SRC
+Councilor Okafor has proposed lowering the speed limit on three residential streets near the elementary school. But a town that tries to drive cars off its streets will strangle its local businesses, which depend on customers who drive. So the council should reject Okafor's proposal.
+? The reasoning in the argument is flawed because the argument
+A) misrepresents the proposal it criticizes and then attacks the misrepresented version
+B) takes for granted that the town's businesses depend on customers who drive
+C) fails to provide evidence that lower speed limits make streets safer
+D) presumes that Okafor has a personal stake in the proposal
+E) relies on a comparison between the town and towns that have banned cars
+* A
+> Okafor proposed slower speeds on three streets, not driving cars out of town. The argument refutes a far more extreme position than the one actually on the table.
+- B: The argument states this as a premise; even granting it, the conclusion doesn't follow, because the proposal isn't what is attacked.
+- C: The argument opposes the proposal; it has no need to show the proposal's benefits.
+- D: The argument says nothing about Okafor's motives.
+- E: No other towns are mentioned.

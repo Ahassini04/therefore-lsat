@@ -1,0 +1,599 @@
+=== st-001 | ST | 2 | CAU
+Hospital administrator: Since we began playing calm music in our waiting rooms last spring, the number of patient complaints about long waits has dropped by half. The music evidently makes waits seem shorter.
+? Which one of the following, if true, most strengthens the administrator's argument?
+A) Some patients find calm music annoying.
+B) The hospital receives more complaints about billing than about waits.
+C) Other hospitals that play music in their waiting rooms receive fewer complaints than this hospital does.
+D) The average time patients spent waiting did not decrease after the music began.
+E) Patients who complain about long waits tend to be those who wait the longest.
+* D
+> The obvious rival explanation is that waits actually got shorter. D rules that out, leaving the music's effect on how long waits feel as the best explanation.
+- A: This cuts against the argument, if anything.
+- B: The comparison with billing complaints doesn't bear on why wait complaints fell.
+- C: Other hospitals' complaint levels say nothing about what changed here.
+- E: This describes who complains, not why there are fewer complaints now.
+
+=== st-002 | ST | 3 | CAU
+A nutrition researcher found that among 500 office workers who volunteered for her study, those who ate breakfast every day were less likely to report afternoon fatigue than those who skipped it. She concluded that eating breakfast reduces afternoon fatigue.
+? Which one of the following, if true, most strengthens the researcher's conclusion?
+A) When participants who had always skipped breakfast began eating it every day, they reported less afternoon fatigue than before.
+B) Most participants who ate breakfast every day also drank coffee in the morning.
+C) Office workers report afternoon fatigue more often than people in other occupations.
+D) Some participants who ate breakfast every day still reported frequent afternoon fatigue.
+E) Participants who skipped breakfast tended to sleep fewer hours than those who ate it.
+* A
+> The study shows a correlation; A shows that changing the cause changes the effect in the same people. That's much harder to explain away.
+- B: Coffee is a rival explanation, so this weakens the argument.
+- C: Comparing occupations doesn't bear on what breakfast does.
+- D: A tendency doesn't need to hold for everyone, so this changes nothing.
+- E: Sleep is a rival explanation for the fatigue.
+
+=== st-003 | ST | 3 | CAU
+Paleontologist: The giant ground sloths of South America died out about 10,000 years ago, shortly after humans arrived on the continent. Some scientists blame a warming climate at the time, but I believe that human hunting was the cause.
+? Which one of the following, if true, provides the most support for the paleontologist's view?
+A) The climate of South America warmed considerably around 10,000 years ago.
+B) Ground sloths were among the largest mammals in South America.
+C) Many other large South American mammals also died out about 10,000 years ago.
+D) Some human settlements from that period contain no sloth bones.
+E) On islands that humans did not reach until thousands of years later, ground sloths survived the same warming and died out only after humans arrived.
+* E
+> The islands separate the two explanations: they warmed at the same time but had no humans. The sloths there survived the warming and vanished only when people arrived, which points to people.
+- A: This supports the rival climate explanation.
+- B: Size alone doesn't favor either explanation.
+- C: Both humans and climate change could explain a broad die-off.
+- D: This mildly suggests humans didn't hunt sloths, so it weakens the view.
+
+=== st-004 | ST | 2 | PLAN
+City planner: Installing protected bike lanes on Grant Avenue will reduce the number of cyclists injured there, because cyclists will be physically separated from car traffic.
+? Which one of the following, if true, most strengthens the planner's argument?
+A) Grant Avenue carries more car traffic than any other street in the city.
+B) In comparable cities, streets that got protected bike lanes saw injuries to cyclists fall, even though more people began cycling on those streets.
+C) Many cyclists in the city now avoid Grant Avenue.
+D) Protected bike lanes cost more to build than painted ones.
+E) Most injuries to cyclists in the city occur at intersections.
+* B
+> B shows the plan working elsewhere, and working even though the lanes attracted more cyclists, which would otherwise be a reason to expect more injuries.
+- A: Heavy traffic explains why the street is dangerous, not whether the lanes will help.
+- C: If those cyclists return, injuries could rise; this doesn't help.
+- D: Cost is irrelevant to whether injuries will fall.
+- E: If lanes don't protect intersections, this weakens the plan.
+
+=== st-005 | ST | 3 | CAU
+Tavria's wine exports rose by 30 percent last year. A government spokesperson credits the trade agreement that Tavria signed with its neighbors the year before.
+? Which one of the following, if true, most strengthens the spokesperson's explanation?
+A) Tavria's wine production rose last year.
+B) The agreement reduced tariffs on many goods besides wine.
+C) Tavria's wine exports to countries not covered by the agreement did not increase last year.
+D) The quality of Tavria's wine has improved in recent years.
+E) Wine is one of Tavria's largest exports.
+* C
+> If exports rose only to the agreement's members, the agreement is the likely reason. Had exports risen everywhere, something else, such as better wine or lower prices, would be the more likely cause.
+- A: Higher production is needed for higher exports either way; it doesn't point to the agreement.
+- B: The agreement's other effects don't bear on wine.
+- D: Better wine is a rival explanation.
+- E: Wine's importance doesn't explain why its exports rose.
+
+=== st-006 | ST | 3 | SRC
+Art historian: The unsigned portrait recently found in a Lisbon attic is very likely the work of the seventeenth-century painter Inês Correia. Its brushwork and use of color closely match those of her known portraits.
+? Which one of the following, if true, most strengthens the art historian's argument?
+A) Analysis of the canvas and paint shows that the portrait was made during the years when Correia was working.
+B) Several of Correia's students closely imitated her brushwork and use of color.
+C) Correia signed most of her known portraits.
+D) Portraits by Correia sell for far more than portraits by her contemporaries.
+E) The attic where the portrait was found belonged to a family that collected paintings.
+* A
+> A stylistic match could come from a later imitator or forger. Dating the materials to Correia's working years rules out much of that.
+- B: Students who copied her style are rival candidates, so this weakens the argument.
+- C: An unsigned portrait is less likely to be hers if she usually signed her work.
+- D: High prices give forgers a motive; that doesn't help.
+- E: A collecting family could have owned anyone's work.
+
+=== st-007 | ST | 4 | CAU
+In a large city, neighborhoods with more trees along their streets have lower rates of childhood asthma. Researchers hypothesize that the trees reduce asthma by filtering pollutants from the air.
+? Which one of the following, if true, most supports the researchers' hypothesis?
+A) Some tree species produce pollen that can trigger asthma attacks.
+B) Wealthier neighborhoods in the city tend to have more trees and better access to medical care.
+C) Adults in the city have lower asthma rates than children.
+D) The link between trees and lower asthma rates held even among neighborhoods with similar household incomes and traffic levels.
+E) Many neighborhoods with few trees have parks nearby.
+* D
+> Leafy neighborhoods might simply be richer or quieter. D shows that the link survives when those differences are held constant, making it more likely that the trees themselves matter.
+- A: Pollen works against the hypothesis.
+- B: Wealth and medical care are rival explanations, so this weakens.
+- C: The hypothesis concerns children in different neighborhoods, not adults versus children.
+- E: Parks don't bear on the trees along the streets.
+
+=== st-008 | ST | 3 | PLAN
+Grocery executive: Each year our stores throw away tons of fruit and vegetables that are slightly blemished but perfectly edible. If we sell this produce at a discount instead, we will reduce our losses.
+? Which one of the following, if true, most strengthens the executive's argument?
+A) Some shoppers are reluctant to buy blemished produce.
+B) The chain's competitors also throw away blemished produce.
+C) Blemished produce spoils faster than unblemished produce.
+D) Many customers who now buy full-price produce would switch to the discounted produce.
+E) Most shoppers who would buy the discounted produce would not otherwise have bought full-price produce from the chain.
+* E
+> The risk is that cheap blemished produce takes sales from full-price produce. E rules that out, so the discounted sales are mostly new revenue.
+- A: Reluctant buyers make the plan less effective.
+- B: What competitors do doesn't affect this chain's losses.
+- C: Faster spoilage makes the produce harder to sell.
+- D: This is the risk of lost full-price sales, so it weakens.
+
+=== st-009 | ST | 2 | SAM
+A poll of 400 registered voters in Brenton found that 58 percent support building a new stadium downtown. The stadium's backers conclude that most of Brenton's voters support the stadium.
+? Which one of the following, if true, most strengthens the backers' argument?
+A) The stadium would be paid for partly by a tax on hotel rooms.
+B) The 400 voters were selected at random from the list of all registered voters in Brenton.
+C) Most of the voters polled had attended a professional sporting event in the past year.
+D) The poll was paid for by the stadium's backers.
+E) Support for the stadium was higher among younger voters.
+* B
+> A random sample of reasonable size is likely to reflect the whole electorate, so the poll's majority is good evidence of a real majority.
+- A: How the stadium is funded doesn't bear on the poll.
+- C: Sports fans are likely to favor a stadium, so this suggests a biased sample.
+- D: A sponsor with a stake in the result raises doubts.
+- E: Differences between age groups don't establish the overall figure.
+
+=== st-010 | ST | 4 | ANA
+Some economists predict that if the city of Marlow raises its minimum wage, many small restaurants in Marlow will close. But when neighboring Ashby raised its minimum wage by a similar amount three years ago, the number of small restaurants in Ashby actually grew. So the economists' prediction is probably wrong.
+? Which one of the following, if true, most strengthens the argument?
+A) Several large restaurant chains opened locations in Ashby after it raised its minimum wage.
+B) The economists making the prediction have studied minimum-wage laws in many cities.
+C) Ashby's restaurant industry is similar to Marlow's, and Ashby's economy was not growing unusually fast when it raised its minimum wage.
+D) Small restaurants in Ashby raised their prices after the minimum-wage increase.
+E) Marlow's current minimum wage is lower than Ashby's was before its increase.
+* C
+> The argument leans on Ashby as a model for Marlow. C makes the comparison fair: similar industries, and no boom in Ashby that could have masked the wage increase's effects.
+- A: Large chains aren't the small restaurants in question.
+- B: The economists' expertise, if anything, supports their prediction.
+- D: Price increases don't show how Marlow's restaurants would fare.
+- E: A lower starting point means a bigger relative jump for Marlow, which weakens the comparison.
+
+=== st-011 | ST | 3 | CAU
+Since the town of Greywater began adding fluoride to its water supply five years ago, the rate of tooth decay among its children has fallen sharply. Town officials attribute the decline to the fluoride.
+? Which one of the following, if true, most strengthens the officials' explanation?
+A) Greywater's dentists began offering free checkups for children five years ago.
+B) Fluoride is also found in many brands of toothpaste.
+C) Some children in Greywater drink mostly bottled water.
+D) Sugary drinks have become less popular among children nationwide over the past five years.
+E) In a nearby town similar to Greywater that does not add fluoride to its water, the rate of tooth decay among children has not changed over the past five years.
+* E
+> A similar town without fluoride works as a control. If nothing changed there, a broad trend is less likely to explain Greywater's decline, and the fluoride more likely.
+- A: Free checkups are a rival explanation.
+- B: Toothpaste is another source of fluoride, which muddies the explanation.
+- C: Children who don't drink tap water make the fluoride's effect harder to see.
+- D: A national trend is a rival explanation.
+
+=== st-012 | ST | 4 | CAU
+Linguist: Speakers of Tarvic, a language with separate words for light blue and dark blue, are faster at telling shades of blue apart than are speakers of languages that use one word for both. This shows that the words a language provides can shape how its speakers perceive color.
+? Which one of the following, if true, most strengthens the linguist's argument?
+A) Tarvic speakers are no faster than others at telling apart shades of green, for which Tarvic has only a single word.
+B) The region where Tarvic is spoken has many lakes and rivers.
+C) Some speakers of languages with one word for blue are faster than some Tarvic speakers.
+D) Tarvic speakers tend to have better eyesight than speakers of other languages.
+E) Many languages have separate words for light and dark shades of other colors.
+* A
+> If Tarvic speakers simply had sharper color vision, they'd be faster with every color. Their advantage appears only where their language draws the extra line, which points to the vocabulary.
+- B: This hints at an environmental explanation, which doesn't help.
+- C: Individual exceptions don't affect a difference in averages.
+- D: Better eyesight is a rival explanation.
+- E: Other languages' vocabularies don't bear on this result.
+
+=== st-013 | ST | 3 | PLAN
+Software manager: Our support line gets hundreds of calls each week from customers who have forgotten their passwords. If we add a self-service password reset to our website, calls to the support line will drop substantially.
+? Which one of the following, if true, most strengthens the manager's prediction?
+A) The support line also receives many calls about billing.
+B) Some customers forget their passwords more than once a year.
+C) Many customers who forget their passwords also forget the email address they registered with, which a self-service reset would require.
+D) Most customers who call about forgotten passwords say they would rather reset their passwords themselves than wait to speak with someone.
+E) Adding a self-service reset would cost less than hiring another support agent.
+* D
+> The prediction depends on callers actually using the new tool. D says they'd prefer it.
+- A: Billing calls aren't the calls the plan targets.
+- B: Repeat forgetting doesn't show whether people will use the tool.
+- C: If many can't use the tool, this weakens the prediction.
+- E: Cost doesn't bear on whether calls will drop.
+
+=== st-014 | ST | 5 | CAU
+Economist: Employment in Valdora's manufacturing sector fell by 15 percent over the past decade, even though the sector's total output rose. Some blame competition from imports, but the real cause is automation: factories are producing more with fewer workers.
+? Which one of the following, if true, most strengthens the economist's argument?
+A) Output per worker in Valdora's manufacturing sector rose over the past decade.
+B) Imported goods make up no larger a share of the manufactured goods bought in Valdora than they did a decade ago.
+C) Imports of manufactured goods into Valdora have risen over the past decade.
+D) Many workers who lost manufacturing jobs found work in Valdora's service sector.
+E) Valdora recently lowered its tariffs on manufactured goods.
+* B
+> The economist must beat the import explanation. If imports haven't taken a bigger share of the market, they can't explain the lost jobs, and automation is the explanation left standing.
+- A: This already follows from the premises (more output, fewer workers), and import competition that closed weaker factories would produce it too.
+- C: More imports support the rival explanation.
+- D: Where workers went next says nothing about why they lost their jobs.
+- E: Lower tariffs make import competition more plausible.
+
+=== st-015 | ST | 2 | CAU
+Bakery owner: Since we moved our bread display to the front window, our bread sales have risen by 25 percent. People walking by must be seeing the bread and coming in to buy it.
+? Which one of the following, if true, most strengthens the owner's explanation?
+A) The bakery raised its bread prices slightly after moving the display.
+B) A new office building opened across the street around the time the display was moved.
+C) Most of the additional bread has been bought by people who had never shopped at the bakery before.
+D) Bread is the bakery's most profitable product.
+E) Some regular customers now buy more bread than they used to.
+* C
+> The owner's explanation predicts new customers, drawn in from the street. C shows exactly that.
+- A: Higher prices could explain higher sales figures without any more bread being sold.
+- B: New office workers are a rival source of customers.
+- D: Profitability doesn't explain the increase.
+- E: Regulars buying more points away from passersby.
+
+=== st-016 | ST | 3 | CAU
+Columnist: The city's new law requiring restaurants to post calorie counts on their menus is working. Since the law took effect, the average number of calories in meals ordered at the city's restaurants has fallen by 8 percent.
+? Which one of the following, if true, most strengthens the columnist's argument?
+A) The city's restaurant association opposed the law.
+B) Many diners say they do not read the posted calorie counts.
+C) A popular calorie-counting diet spread through the region during the same period.
+D) Some restaurants in the city posted calorie counts before the law required them to.
+E) Diners who said they had noticed the posted calorie counts ordered meals with fewer calories, on average, than diners who said they had not.
+* E
+> E ties the drop to the mechanism the law relies on: people who saw the counts ordered lighter meals.
+- A: Opposition doesn't show whether the law works.
+- B: If diners ignore the counts, the law is less likely to be the cause.
+- C: A popular diet is a rival explanation.
+- D: Earlier voluntary posting makes the law's own effect harder to see.
+
+=== wk-001 | WK | 2 | CAU
+Since the Oakdale school district began requiring students to wear uniforms, reported incidents of bullying in its schools have fallen by a third. Clearly, uniforms reduce bullying.
+? Which one of the following, if true, most seriously weakens the argument?
+A) Some parents in the district objected to the cost of the uniforms.
+B) In the same year it began requiring uniforms, the district started an anti-bullying program in every school.
+C) Bullying incidents in the district had been rising before uniforms were required.
+D) Students could choose among several uniform colors.
+E) Some neighboring districts that require uniforms also report little bullying.
+* B
+> An anti-bullying program launched at the same moment could explain the drop just as well, so the uniforms may deserve none of the credit.
+- A: Cost objections don't affect the cause of the drop.
+- C: A reversal of a rising trend makes the change more striking, if anything.
+- D: Color choices don't bear on the cause.
+- E: This supports the argument.
+
+=== wk-002 | WK | 3 | SAM
+Of the patients at Linden Clinic who took the herbal supplement Calmex for insomnia, 70 percent reported sleeping better within a month. So Calmex is an effective treatment for insomnia.
+? Which one of the following, if true, most seriously weakens the argument?
+A) Calmex costs more than most prescription sleep aids.
+B) Some patients who took Calmex reported mild side effects.
+C) Most of the patients who took Calmex had suffered from insomnia for more than a year.
+D) Calmex is made from a plant long used as a folk remedy for sleeplessness.
+E) Of the clinic's insomnia patients who were given a pill with no active ingredients, 70 percent also reported sleeping better within a month.
+* E
+> If a sugar pill does just as well, the improvement comes from the placebo effect or from time, not from Calmex.
+- A: Price doesn't bear on effectiveness.
+- B: Side effects don't show that it fails to work.
+- C: Long-standing insomnia makes the improvement more impressive.
+- D: Folk use mildly supports the argument.
+
+=== wk-003 | WK | 3 | PLAN
+Mayor: Much of downtown's traffic congestion is caused by drivers circling the streets looking for a place to park. So the new 800-space garage the city is building on Main Street will ease congestion downtown.
+? Which one of the following, if true, most seriously weakens the mayor's argument?
+A) Many people who now take the bus downtown say they would drive instead if parking became easier to find.
+B) The garage is being built on a lot that is now vacant.
+C) Most downtown businesses support the garage.
+D) The city's population has grown over the past decade.
+E) Congestion downtown is worst during the evening rush hour.
+* A
+> Easier parking may draw new drivers downtown, filling the streets the garage was supposed to clear.
+- B: What the site was used for doesn't affect traffic.
+- C: Business support doesn't show the garage will work.
+- D: Past population growth explains the problem, not whether the garage will fix it.
+- E: When congestion peaks doesn't bear on whether the garage helps.
+
+=== wk-004 | WK | 4 | NUM
+The average sale price of a home in Larkspur rose by 12 percent last year. Clearly, homes in Larkspur became more valuable last year.
+? Which one of the following, if true, most seriously weakens the argument?
+A) Home prices also rose in most nearby towns.
+B) Mortgage interest rates fell last year.
+C) Most of the homes sold in Larkspur last year were newly built luxury homes, whereas most sold the year before were older, smaller homes.
+D) Fewer homes were sold in Larkspur last year than the year before.
+E) Some Larkspur homeowners renovated their homes last year.
+* C
+> The average sale price can rise because a different mix of homes is sold, even if no home is worth more than before. C describes exactly that shift.
+- A: Regional increases are consistent with rising values.
+- B: Cheaper mortgages would tend to raise values.
+- D: Fewer sales don't explain a higher average.
+- E: Renovations would make homes more valuable.
+
+=== wk-005 | WK | 3 | SAM
+Velo advertisement: The Velo is the most reliable e-bike on the market. In a recent survey, 94 percent of Velo owners said they had never needed to have their bike repaired, compared with 80 percent of owners of other brands.
+? Which one of the following, if true, most seriously weakens the argument?
+A) Velo bikes cost more than most other e-bikes.
+B) The survey also asked owners how satisfied they were with their bikes' speed.
+C) Some owners of other brands said they had never needed a repair.
+D) Most of the Velo owners surveyed had bought their bikes within the past six months, while owners of other brands had owned theirs for several years on average.
+E) Velo bikes come with a longer warranty than any other brand.
+* D
+> New bikes rarely need repairs. If the Velos in the survey were much newer, the gap reflects age, not reliability.
+- A: Price doesn't bear on reliability.
+- B: Satisfaction with speed is beside the point.
+- C: The ad already says 80 percent of other owners never needed a repair.
+- E: A warranty doesn't show the bikes break more or less often.
+
+=== wk-006 | WK | 2 | CAU
+People who drink green tea daily are less likely to develop heart disease than people who do not. So drinking green tea helps prevent heart disease.
+? Which one of the following, if true, most seriously weakens the argument?
+A) Green tea contains less caffeine than coffee.
+B) Some people who drink green tea daily develop heart disease.
+C) Green tea is more popular in some countries than in others.
+D) Black tea comes from the same plant as green tea.
+E) People who drink green tea daily are more likely than others to exercise regularly and to eat a diet low in saturated fat.
+* E
+> Exercise and diet could explain the lower rate of heart disease, making green tea a bystander rather than a cause.
+- A: Caffeine content doesn't bear on the argument.
+- B: The claim is about likelihood; exceptions don't undermine it.
+- C: Popularity is irrelevant.
+- D: Where black tea comes from tells us nothing about green tea's effect.
+
+=== wk-007 | WK | 3 | CAU
+Researchers found that hospitals with the most advanced cardiac equipment have higher death rates among heart-attack patients than hospitals with less advanced equipment. So the advanced equipment must be doing patients more harm than good.
+? Which one of the following, if true, most seriously weakens the argument?
+A) Advanced cardiac equipment is very expensive to maintain.
+B) Heart-attack patients in the most serious condition are usually sent to the hospitals with the most advanced equipment.
+C) Hospitals with advanced equipment also tend to have more staff.
+D) Some hospitals with less advanced equipment have low death rates.
+E) The equipment was developed using data from clinical trials.
+* B
+> If the sickest patients go to the best-equipped hospitals, those hospitals would have higher death rates even if the equipment helps.
+- A: Cost isn't part of the argument.
+- C: More staff doesn't explain more deaths.
+- D: This fits the pattern the argument relies on.
+- E: How the equipment was developed doesn't show how it performs.
+
+=== wk-008 | WK | 3 | PLAN
+Publisher: Sales of our printed textbooks have fallen as students switch to digital versions. To make up the lost revenue, we will raise the price of our printed textbooks by 20 percent.
+? Which one of the following, if true, most seriously weakens the publisher's plan?
+A) Most students who still buy new printed textbooks say they would buy used copies instead if new ones became significantly more expensive.
+B) The publisher's digital textbooks cost less to produce than its printed ones.
+C) Other publishers have also seen sales of printed textbooks fall.
+D) Some instructors require their students to buy printed textbooks.
+E) The publisher's printed textbooks are of higher quality than its competitors'.
+* A
+> A price rise only raises revenue if buyers stick around. If they move to used copies, which earn the publisher nothing, revenue falls further.
+- B: Production costs don't show whether the price increase will recover revenue.
+- C: An industry-wide trend doesn't bear on the plan.
+- D: Required purchases make demand steadier, which helps the plan.
+- E: Higher quality may help buyers accept the price, which supports the plan.
+
+=== wk-009 | WK | 3 | ANA
+Wildlife manager: The deer in Fernwood Park have become so numerous that they are destroying the park's young trees. Twenty years ago, Pine Hollow Park faced the same problem and solved it by reintroducing wolves. So reintroducing wolves would solve Fernwood's deer problem too.
+? Which one of the following, if true, most seriously weakens the manager's argument?
+A) Wolves lived in the region around Fernwood Park two centuries ago.
+B) Some visitors to Fernwood Park enjoy seeing the deer.
+C) Pine Hollow Park's young trees have recovered since the wolves were reintroduced.
+D) Fernwood Park is a small fraction of the size of Pine Hollow Park, too small to support a pack of wolves.
+E) Deer in Fernwood Park also eat the park's wildflowers.
+* D
+> The argument depends on Fernwood being like Pine Hollow. If Fernwood can't sustain wolves at all, the solution can't carry over.
+- A: Wolves' history in the region supports reintroducing them.
+- B: Visitors' enjoyment doesn't bear on whether the plan would work.
+- C: This confirms that the plan worked at Pine Hollow.
+- E: Another kind of damage doesn't affect whether wolves would help.
+
+=== wk-010 | WK | 4 | CAU
+A study of 10,000 adults found that those who sleep fewer than six hours a night are twice as likely to be obese as those who sleep seven to eight hours. The researchers concluded that getting too little sleep causes weight gain.
+? Which one of the following, if true, most seriously weakens the researchers' conclusion?
+A) The study included adults of many different ages and occupations.
+B) Some adults who sleep fewer than six hours a night are not obese.
+C) Obesity often leads to sleep apnea, a condition that repeatedly interrupts sleep and shortens how long people sleep.
+D) People who sleep seven to eight hours a night report feeling more rested than those who sleep less.
+E) Most adults in the study reported their sleeping habits accurately.
+* C
+> The causation may run the other way: obesity can cut sleep short through sleep apnea, producing the same correlation.
+- A: A varied sample makes the finding more trustworthy.
+- B: A tendency doesn't need to hold for everyone.
+- D: How rested people feel is beside the point.
+- E: Accurate reports make the data more reliable.
+
+=== wk-011 | WK | 2 | PLAN
+To reduce litter in Riverside Park, the city plans to double the number of trash cans there. Since people litter mainly when a trash can is hard to find, the plan will reduce litter.
+? Which one of the following, if true, most seriously weakens the argument?
+A) The city has no plans to hire more workers to empty the trash cans, and many of the new cans are expected to overflow.
+B) Riverside Park is the city's most popular park.
+C) Most visitors say they would use a trash can if one were nearby.
+D) Other cities have reduced litter in parks by adding trash cans.
+E) The new trash cans will be the same design as the old ones.
+* A
+> Overflowing cans spill and discourage use, so more cans without more emptying could leave as much litter as before.
+- B: Popularity explains why there's litter, not whether the plan will work.
+- C: This supports the plan.
+- D: This supports the plan.
+- E: The design doesn't matter.
+
+=== wk-012 | WK | 4 | TERM
+Columnist: The national literacy rate rose from 88 percent to 95 percent over the past twenty years. So people in this country read more books today than they did twenty years ago.
+? Which one of the following, if true, most seriously weakens the columnist's argument?
+A) The country's population has grown over the past twenty years.
+B) Literacy is defined as the ability to read a newspaper with understanding.
+C) Book sales have risen over the past twenty years.
+D) Many schools have adopted new methods of teaching reading.
+E) The proportion of literate adults who read at least one book a year has fallen sharply over the past twenty years.
+* E
+> Being able to read is not the same as reading books. If far fewer literate people read books, more literacy needn't mean more book reading.
+- A: A larger population would, if anything, mean more books read.
+- B: This defines literacy but doesn't show that people read fewer books.
+- C: Rising book sales support the conclusion.
+- D: Teaching methods explain the rise in literacy, not book reading.
+
+=== wk-013 | WK | 3 | SRC
+Board member: We should accept Ridgeline Consulting's recommendation to outsource our accounting department. Ridgeline has advised many companies our size, and its report concludes that outsourcing would save us $2 million a year.
+? Which one of the following, if true, most seriously weakens the board member's argument?
+A) Ridgeline charges higher fees than most consulting firms.
+B) Most companies that outsourced their accounting on Ridgeline's advice found that their accounting costs rose.
+C) Some of the company's accountants have worked there for more than twenty years.
+D) Ridgeline finished its report sooner than expected.
+E) Outsourcing accounting is becoming more common among companies this size.
+* B
+> The argument relies on Ridgeline's experience and judgment. If its past outsourcing advice usually raised costs, its forecast of savings deserves little trust.
+- A: Ridgeline's fees don't bear on whether its forecast is right.
+- C: Long-serving staff don't show that outsourcing won't save money.
+- D: Speed says nothing about accuracy.
+- E: A popular trend mildly supports the recommendation.
+
+=== wk-014 | WK | 5 | NUM
+Analyst: Over the past five years, the share of Tolland's electricity generated by wind rose from 10 percent to 25 percent, yet Tolland's carbon emissions from electricity generation fell by only 2 percent. This shows that replacing fossil-fuel power with wind power does little to cut carbon emissions.
+? Which one of the following, if true, most seriously weakens the analyst's argument?
+A) The cost of building wind turbines fell over the past five years.
+B) Wind turbines generate electricity only when the wind is blowing.
+C) Carbon emissions from Tolland's transportation sector rose over the same period.
+D) Over the same five years, Tolland shut down several nuclear plants, which emit no carbon, and replaced most of their output with wind power.
+E) Most of Tolland's fossil-fuel power plants are more than thirty years old.
+* D
+> The analyst assumes the new wind power replaced fossil fuels. If it mostly replaced nuclear power, which is also carbon-free, emissions wouldn't be expected to fall, and the data says nothing about swapping fossil fuels for wind.
+- A: Cost doesn't bear on emissions.
+- B: Intermittency explains a limit of wind but doesn't undercut the analyst's inference.
+- C: The analyst's figures concern electricity only.
+- E: The age of the plants doesn't explain the small drop.
+
+=== wk-015 | WK | 3 | CAU
+Students who take Latin in high school score higher, on average, on the verbal section of college entrance exams than students who do not. So studying Latin improves students' verbal skills.
+? Which one of the following, if true, most seriously weakens the argument?
+A) Latin is not anyone's native language today.
+B) Many English words come from Latin roots.
+C) At most high schools, only students who already earn high grades in English are allowed to take Latin.
+D) Some students who take Latin also take French or Spanish.
+E) The verbal section of college entrance exams includes vocabulary questions.
+* C
+> If Latin classes admit only students with strong verbal skills already, their higher scores reflect who takes Latin, not what Latin does.
+- A: Latin's status as a spoken language is irrelevant.
+- B: This suggests a way Latin could help, which supports the argument.
+- D: Other languages could matter, but some overlap doesn't explain the gap.
+- E: Vocabulary questions are where Latin could help, if anything.
+
+=== wk-016 | WK | 4 | PLAN
+Airline executive: Our flights between Calder and Rexford are often only half full. If we cut fares on that route by 30 percent, we will fill many more seats and increase our profits on the route.
+? Which one of the following, if true, most seriously weakens the executive's argument?
+A) Competing airlines charge higher fares on the route.
+B) Most passengers on the route are business travelers who choose flights by schedule and whose employers pay their fares.
+C) Flights on the route are fuller on Fridays than on other days.
+D) The route is one of the airline's oldest.
+E) Fuel costs on the route have fallen over the past year.
+* B
+> If passengers don't choose by price, cheaper fares won't bring many new travelers, and existing passengers will simply pay less: lower profits, not higher.
+- A: Undercutting pricier rivals could attract their passengers, which supports the plan.
+- C: Day-to-day variation doesn't bear on the fare cut.
+- D: The route's age is irrelevant.
+- E: Lower fuel costs help profits, supporting the plan.
+
+=== wk-017 | WK | 3 | SAM
+Of the 200 graduates of the Ellison coding bootcamp who answered a follow-up survey, 85 percent reported finding a software development job within six months. So the bootcamp is highly effective at preparing students for software careers.
+? Which one of the following, if true, most seriously weakens the argument?
+A) The bootcamp's tuition is lower than that of most similar programs.
+B) Most of the graduates surveyed had no programming experience before the bootcamp.
+C) The survey was conducted by an independent research firm.
+D) Some graduates found jobs in fields other than software development.
+E) Graduates who had found jobs were far more likely to answer the survey than graduates who had not.
+* E
+> Those who answered are not a fair sample. If job-finders were more likely to respond, the 85 percent overstates the bootcamp's success.
+- A: Tuition doesn't bear on effectiveness.
+- B: Starting from scratch makes the results more impressive.
+- C: An independent surveyor makes the results more credible.
+- D: Some graduates working elsewhere fits with the 15 percent not in software.
+
+=== wk-018 | WK | 4 | VAL
+Ethicist: Zoos claim to help preserve endangered species. But most of the animals kept in zoos belong to species that are not endangered. So zoos do little to help preserve endangered species.
+? Which one of the following, if true, most seriously weakens the ethicist's argument?
+A) Much of the revenue zoos earn from exhibiting common animals pays for programs that protect endangered species in the wild.
+B) Some zoos keep animals in enclosures that are too small.
+C) Most visitors to zoos come to see large mammals.
+D) The number of endangered species has risen over the past decade.
+E) Some endangered species do not breed well in captivity.
+* A
+> The ethicist assumes zoos help endangered species only by housing them. If common animals pay for conservation in the wild, zoos can do a great deal for endangered species while mostly exhibiting other species.
+- B: Animal welfare is a different issue.
+- C: Visitors' preferences don't bear on conservation.
+- D: More endangered species doesn't show what zoos do for them.
+- E: This, if anything, supports the ethicist.
+
+=== ev-001 | EV | 2 | PLAN
+Café owner: Business is slow in the afternoons. If I offer 20 percent off all drinks between 2 and 5 p.m., I'll attract more afternoon customers and increase my profits.
+? Which one of the following would be most useful to know in evaluating the café owner's reasoning?
+A) Whether the café's morning customers prefer coffee or tea
+B) Whether other cafés nearby are open in the evening
+C) Whether the additional afternoon sales would make up for the lower price on drinks that would have been sold anyway
+D) Whether the café has been open for more than five years
+E) Whether the café's pastries are baked on the premises
+* C
+> A discount helps profits only if the extra sales outweigh the money lost on drinks that regular afternoon customers would have bought at full price. Yes supports the plan; no undermines it.
+- A: Morning preferences don't affect the afternoon plan.
+- B: Evening hours elsewhere don't matter.
+- D: The café's age doesn't bear on the plan.
+- E: Where pastries are baked doesn't affect drink profits.
+
+=== ev-002 | EV | 3 | CAU
+Since the Marlow Public Library began offering free coding classes for teenagers, the number of neighborhood teenagers applying to college computer science programs has doubled. The classes, it seems, have inspired teenagers to pursue computer science.
+? The answer to which one of the following questions would be most helpful in evaluating the argument?
+A) Did applications to computer science programs also rise among teenagers in neighborhoods without such classes?
+B) How many computers does the library have?
+C) Are the classes taught by volunteers or by paid instructors?
+D) Do the classes cover more than one programming language?
+E) Has the library offered classes in other subjects?
+* A
+> If applications doubled everywhere, a broad trend is the likely cause and the classes may have done nothing. If they rose only here, the classes look responsible.
+- B: The number of computers doesn't bear on the cause.
+- C: Who teaches doesn't show whether the classes caused the rise.
+- D: Course content doesn't settle the causal question.
+- E: Other classes don't bear on this effect.
+
+=== ev-003 | EV | 2 | SAM
+A survey of visitors to the Haverford Museum found that 90 percent rated their visit as excellent. The museum's director concludes that the museum's new exhibits are very popular with the public.
+? The answer to which one of the following questions would be most useful in evaluating the director's argument?
+A) How long has the museum been open?
+B) How much does admission to the museum cost?
+C) Does the museum plan to add more exhibits next year?
+D) Are the older exhibits in the same building as the new ones?
+E) Had most of the visitors surveyed seen the new exhibits before rating their visit?
+* E
+> The survey rates whole visits, not the new exhibits. If most respondents hadn't seen them, the ratings say nothing about the exhibits.
+- A: The museum's age is irrelevant.
+- B: Cost doesn't connect the ratings to the exhibits.
+- C: Future plans don't bear on current popularity.
+- D: Location within the museum doesn't show whether respondents saw them.
+
+=== ev-004 | EV | 4 | NUM
+Last year the town of Westbrook spent 15 percent of its budget on road repair, up from 10 percent the year before. Clearly, the town spent more money on road repair last year than the year before.
+? Which one of the following would it be most useful to know in order to evaluate the argument?
+A) Whether other towns in the region also increased their spending on road repair
+B) Whether Westbrook's total budget last year was less than two-thirds of what it was the year before
+C) Whether the cost of road-repair materials rose last year
+D) Whether most of the roads repaired last year were in residential areas
+E) Whether residents approved of the increase in road-repair spending
+* B
+> A bigger share of a smaller budget can be less money. Fifteen percent of the new budget exceeds 10 percent of the old one only if the budget didn't shrink below two-thirds of its former size.
+- A: Other towns' spending is irrelevant.
+- C: Material costs affect how much repair the money bought, not how much was spent.
+- D: Where the roads were doesn't affect spending.
+- E: Approval doesn't bear on the amount spent.
+
+=== ev-005 | EV | 3 | PLAN
+Restaurant critic: The new menu at Ferro is a mistake. The old menu featured traditional dishes from the owner's home region, which Ferro's loyal customers loved, and the new menu replaces most of them with trendy fusion dishes.
+? Which one of the following would be most useful to know in evaluating the critic's argument?
+A) Whether the old menu was printed in more than one language
+B) Whether the owner trained as a chef in her home region
+C) Whether the critic personally prefers traditional dishes to fusion dishes
+D) Whether the new menu will attract enough new customers to make up for the loyal customers it may drive away
+E) Whether the old menu changed from season to season
+* D
+> Losing some loyal customers is a mistake only if nothing replaces them. If the new menu draws more new diners than it loses, the change could be a success.
+- A: Languages on the menu are irrelevant.
+- B: The owner's training doesn't bear on the menu's success.
+- C: The critic's taste doesn't decide whether the change is a mistake for the restaurant.
+- E: Seasonal changes don't settle anything.
+
+=== ev-006 | EV | 4 | CAU
+In a study, office workers who used a standing desk for six months reported fewer back problems than they had in the six months before. The researchers concluded that standing desks help prevent back problems.
+? The answer to which one of the following questions would be most useful in evaluating the researchers' conclusion?
+A) Were the standing desks more expensive than the workers' old desks?
+B) Did the workers enjoy using the standing desks?
+C) Did a comparable group of workers who kept using ordinary desks report a similar decline in back problems over the same period?
+D) Were the standing desks made by more than one manufacturer?
+E) Did the workers receive the standing desks at the same time?
+* C
+> Back problems can ease on their own, or because of seasonal or workplace changes. A comparison group shows whether the decline had anything to do with the desks.
+- A: Price doesn't bear on effectiveness.
+- B: Enjoyment doesn't show an effect on back problems.
+- D: The manufacturer is irrelevant unless the desks differed, which isn't suggested.
+- E: Timing of delivery doesn't distinguish the desk's effect from other causes.
