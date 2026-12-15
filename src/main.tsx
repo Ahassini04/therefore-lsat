@@ -10,9 +10,11 @@ import { BrowserRouter } from 'react-router'
 import { App } from './App'
 import { applySettings } from './lib/settings'
 import { Store } from './lib/storage'
+import { Sync } from './lib/sync'
 
 Store.init()
 applySettings()
+Sync.init()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

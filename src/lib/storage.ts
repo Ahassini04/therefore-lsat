@@ -43,6 +43,9 @@ class ProgressStore {
   canLocal = true
   private version = 0
   private listeners = new Set<Listener>()
+  /** Told the name of every synced document that changes here (used for cloud sync). */
+  private writers = new Set<(name: string) => void>()
+  private wipers = new Set<() => void>()
 
   init() {
     try {
@@ -81,6 +84,14 @@ class ProgressStore {
       this.listeners.delete(fn)
     }
   }
+  onWrite(fn: (name: string) => void) {
+    this.writers.add(fn)
+    return () => this.writers.delete(fn)
+  }
+  onWipe(fn: () => void) {
+    this.wipers.add(fn)
+    return () => this.wipers.delete(fn)
+  }
   getVersion = () => this.version
   private bump() {
     this.version++
@@ -91,13 +102,25 @@ class ProgressStore {
     return (this.docs[name] ??= {}) as T
   }
 
-  persist(name: string) {
+  persist(name: string, { quiet = false } = {}) {
     try {
       localStorage.setItem(NS + name, JSON.stringify(this.docs[name] ?? {}))
     } catch {
       this.canLocal = false
     }
+    if (!quiet) for (const w of this.writers) w(name)
     this.bump()
+  }
+
+  /** Merge a copy of a document from elsewhere (the cloud). Returns true if anything here changed. */
+  mergeIn(name: string, d: Doc): boolean {
+    if (!/^[A-Za-z0-9_.:@+-]+$/.test(name) || !d || typeof d !== 'object') return false
+    const [m, changed] = mergeDoc(this.doc(name), d)
+    if (changed) {
+      this.docs[name] = m
+      this.persist(name, { quiet: true })
+    }
+    return changed
   }
 
   /** Device-only scratch values. */
@@ -119,6 +142,7 @@ class ProgressStore {
   }
 
   wipe() {
+    for (const w of this.wipers) w()
     this.docs = {}
     try {
       for (const k of Object.keys(localStorage)) if (k.startsWith(NS)) localStorage.removeItem(k)

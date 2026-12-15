@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { Dialog } from '../../components/Dialog'
 import { ask, toast } from '../../components/notify'
-import { useStoreVersion } from '../../hooks'
+import { useStoreVersion, useSync } from '../../hooks'
+import { Sync } from '../../lib/sync'
+import { fmtTs } from '../../lib/util'
 import { Settings, type Theme } from '../../lib/settings'
 import { Store } from '../../lib/storage'
 import { Seg } from './Practice'
@@ -11,6 +13,7 @@ type View = 'main' | 'show-code' | 'restore'
 export function SettingsDialog({ onClose }: { onClose: () => void }) {
   useStoreVersion()
   const st = Settings.get()
+  const sync = useSync()
   const [view, setView] = useState<View>('main')
   const [code, setCode] = useState('')
   const [msg, setMsg] = useState('')
@@ -40,7 +43,9 @@ export function SettingsDialog({ onClose }: { onClose: () => void }) {
     if (
       await ask(
         'Erase all progress?',
-        'This removes every answer, sprint and test result from this browser. It can’t be undone. Copy a backup code first if you might want it back.',
+        Sync.get().status === 'signed-out' || Sync.get().status === 'off'
+          ? 'This removes every answer, sprint and test result from this browser. It can’t be undone. Copy a backup code first if you might want it back.'
+          : 'This removes every answer, sprint and test result from this browser and from your account. It can’t be undone.',
         'Erase everything',
         'Cancel',
         true,
@@ -86,6 +91,40 @@ export function SettingsDialog({ onClose }: { onClose: () => void }) {
   return (
     <Dialog onClose={onClose} label="Settings">
       <h2>Settings</h2>
+      {sync.status !== 'off' && (
+        <div className="field">
+          <span>Account</span>
+          {sync.status === 'signed-out' ? (
+            <>
+              <p className="note">Sign in with Google to save every answer to your account and pick up where you left off on any device.</p>
+              <div className="btns">
+                <button className="btn pri" onClick={() => void Sync.signIn()}>
+                  Sign in with Google
+                </button>
+              </div>
+            </>
+          ) : (
+            <>
+              <p className="note">
+                Signed in as <b>{sync.email ?? sync.name}</b>.{' '}
+                {sync.status === 'error'
+                  ? `Couldn’t reach the server (${sync.error}). Your answers are safe in this browser and will upload when it’s back.`
+                  : sync.status === 'syncing'
+                    ? 'Saving…'
+                    : `Everything is saved to your account${sync.at ? `, last at ${fmtTs(sync.at)}` : ''}.`}
+              </p>
+              <div className="btns">
+                <button className="btn" onClick={() => void Sync.now()}>
+                  Sync now
+                </button>
+                <button className="btn" onClick={() => void Sync.signOut()}>
+                  Sign out
+                </button>
+              </div>
+            </>
+          )}
+        </div>
+      )}
       <div className="field">
         <span>Question text size</span>
         <Seg label="Question text size" value={st.size} onChange={(size) => Settings.set({ size })} options={[[0, 'Small'], [1, 'Medium'], [2, 'Large'], [3, 'Extra large']]} />

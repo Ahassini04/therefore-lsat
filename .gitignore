@@ -8,3 +8,4 @@ coverage
 .wrangler
 .claude
 .env*
+!.env.example

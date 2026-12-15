@@ -1,3 +1,4 @@
+import { Sync } from './lib/sync'
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { Store } from './lib/storage'
 
@@ -76,4 +77,9 @@ export function keyChoice(e: KeyboardEvent): number {
   if (k.length === 1 && 'ABCDE'.includes(k)) return 'ABCDE'.indexOf(k)
   if (/^[1-5]$/.test(e.key)) return Number(e.key) - 1
   return -1
+}
+
+/** Live cloud-sync state (signed in, syncing, synced). */
+export function useSync() {
+  return useSyncExternalStore(Sync.subscribe, Sync.get)
 }

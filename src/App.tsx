@@ -11,7 +11,8 @@ import { SettingsDialog } from './features/pages/SettingsDialog'
 import { Stats } from './features/pages/Stats'
 import { Tests } from './features/pages/Tests'
 import { Today } from './features/pages/Today'
-import { useStoreVersion } from './hooks'
+import { useStoreVersion, useSync } from './hooks'
+import { Sync } from './lib/sync'
 import { loadBank } from './lib/bank'
 import { Daily } from './lib/daily'
 import { dayKey } from './lib/util'
@@ -126,6 +127,7 @@ function Header({ ready }: { ready: boolean }) {
               <b>{streak}</b> day streak
             </span>
           )}
+          <Account onOpen={() => setSettings(true)} />
           <button className="icon" type="button" aria-label="Settings and backup" onClick={() => setSettings(true)}>
             <Icon name="gear" />
           </button>
@@ -133,6 +135,38 @@ function Header({ ready }: { ready: boolean }) {
       </div>
       {settings && <SettingsDialog onClose={() => setSettings(false)} />}
     </header>
+  )
+}
+
+/** Sign-in button, or the signed-in person with a sync light. Hidden when Supabase isn't configured. */
+function Account({ onOpen }: { onOpen: () => void }) {
+  const st = useSync()
+  if (st.status === 'off') return null
+  if (st.status === 'signed-out')
+    return (
+      <button className="signin" type="button" onClick={() => void Sync.signIn()}>
+        <GoogleMark />
+        Sign in
+      </button>
+    )
+  const who = st.name ?? st.email ?? 'You'
+  const label = st.status === 'error' ? 'Sync problem' : st.status === 'syncing' ? 'Saving…' : 'Saved'
+  return (
+    <button className={'who s-' + st.status} type="button" onClick={onOpen} data-tip={`${who} · ${label}`} aria-label={`Account: ${who}. ${label}`}>
+      {st.avatar ? <img src={st.avatar} alt="" referrerPolicy="no-referrer" /> : <span className="ini">{who.slice(0, 1).toUpperCase()}</span>}
+      <i className="light" />
+    </button>
+  )
+}
+
+function GoogleMark() {
+  return (
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+      <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.6 5.6 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z" />
+      <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z" />
+      <path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6h-4a12 12 0 0 0 0 10.8z" />
+      <path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.8 3.6-4.9 6.7-4.9z" />
+    </svg>
   )
 }
 

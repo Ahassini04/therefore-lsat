@@ -46,3 +46,27 @@ Write them in `content/*.txt` using the format in [content/README.md](content/RE
 3. Save and deploy. You get a `*.pages.dev` address; every push to `main` redeploys, and other branches get preview links. Add a custom domain under the project's **Custom domains** tab if you want one.
 
 Page routes such as `/practice` work on refresh because Cloudflare Pages serves `index.html` for unknown paths when the site has no `404.html`.
+
+## Accounts and cloud saving (Supabase)
+
+Optional. Without these settings the site stores progress only in the browser and hides sign-in.
+With them, people sign in with Google and every answer is saved to their account, so progress
+follows them between devices. Answers made before signing in are uploaded on first sign-in.
+
+1. **Create a project** at [supabase.com](https://supabase.com) (the free plan is enough).
+2. **Create the table.** Open Database → SQL editor, paste [`supabase/schema.sql`](supabase/schema.sql) and run it.
+   It creates `progress_docs` with row-level security, so each person can read and write only their own rows.
+3. **Make a Google sign-in client.** In [Google Cloud Console](https://console.cloud.google.com/apis/credentials):
+   Create credentials → OAuth client ID → Web application. Under *Authorized redirect URIs* add
+   `https://<your-project-ref>.supabase.co/auth/v1/callback` (Supabase shows this exact URL on the Google provider page).
+   If asked, set up the consent screen first: External, app name *Therefore*, your email.
+4. **Turn on Google in Supabase.** Authentication → Sign In / Providers → Google: enable it and paste the client ID and secret.
+5. **Allow your site's address.** Authentication → URL Configuration: set *Site URL* to your Cloudflare address
+   (for example `https://therefore.pages.dev`) and add these *Redirect URLs*:
+   `https://therefore.pages.dev/**` and `http://localhost:5173/**`.
+6. **Give the site the keys.** Project Settings → API keys: copy the project URL and the anon (publishable) key.
+   - Locally: copy `.env.example` to `.env.local` and fill both in, then restart `npm run dev`.
+   - On Cloudflare Pages: Settings → Variables and secrets → add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`
+     for Production (and Preview if you use it), then redeploy. They're read at build time.
+
+Both values are designed to be public; the data is protected by the row-level security policies.

@@ -514,3 +514,13 @@ th{font:11px var(--mono);text-transform:lowercase;letter-spacing:.02em}
 .choice.wrong{border-color:var(--bad);background:var(--badbg);box-shadow:inset 0 0 0 1px var(--bad)}
 .choice.wrong .let{background:var(--bad);border-color:var(--bad);color:var(--bg)}
 @media (max-width:520px){.hero-stats{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}}
+
+/* account */
+.signin{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:500 13px var(--sans);cursor:pointer}
+.signin:hover{border-color:var(--ink3)}
+.who{position:relative;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--soft);padding:0;cursor:pointer;display:inline-grid;place-items:center}
+.who img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.who .ini{font:400 italic 18px var(--display);color:var(--ink)}
+.who .light{position:absolute;right:-1px;bottom:-1px;width:10px;height:10px;border-radius:50%;background:var(--good);border:2px solid var(--bg)}
+.who.s-syncing .light{background:var(--warn)}
+.who.s-error .light{background:var(--bad)}
