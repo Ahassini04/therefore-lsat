@@ -43,39 +43,69 @@ export function App() {
   }, [])
 
   return (
-    <>
-      <Header ready={boot.state === 'ready'} />
-      <main>
-        {boot.state === 'ready' ? (
-          <Pages />
-        ) : boot.state === 'error' ? (
-          <div className="wrap boot">
-            <p className="boot-t">The question bank didn’t load.</p>
-            <p className="boot-s">{boot.message}. Check your connection, then reload the page.</p>
-          </div>
-        ) : (
-          <div className="wrap boot">
-            <p className="boot-t">Loading the question bank…</p>
-            <div className="meter">
-              <i style={{ width: `${Math.min(96, 4 + boot.bytes / 9000)}%` }} />
+    <div className="desk">
+      <div className="binder">
+        <div className="page">
+          <Header ready={boot.state === 'ready'} />
+          <main>
+            {boot.state === 'ready' ? (
+              <Pages />
+            ) : boot.state === 'error' ? (
+              <div className="wrap boot">
+                <p className="boot-t">The question bank didn’t load.</p>
+                <p className="boot-s">{boot.message}. Check your connection, then reload the page.</p>
+              </div>
+            ) : (
+              <div className="wrap boot">
+                <p className="boot-t">Loading the question bank…</p>
+                <div className="meter">
+                  <i style={{ width: `${Math.min(96, 4 + boot.bytes / 9000)}%` }} />
+                </div>
+                <p className="boot-s">{boot.bytes ? `${Math.round(boot.bytes / 1024)} KB received` : ''}</p>
+              </div>
+            )}
+          </main>
+          <footer className="foot">
+            <div className="wrap">
+              <p>
+                <b>Therefore</b> — original practice questions written in the style of the LSAT. Not affiliated with or endorsed by the Law School Admission
+                Council. Official PrepTests are on <a href="https://www.lsac.org/lawhub">LawHub</a>.
+              </p>
             </div>
-            <p className="boot-s">{boot.bytes ? `${Math.round(boot.bytes / 1024)} KB received` : ''}</p>
-          </div>
-        )}
-      </main>
-      <footer className="foot">
-        <div className="wrap">
-          <p>
-            <b>Therefore</b> — original practice questions written in the style of the LSAT. Not affiliated with or endorsed by the Law School Admission Council.
-            Official PrepTests are on <a href="https://www.lsac.org/lawhub">LawHub</a>.
-          </p>
+          </footer>
         </div>
-      </footer>
+        <IndexTabs />
+      </div>
       {boot.state === 'ready' && <OverlayHost />}
       <ConfirmHost />
       <FlashHost />
       <TooltipLayer />
-    </>
+    </div>
+  )
+}
+
+const SECTIONS = [
+  { to: '/', label: 'Today', sec: 'today' },
+  { to: '/practice', label: 'Practice', sec: 'prac' },
+  { to: '/tests', label: 'Tests', sec: 'test' },
+  { to: '/stats', label: 'Stats', sec: 'stat' },
+] as const
+
+/** The coloured index tabs down the binder's edge; also sets the page's accent colour. */
+function IndexTabs() {
+  const { pathname } = useLocation()
+  const cur = SECTIONS.find((s) => s.to === pathname) ?? SECTIONS[0]
+  useEffect(() => {
+    document.body.dataset.sec = cur.sec
+  }, [cur.sec])
+  return (
+    <nav className="itabs" aria-label="Sections">
+      {SECTIONS.map((s) => (
+        <NavLink key={s.to} to={s.to} end className={'t-' + s.sec}>
+          {s.label}
+        </NavLink>
+      ))}
+    </nav>
   )
 }
 
@@ -88,20 +118,12 @@ function Header({ ready }: { ready: boolean }) {
       <div className="wrap bar">
         <Link className="brand" to="/">
           <Logo />
-          Therefore
+          therefore
         </Link>
-        <nav className="tabs" aria-label="Sections">
-          <NavLink to="/" end>
-            Today
-          </NavLink>
-          <NavLink to="/practice">Practice</NavLink>
-          <NavLink to="/tests">Tests</NavLink>
-          <NavLink to="/stats">Stats</NavLink>
-        </nav>
         <div className="meta">
           {streak > 0 && (
             <span className="streak">
-              <b>{streak}</b>-day streak
+              <b>{streak}</b> day streak
             </span>
           )}
           <button className="icon" type="button" aria-label="Settings and backup" onClick={() => setSettings(true)}>

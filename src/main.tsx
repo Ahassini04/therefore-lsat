@@ -1,4 +1,7 @@
-import '@fontsource-variable/public-sans/index.css'
+import '@fontsource-variable/geist/index.css'
+import '@fontsource-variable/geist-mono/index.css'
+import '@fontsource/instrument-serif/400.css'
+import '@fontsource/instrument-serif/400-italic.css'
 import '@fontsource-variable/source-serif-4/index.css'
 import './styles/app.css'
 import { StrictMode } from 'react'

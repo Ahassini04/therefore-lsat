@@ -30,7 +30,7 @@ export function Today() {
       <>
         <div className="btns">
           <button className="btn pri big" onClick={startDaily}>
-            Start today’s sprint
+            Start today’s sprint <span className="arr">→</span>
           </button>
         </div>
         <p className="hint" style={{ marginTop: 12 }}>
@@ -45,7 +45,7 @@ export function Today() {
       <>
         <div className="btns">
           <button className="btn pri big" onClick={startDaily}>
-            Resume sprint
+            Resume sprint <span className="arr">→</span>
           </button>
         </div>
         <p className="hint" style={{ marginTop: 12 }}>
@@ -75,7 +75,6 @@ export function Today() {
     cap = `correct today${rec.sc && rec.sc >= best ? ' · your best yet' : ''} · ${rec.at ?? 0} answered`
   }
 
-  const top = Math.max(5, best)
   const days = Array.from({ length: 14 }, (_, i) => addDays(k, i - 13)).map((d) => {
     const r = Daily.get(d)
     const v = r?.done ? (r.sc ?? 0) : null
@@ -89,8 +88,13 @@ export function Today() {
       <section className="hero">
         <div className="wrap">
           <div>
-            <p className="date">{new Date(now).toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</p>
-            <h1>Daily sprint</h1>
+            <p className="date">
+              <span className="pno">p. {pageNo(k)}</span>
+              <span>{new Date(now).toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</span>
+            </p>
+            <h1>
+              Daily sprint<span className="dot">.</span>
+            </h1>
             <p className="lede">
               Five minutes on the clock. Get as many Logical Reasoning questions right as you can. One attempt a day, and a fresh set unlocks at midnight.
             </p>
@@ -119,11 +123,14 @@ export function Today() {
               <div className="clockface">{face}</div>
               <p className="clockcap">{cap}</p>
             </div>
-            <div className="days" role="img" aria-label="Daily scores for the last 14 days">
-              {days.map(({ d, v, tip }) => (
-                <div key={d} className={'d' + (d === k ? ' today' : '')} data-tip={tip}>
-                  <div className={'col' + (v == null ? ' none' : '')} style={{ height: `${v == null ? 0 : Math.max(4, (100 * v) / top)}%` }} />
-                  <span className="lab">{parseDay(d).toLocaleDateString(undefined, { weekday: 'narrow' })}</span>
+            <div className="dotweek" role="img" aria-label="Daily scores for the last 7 days">
+              {days.slice(-7).map(({ d, v, tip }) => (
+                <div key={d} className={'dw' + (d === k ? ' today' : '')} data-tip={tip}>
+                  <span className="lab">{parseDay(d).toLocaleDateString(undefined, { weekday: 'short' }).slice(0, 2).toLowerCase()}</span>
+                  <span className="pips">
+                    {v == null ? <i className="none" /> : v === 0 ? <i className="zero" /> : Array.from({ length: Math.min(v, 20) }, (_, i) => <i key={i} />)}
+                  </span>
+                  <span className="n">{v ?? ''}</span>
                 </div>
               ))}
             </div>
@@ -206,4 +213,10 @@ export function Today() {
       </section>
     </>
   )
+}
+
+/** Day of the year, shown as the binder's page number. */
+function pageNo(k: string) {
+  const d = parseDay(k)
+  return Math.round((+d - +new Date(d.getFullYear(), 0, 0)) / 864e5)
 }
