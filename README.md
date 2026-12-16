@@ -1,17 +1,19 @@
 # Lock In
 
-Daily LSAT practice in the browser:
+Daily LSAT practice in the browser. Live at **[lock-in-lsat.pages.dev](https://lock-in-lsat.pages.dev)**.
 
-- **Today** — a five-minute Logical Reasoning sprint, once a day. Tracks your best score, streak and 7-day average; a new set unlocks at midnight.
-- **Practice** — unlimited drills, filtered by question type, difficulty and whether you've seen a question. Every answer choice comes with an explanation.
-- **Tests** — full practice tests and single timed sections in an exam-style interface: split screen, highlighter, cross-outs, flags, question bar, 35-minute sections and a 10-minute intermission. Scored on the 120–180 scale (approximate).
-- **Stats** — accuracy and pace by question type, reasoning pattern and difficulty, and an estimate of how many points each type costs you per test.
+- **Today**: a five-minute Logical Reasoning sprint, once a day. Tracks your best score, streak and 7-day average; a new set unlocks at midnight.
+- **Practice**: unlimited drills, filtered by question type, difficulty and whether you've seen a question. Every answer choice comes with an explanation.
+- **Tests**: full practice tests and single timed sections in an exam-style interface: split screen, highlighter, cross-outs, flags, question bar, 35-minute sections and a 10-minute intermission. Scored on the 120–180 scale (approximate).
+- **Stats**: accuracy and pace by question type, reasoning pattern and difficulty, and an estimate of how many points each type costs you per test.
 
 All questions are original, written in the style of the LSAT (Logical Reasoning and Reading Comprehension; Logic Games left the test in August 2024). The site is not affiliated with or endorsed by LSAC. Official PrepTests are on [LawHub](https://www.lsac.org/lawhub).
 
 ## Stack
 
-Vite, React 19, TypeScript and React Router; Vitest for tests. It builds to a static site, so there is no server or database: progress is saved in the browser's localStorage, and a backup code (Settings → Copy backup code) moves it to another device.
+Vite, React 19, TypeScript and React Router, with Vitest for tests. It builds to a static site on Cloudflare Pages. Progress is saved in the browser's localStorage by default, and a backup code (Settings, then Copy backup code) moves it to another device. Optional Google sign-in through Supabase saves progress to an account instead (see below).
+
+The question bank is plain text in `content/`, compiled and validated into JSON at build time by a small compiler in `scripts/`, so a malformed question fails the build instead of reaching the site.
 
 ## Develop
 
@@ -41,7 +43,7 @@ Write them in `content/*.txt` using the format in [content/README.md](content/RE
 
 ## Deploy to Cloudflare Pages
 
-1. In the Cloudflare dashboard, open **Workers & Pages → Create → Pages → Connect to Git** and pick this repository (allow Cloudflare's GitHub app to see it, since the repo is private).
+1. In the Cloudflare dashboard, open **Workers & Pages → Create → Pages → Connect to Git** and pick this repository.
 2. Build settings: framework preset **React (Vite)**, build command `npm run build`, output directory `dist`. The Node version comes from `.nvmrc`.
 3. Save and deploy. You get a `*.pages.dev` address; every push to `main` redeploys, and other branches get preview links. Add a custom domain under the project's **Custom domains** tab if you want one.
 
