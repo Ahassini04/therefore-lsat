@@ -19,7 +19,7 @@ function View({ entry: { id, spec } }: { entry: OverlayEntry }) {
     case 'sessionResult':
       return <SessionResult id={id} title={spec.title} sub={spec.sub} res={spec.res} again={spec.again} />
     case 'sprintResult':
-      return <SprintResult id={id} day={spec.day} sc={spec.sc} at={spec.at} res={spec.res} prevBest={spec.prevBest} />
+      return <SprintResult id={id} day={spec.day} score={spec.score} res={spec.res} prevBest={spec.prevBest} />
     case 'testResult':
       return <TestResult id={id} rec={spec.rec} />
   }

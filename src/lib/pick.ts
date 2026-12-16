@@ -42,13 +42,26 @@ export function groupPassages(list: Question[]): Question[] {
   return out
 }
 
-/** n LR questions, each type drawn in proportion to the points it currently costs. */
+/**
+ * n questions, each type drawn in proportion to the points it currently costs, across Logical Reasoning
+ * and Reading Comprehension. Reading questions are kept together with others from the same passage.
+ */
 export function smartMix(n: number): Question[] {
   const S = getStats()
   const byT: Partial<Record<TypeCode, Question[]>> = {}
-  for (const q of freshFirst(Bank.lr)) (byT[q.t] ??= []).push(q)
+  for (const q of freshFirst(Bank.qs)) (byT[q.t] ??= []).push(q)
   const rows = S.rows.filter((r) => byT[r.t])
   const out: Question[] = []
+  /** at most two passages per mix, so reading time stays reasonable */
+  const passages = new Set<string>()
+  const take = (list: Question[]) => {
+    let j = list.findIndex((q) => q.p && passages.has(q.p))
+    if (j < 0) j = list.findIndex((q) => !q.p || passages.size < 2)
+    if (j < 0) return undefined
+    const [q] = list.splice(j, 1)
+    if (q.p) passages.add(q.p)
+    return q
+  }
   for (let i = 0; i < n && rows.length; i++) {
     const tot = rows.reduce((s, r) => s + r.lost + 0.2, 0)
     let x = Math.random() * tot
@@ -61,9 +74,10 @@ export function smartMix(n: number): Question[] {
       }
     }
     const list = byT[pick.t] as Question[]
-    const q = list.shift()
+    const q = take(list)
     if (q) out.push(q)
-    if (!list.length) rows.splice(rows.indexOf(pick), 1)
+    else i--
+    if (!q || !list.length) rows.splice(rows.indexOf(pick), 1)
   }
-  return out
+  return groupPassages(out)
 }

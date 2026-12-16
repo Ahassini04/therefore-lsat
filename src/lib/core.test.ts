@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import { sprintScore, type DailyRecord } from './daily'
 import { BREAK_MIN, SECTION_MIN, examReducer, lrTargets, type ExamState } from './exam'
 import { pctlText, toScaled } from './scoring'
 import { mergeDoc } from './storage'
@@ -99,5 +100,28 @@ describe('exam state', () => {
   it('ignores answers outside a running section', () => {
     const s = exam(1)
     expect(examReducer(s, { type: 'answer', i: 1 })).toBe(s)
+  })
+})
+
+describe('sprint score', () => {
+  /** answers: 'r' right, 'w' wrong, 's' skipped, each taking `sec` seconds */
+  const run = (pattern: string, sec = 20): DailyRecord['a'] =>
+    [...pattern].map((c, i) => [i, c === 's' ? -1 : 0, c === 'r' ? 1 : 0, sec] as [number, number, 0 | 1, number])
+
+  it('rewards right answers and charges a little for wrong ones', () => {
+    expect(sprintScore(run('rrrrr')).pts).toBe(20)
+    expect(sprintScore(run('rrrrrwwwwwwwwww')).pts).toBe(10)
+    expect(sprintScore(run('rrrrrrrrrrrwwws')).pts).toBe(41)
+  })
+  it('makes random guessing worth about nothing, even when fast', () => {
+    expect(sprintScore(run('rrrwwwwwwwwwwww', 2)).pts).toBe(0)
+  })
+  it('gives a time bonus only for reaching the end, scaled by how well it went', () => {
+    const all = sprintScore(run('r'.repeat(15), 16))
+    expect(all.left).toBe(60)
+    expect(all.bonus).toBe(6)
+    expect(all.pts).toBe(66)
+    expect(sprintScore(run('r'.repeat(10), 16)).bonus).toBe(0)
+    expect(sprintScore(run('rsssssssssssssss'.slice(0, 15), 1)).bonus).toBeLessThanOrEqual(2)
   })
 })

@@ -20,6 +20,38 @@ export interface DailyRecord {
 
 const docName = (k: string) => 'daily-' + k.slice(0, 4)
 
+/** points for a right answer and for a wrong one; skips score nothing */
+export const PTS_RIGHT = 4
+export const PTS_WRONG = -1
+
+export interface SprintScore {
+  pts: number
+  right: number
+  wrong: number
+  skipped: number
+  total: number
+  /** seconds left when the last question was reached (0 if time ran out) */
+  left: number
+  bonus: number
+}
+
+/**
+ * Sprint points. A right answer is +4 and a wrong one −1, so random guessing on five choices averages
+ * zero and spamming doesn't pay, while answering more questions well does. Reaching the end of the set
+ * early earns a time bonus: a point per 10 seconds left, scaled by (right − wrong) out of the whole set,
+ * so racing through carelessly earns no bonus.
+ */
+export function sprintScore(a: DailyRecord['a'] = [], total = SPRINT_N): SprintScore {
+  const right = a.filter((x) => x[2]).length
+  const wrong = a.filter((x) => x[1] >= 0 && !x[2]).length
+  const skipped = a.length - right - wrong
+  const used = a.reduce((s, x) => s + (x[3] || 0), 0)
+  const left = a.length >= total ? Math.max(0, Math.round(SPRINT_MS / 1000 - used)) : 0
+  const net = Math.max(0, right - wrong) / total
+  const bonus = Math.round((left / 10) * net)
+  return { pts: Math.max(0, PTS_RIGHT * right + PTS_WRONG * wrong + bonus), right, wrong, skipped, total, left, bonus }
+}
+
 export const Daily = {
   get(k = dayKey()): DailyRecord | null {
     return ((Store.docs[docName(k)] ?? {}) as Record<string, DailyRecord>)[k] ?? null
@@ -64,10 +96,12 @@ export const Daily = {
     }
     return n
   },
-  best(): number {
+  /** a finished sprint's points */
+  points: (rec: DailyRecord) => sprintScore(rec.a, rec.qs?.length || SPRINT_N).pts,
+  best(except?: string): number {
     return this.history()
-      .filter((r) => r.done)
-      .reduce((m, r) => Math.max(m, r.sc ?? 0), 0)
+      .filter((r) => r.done && r.k !== except)
+      .reduce((m, r) => Math.max(m, this.points(r)), 0)
   },
   /** Today's questions: seeded by date, unseen first, at most two per type, easier first. */
   pick(k: string): string[] {

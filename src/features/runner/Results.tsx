@@ -4,7 +4,8 @@ import { toast } from '../../components/notify'
 import { Overlays, type Res, type ReviewItem } from '../../components/overlays'
 import { useKeys } from '../../hooks'
 import { Bank } from '../../lib/bank'
-import { Daily } from '../../lib/daily'
+import { ScoreInfo } from '../../components/ScoreInfo'
+import { Daily, PTS_RIGHT, PTS_WRONG, type SprintScore } from '../../lib/daily'
 import type { TestRecord } from '../../lib/exam'
 import { pctlText } from '../../lib/scoring'
 import { SECTION_NAME, typeName, type TypeCode } from '../../lib/taxonomy'
@@ -179,21 +180,23 @@ export function SessionResult({ id, title, sub, res, again }: { id: number; titl
   )
 }
 
-export function SprintResult({ id, day, sc, at, res, prevBest }: { id: number; day: string | null; sc: number; at: number; res: Res[]; prevBest: number }) {
+export function SprintResult({ id, day, score, res, prevBest }: { id: number; day: string | null; score: SprintScore; res: Res[]; prevBest: number }) {
   const t = res.reduce((s, r) => s + r.sec, 0)
-  const best = !!day && sc > prevBest && sc > 0
+  const { pts, right, wrong, skipped, bonus, left } = score
+  const best = !!day && pts > prevBest && pts > 0
   const title = day ? 'Daily sprint' : 'Speed round'
   const missed = reviewItems(res).filter((_, i) => !res[i].ok)
   const streak = Daily.streak()
   const [shownAt] = useState(() => Date.now())
+  const sum = [`${right} right × ${PTS_RIGHT}`, wrong ? `${wrong} wrong × −${Math.abs(PTS_WRONG)}` : '', bonus ? `${bonus} time bonus (${mmss(left)} left)` : ''].filter(Boolean).join('  ·  ')
   return (
     <Frame id={id}>
       <div>
         <p className="sub">{day ? 'Daily sprint · ' + fmtDay(day, { weekday: 'long', month: 'long', day: 'numeric' }) : 'Speed round'}</p>
         <div className="big-score">
-          <span className="v">{sc}</span>
+          <span className="v">{pts}</span>
           <span className="l">
-            correct in five minutes
+            points
             {best && (
               <>
                 {' · '}
@@ -202,14 +205,18 @@ export function SprintResult({ id, day, sc, at, res, prevBest }: { id: number; d
             )}
           </span>
         </div>
+        <p className="small tnum">{sum}</p>
       </div>
       <div className="kpis">
         <div className="kpi">
-          <span className="v">{at}</span>
-          <span className="l">Answered</span>
+          <span className="v">
+            {right}
+            <small> / {right + wrong}</small>
+          </span>
+          <span className="l">Right of answered{skipped ? ` · ${skipped} skipped` : ''}</span>
         </div>
         <div className="kpi">
-          <span className="v">{pct(sc, at)}%</span>
+          <span className="v">{pct(right, right + wrong)}%</span>
           <span className="l">Accuracy</span>
         </div>
         <div className="kpi">
@@ -217,10 +224,11 @@ export function SprintResult({ id, day, sc, at, res, prevBest }: { id: number; d
           <span className="l">Average per question</span>
         </div>
         <div className="kpi">
-          <span className="v">{day ? Math.max(prevBest, sc) : '–'}</span>
+          <span className="v">{day ? Math.max(prevBest, pts) : '–'}</span>
           <span className="l">Best daily score</span>
         </div>
       </div>
+      <ScoreInfo />
       {day && (
         <p className="note">
           Next sprint unlocks at midnight, in about {dur(+parseDay(addDays(dayKey(), 1)) - shownAt)}. Current streak: {plural(streak, 'day')}.

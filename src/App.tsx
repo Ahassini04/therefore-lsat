@@ -177,7 +177,8 @@ function Pages() {
 
   useEffect(() => {
     document.title = `${TITLES[pathname] ?? 'Today'} · Therefore`
-    window.scrollTo(0, 0)
+    // a #section link scrolls itself (see Stats)
+    if (!location.hash) window.scrollTo(0, 0)
   }, [pathname])
 
   // close out sprints whose clock ran out, and roll over at midnight

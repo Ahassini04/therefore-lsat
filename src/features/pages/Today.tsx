@@ -1,5 +1,6 @@
-import { mistakes, drill, reviewDaily, smartSet, speedRound, startDaily, startExam } from '../../actions'
+import { drill, reviewDaily, reviewDue, smartSet, speedRound, startDaily, startExam } from '../../actions'
 import { Heatmap } from '../../components/charts'
+import { ScoreInfo } from '../../components/ScoreInfo'
 import { useNow, useStoreVersion } from '../../hooks'
 import { Daily, SPRINT_MS } from '../../lib/daily'
 import { Prefs } from '../../lib/settings'
@@ -19,7 +20,7 @@ export function Today() {
   const now = useNow(1000, !!rec)
   const running = !!rec && !rec.done && Daily.left(rec, now) > 0
   const last7 = done.filter((r) => r.k > addDays(k, -7))
-  const avg7 = last7.length ? (last7.reduce((s, r) => s + (r.sc ?? 0), 0) / last7.length).toFixed(1) : '–'
+  const avg7 = last7.length ? Math.round(last7.reduce((s, r) => s + Daily.points(r), 0) / last7.length) : '–'
   const midnight = +parseDay(addDays(k, 1))
 
   let action
@@ -71,18 +72,20 @@ export function Today() {
         </p>
       </>
     )
-    face = String(rec.sc ?? 0)
-    cap = `correct today${rec.sc && rec.sc >= best ? ' · your best yet' : ''} · ${rec.at ?? 0} answered`
+    const p = Daily.points(rec)
+    face = String(p)
+    cap = `points today${p && p >= best ? ' · your best yet' : ''} · ${rec.sc ?? 0} right of ${rec.at ?? 0} answered`
   }
 
   const days = Array.from({ length: 14 }, (_, i) => addDays(k, i - 13)).map((d) => {
     const r = Daily.get(d)
     const v = r?.done ? (r.sc ?? 0) : null
-    const tip = `${fmtDay(d)}: ${v == null ? (r ? 'in progress' : 'no sprint') : `${v} correct of ${r?.at ?? 0}`}`
-    return { d, v, tip }
+    const p = r?.done ? Daily.points(r) : null
+    const tip = `${fmtDay(d)}: ${v == null ? (r ? 'in progress' : 'no sprint') : `${p} points · ${v} right of ${r?.at ?? 0} answered`}`
+    return { d, v, p, tip }
   })
   const lastTest = S.tests.filter((t) => t.kind === 'full').at(-1)
-  const nm = S.mistakes.length
+  const nd = S.rev.due.length
   return (
     <>
       <section className="hero">
@@ -96,7 +99,7 @@ export function Today() {
               Daily sprint<span className="dot">.</span>
             </h1>
             <p className="lede">
-              Five minutes on the clock. Get as many Logical Reasoning questions right as you can. One attempt a day, and a fresh set unlocks at midnight.
+              Five minutes, 15 Logical Reasoning questions. Right answers earn points, wrong ones cost a little, so be quick but careful. One attempt a day, and a fresh set unlocks at midnight.
             </p>
             {action}
             <dl className="hero-stats">
@@ -117,6 +120,7 @@ export function Today() {
                 <dd>{done.length}</dd>
               </div>
             </dl>
+            <ScoreInfo />
           </div>
           <div className="sheet" aria-label="Today’s sprint">
             <div>
@@ -124,13 +128,13 @@ export function Today() {
               <p className="clockcap">{cap}</p>
             </div>
             <div className="dotweek" role="img" aria-label="Daily scores for the last 7 days">
-              {days.slice(-7).map(({ d, v, tip }) => (
+              {days.slice(-7).map(({ d, v, p, tip }) => (
                 <div key={d} className={'dw' + (d === k ? ' today' : '')} data-tip={tip}>
                   <span className="lab">{parseDay(d).toLocaleDateString(undefined, { weekday: 'short' }).slice(0, 2).toLowerCase()}</span>
                   <span className="pips">
                     {v == null ? <i className="none" /> : v === 0 ? <i className="zero" /> : Array.from({ length: Math.min(v, 20) }, (_, i) => <i key={i} />)}
                   </span>
-                  <span className="n">{v ?? ''}</span>
+                  <span className="n">{p ?? ''}</span>
                 </div>
               ))}
             </div>
@@ -139,6 +143,32 @@ export function Today() {
       </section>
       <section className="wrap sect">
         <div className="cols">
+          <article className="card">
+            <div className="head">
+              <h3>Mistakes to review</h3>
+              <Link className="small" to="/stats#mistakes">
+                Details
+              </Link>
+            </div>
+            {nd ? (
+              <div className="kpi" style={{ padding: 0 }}>
+                <span className="v">{nd}</span>
+                <span className="l">{nd === 1 ? 'question is' : 'questions are'} due back today</span>
+              </div>
+            ) : (
+              <p className="sub">{S.rev.active ? 'Nothing due today.' : 'Nothing yet. Questions you miss will show up here.'}</p>
+            )}
+            <p className="small">
+              Every question you miss comes back 2 days later, then a week after that. Get it right both times and it counts as fixed.
+              {S.rev.tomorrow ? ` ${S.rev.tomorrow} due tomorrow.` : ''}
+              {S.rev.fixed ? ` ${S.rev.fixed} fixed so far.` : ''}
+            </p>
+            {nd > 0 && (
+              <button className="btn pri" style={{ justifySelf: 'start' }} onClick={reviewDue}>
+                Review {Math.min(nd, 20)} now
+              </button>
+            )}
+          </article>
           <article className="card">
             <div className="head">
               <h3>Focus next</h3>
@@ -190,9 +220,9 @@ export function Today() {
                 <b>Smart mix</b>
                 <span>10 questions, weighted to weak spots</span>
               </button>
-              <button className="preset" onClick={mistakes}>
-                <b>Mistakes</b>
-                <span>{nm ? plural(nm, 'question') + ' to retry' : 'Nothing to retry yet'}</span>
+              <button className="preset" onClick={reviewDue} disabled={!nd}>
+                <b>Review</b>
+                <span>{nd ? plural(nd, 'missed question') + ' due' : 'Nothing due today'}</span>
               </button>
               <button className="preset" onClick={() => startExam('lr')}>
                 <b>Timed section</b>

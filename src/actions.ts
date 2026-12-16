@@ -53,6 +53,19 @@ export function smartSet() {
   Overlays.open({ kind: 'learn', title: 'Smart mix', sub: 'Weighted toward the types costing you the most points', ids: list.map((q) => q.id), again: smartSet })
 }
 
+/** Missed questions whose comeback date has arrived, oldest first (at most 20 at a time). */
+export function reviewDue() {
+  const ids = getStats().rev.due.slice(0, 20)
+  if (!ids.length) return toast('Nothing due for review today.')
+  Overlays.open({
+    kind: 'learn',
+    title: 'Review',
+    sub: 'Questions you missed, back on schedule',
+    ids: groupPassages(ids.map((id) => Bank.byId[id])).map((q) => q.id),
+    again: reviewDue,
+  })
+}
+
 export function mistakes() {
   const ids = shuffle(getStats().mistakes).slice(0, 20)
   if (!ids.length) return toast('No missed questions to review right now.')

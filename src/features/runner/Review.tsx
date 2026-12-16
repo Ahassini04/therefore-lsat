@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Icon } from '../../components/Icon'
 import { Overlays, type ReviewItem } from '../../components/overlays'
 import { Choices, DiffDots, Explanation, Html } from '../../components/question'
+import { WhyMissed } from '../../components/WhyMissed'
 import { useKeys } from '../../hooks'
 import { Bank } from '../../lib/bank'
 import { stimHTML, stimKey } from '../../lib/render'
@@ -74,6 +75,7 @@ export function Review({ id, items, title, start = 0 }: { id: number; items: Rev
           <div className="stem">{q.q}</div>
           <Choices q={q} sel={ch < 0 ? null : ch} reveal />
           <Explanation q={q} sel={ch} />
+          {ch !== q.a && <WhyMissed qid={q.id} />}
         </section>
       </div>
     </div>

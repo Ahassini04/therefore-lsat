@@ -56,6 +56,15 @@ export function SettingsDialog({ onClose }: { onClose: () => void }) {
     }
   }
 
+  const demo = async () => {
+    onClose()
+    if (await ask('Load demo progress?', 'This replaces everything in this browser with five weeks of made-up answers, sprints and tests.', 'Load demo', 'Cancel', true)) {
+      const { loadDemo } = await import('../../lib/demo')
+      loadDemo()
+      toast('Demo progress loaded.')
+    }
+  }
+
   if (view === 'show-code')
     return (
       <Dialog onClose={onClose} label="Backup code">
@@ -164,6 +173,17 @@ export function SettingsDialog({ onClose }: { onClose: () => void }) {
           </button>
         </div>
       </div>
+      {import.meta.env.DEV && (sync.status === 'off' || sync.status === 'signed-out') && (
+        <div className="field">
+          <span>Developer</span>
+          <p className="note">Only on localhost. Fills this browser with sample progress so the Stats and Tests pages have data.</p>
+          <div className="btns">
+            <button className="btn" onClick={demo}>
+              Load demo progress
+            </button>
+          </div>
+        </div>
+      )}
       <div className="row">
         <button className="btn pri" data-close>
           Done

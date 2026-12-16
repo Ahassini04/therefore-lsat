@@ -1,4 +1,4 @@
-import { mistakes, practicePassage, smartSet, speedRound, startExam, startPractice } from '../../actions'
+import { practicePassage, reviewDue, smartSet, speedRound, startExam, startPractice } from '../../actions'
 import { useStoreVersion } from '../../hooks'
 import { Bank } from '../../lib/bank'
 import { poolFor } from '../../lib/pick'
@@ -115,9 +115,9 @@ export function Practice() {
                 <b>Smart mix</b>
                 <span>Weighted to weak spots</span>
               </button>
-              <button className="preset" onClick={mistakes}>
-                <b>Mistakes</b>
-                <span>{S.mistakes.length ? plural(S.mistakes.length, 'question') : 'None yet'}</span>
+              <button className="preset" onClick={reviewDue} disabled={!S.rev.due.length}>
+                <b>Review due</b>
+                <span>{S.rev.due.length ? plural(S.rev.due.length, 'missed question') : 'Nothing due today'}</span>
               </button>
               <button className="preset" onClick={speedRound}>
                 <b>Speed round</b>

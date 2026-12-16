@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { ask } from '../../components/notify'
 import { Overlays, type Res } from '../../components/overlays'
 import { Choices, DiffDots, Explanation, Html } from '../../components/question'
+import { WhyMissed } from '../../components/WhyMissed'
 import { keyChoice, useKeys, useNow } from '../../hooks'
 import { Bank } from '../../lib/bank'
 import { logAnswer } from '../../lib/log'
@@ -128,6 +129,7 @@ export function Learn({ id, title, sub, ids, again }: Props) {
           <div className="stem">{q.q}</div>
           <Choices q={q} sel={sel} out={out} reveal={reveal} onPick={choose} onStrike={strike} />
           {reveal && <Explanation q={q} sel={sel} />}
+          {reveal && sel !== q.a && <WhyMissed qid={q.id} />}
           <div className="acts">
             {reveal ? (
               <>

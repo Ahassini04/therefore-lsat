@@ -5,7 +5,7 @@ import { Overlays } from '../../components/overlays'
 import { Choices, Html } from '../../components/question'
 import { keyChoice, useKeys, useNow } from '../../hooks'
 import { Bank } from '../../lib/bank'
-import { Daily, SPRINT_MS, type DailyRecord } from '../../lib/daily'
+import { Daily, SPRINT_MS, sprintScore, type DailyRecord } from '../../lib/daily'
 import { logAnswer } from '../../lib/log'
 import { stimHTML, stimKey } from '../../lib/render'
 import { fmtDay, mmss } from '../../lib/util'
@@ -44,14 +44,12 @@ export function Sprint({ id, day, ids, start, a }: Props) {
     const at = list.filter((x) => x[1] >= 0).length
     let prevBest = 0
     if (day) {
-      prevBest = Daily.history()
-        .filter((r) => r.done && r.k !== day)
-        .reduce((m, r) => Math.max(m, r.sc ?? 0), 0)
+      prevBest = Daily.best(day)
       const rec = Daily.get(day)
       if (rec) Daily.put(day, { ...rec, a: list, sc, at, done: true, e: Date.now() })
     }
     const res = list.map((x) => ({ id: ids[x[0]], ch: x[1], ok: !!x[2], sec: x[3] }))
-    Overlays.replace(id, { kind: 'sprintResult', day, sc, at, res, prevBest })
+    Overlays.replace(id, { kind: 'sprintResult', day, score: sprintScore(list, ids.length), res, prevBest })
   }
 
   // time up, or every question answered (also covers reopening a finished sprint)

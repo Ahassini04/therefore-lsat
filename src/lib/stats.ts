@@ -4,7 +4,10 @@ import { readLog } from './log'
 import { toScaled } from './scoring'
 import { Store } from './storage'
 import { TYPES, TYPE_CODES, type FamCode, type TagCode, type TypeCode } from './taxonomy'
-import { dayKey, pct } from './util'
+import { REVIEW_DAYS } from './review'
+import { addDays, dayKey, parseDay, pct } from './util'
+
+const DAY = 864e5
 
 export interface Agg {
   n: number
@@ -21,6 +24,12 @@ export interface QuestionStat {
   /** result of the latest answer (null if only ever left blank) */
   ok: boolean | null
   sec: number
+  /** ever answered wrong */
+  miss: boolean
+  /** review step: 0 = not in review, 1 = first comeback, 2 = second */
+  step: number
+  /** when it's next due back (ms) */
+  due: number
 }
 export interface TypeRow {
   t: TypeCode
@@ -52,6 +61,8 @@ export interface StatsData {
   rows: TypeRow[]
   est: { score: number; band: number } | null
   tests: TestRecord[]
+  /** review schedule for missed questions */
+  rev: { due: string[]; tomorrow: number; week: number; active: number; fixed: number }
 }
 
 const agg = (): Agg => ({ n: 0, c: 0, sec: 0, r: [] })
@@ -67,20 +78,36 @@ export function getStats(): StatsData {
     q: {}, type: {}, tag: {}, diff: {}, fam: {}, day: {},
     tb: [agg(), agg(), agg(), agg()], lr: agg(), rc: agg(),
     n: 0, c: 0, mistakes: [], first: 0, last: 0, rows: [], est: null, tests: [],
+    rev: { due: [], tomorrow: 0, week: 0, active: 0, fixed: 0 },
   }
   for (const [id, mode, ch, ok, sec, ts] of readLog()) {
     const Q = Bank.byId[id]
     if (!Q) continue
     S.first ||= ts
     S.last = ts
-    const qs = (S.q[id] ??= { seen: 0, n: 0, c: 0, last: 0, ok: null, sec: 0 })
+    const qs = (S.q[id] ??= { seen: 0, n: 0, c: 0, last: 0, ok: null, sec: 0, miss: false, step: 0, due: 0 })
     qs.seen++
     qs.last = ts
+    // "Show answer" in practice means you didn't know it: that goes into review too
+    if (ch < 0 && mode === 'p') {
+      qs.miss = true
+      qs.step = 1
+      qs.due = ts + REVIEW_DAYS[0] * DAY
+    }
     if (ch < 0) continue
     qs.n++
     qs.c += ok
     qs.ok = !!ok
     qs.sec += sec
+    // a miss starts (or restarts) the review cycle; a right answer once it's due moves it on
+    if (!ok) {
+      qs.miss = true
+      qs.step = 1
+      qs.due = ts + REVIEW_DAYS[0] * DAY
+    } else if (qs.step && ts >= qs.due - DAY / 2) {
+      qs.step = qs.step < REVIEW_DAYS.length ? qs.step + 1 : 0
+      qs.due = qs.step ? ts + REVIEW_DAYS[qs.step - 1] * DAY : 0
+    }
     const add = <K extends string | number>(o: Partial<Record<K, Agg>>, k: K) => {
       const s = (o[k] ??= agg())
       s.n++
@@ -108,6 +135,18 @@ export function getStats(): StatsData {
     }
   }
   for (const id in S.q) if (S.q[id].ok === false) S.mistakes.push(id)
+  const endToday = +parseDay(addDays(dayKey(), 1))
+  for (const [id, qs] of Object.entries(S.q)) {
+    if (!qs.miss) continue
+    if (!qs.step) S.rev.fixed++
+    else {
+      S.rev.active++
+      if (qs.due < endToday) S.rev.due.push(id)
+      else if (qs.due < endToday + DAY) S.rev.tomorrow++
+      if (qs.due < endToday + 7 * DAY) S.rev.week++
+    }
+  }
+  S.rev.due.sort((a, b) => S.q[a].due - S.q[b].due)
   S.rows = TYPE_CODES.map((t) => {
     const s = S.type[t] ?? agg()
     const recent = s.r.slice(-10)

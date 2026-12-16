@@ -2,7 +2,7 @@
  * Full-screen activities (practice sets, sprints, the test simulator, results, review) are stacked
  * over the page. Anything can open one; OverlayHost renders the stack.
  */
-import type { DailyRecord } from '../lib/daily'
+import type { DailyRecord, SprintScore } from '../lib/daily'
 import type { TestRecord } from '../lib/exam'
 
 /** One answered question in a result list. */
@@ -26,7 +26,7 @@ export type OverlaySpec =
   | { kind: 'exam' }
   | { kind: 'review'; items: ReviewItem[]; title: string; start?: number }
   | { kind: 'sessionResult'; title: string; sub?: string; res: Res[]; again?: () => void }
-  | { kind: 'sprintResult'; day: string | null; sc: number; at: number; res: Res[]; prevBest: number }
+  | { kind: 'sprintResult'; day: string | null; score: SprintScore; res: Res[]; prevBest: number }
   | { kind: 'testResult'; rec: TestRecord }
 
 export interface OverlayEntry {

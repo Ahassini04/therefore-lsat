@@ -67,7 +67,12 @@ function ExamRunner({ id, initial }: { id: number; initial: ExamState }) {
 
   const go = (i: number) => dispatch({ type: 'go', i, now: Date.now() })
   const quit = async () => {
-    if (!(await ask('Quit this test?', 'Your answers will be discarded and won’t count toward your stats.', 'Quit test', 'Keep going', true))) return
+    const done = s.secs.reduce((n, sec) => n + sec.ans.filter((a) => a >= 0).length, 0)
+    if (!(await ask('Quit this test?', 'You can stop now, but the test ends for good: it can’t be resumed later.', 'Quit test', 'Keep going', true))) return
+    const lost = done
+      ? `${done === 1 ? 'Your one answer' : `All ${done} of your answers`} will be thrown away. Nothing from this test counts toward your stats or score history.`
+      : 'Nothing from this test will be saved.'
+    if (!(await ask('Are you sure?', lost, 'Yes, quit and discard', 'Go back to the test', true))) return
     clearExam()
     Overlays.close(id)
   }
@@ -222,6 +227,10 @@ function ExamRunner({ id, initial }: { id: number; initial: ExamState }) {
           <button className="tool" onClick={() => dispatch({ type: 'hide' })}>
             <Icon name="eye" />
             <span className="lbl">{s.hide ? 'Show time' : 'Hide time'}</span>
+          </button>
+          <button className="tool" onClick={quit} data-tip="Quit the test">
+            <Icon name="close" />
+            <span className="lbl">Quit</span>
           </button>
         </div>
       </div>
