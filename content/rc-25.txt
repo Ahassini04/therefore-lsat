@@ -1,0 +1,106 @@
+### rc25 | Humanities | The cadenza and the performer
+In a classical concerto, there is usually a moment near the end of a movement when the orchestra falls silent and the soloist plays alone. This passage, the cadenza, was originally improvised. In the eighteenth century, soloists were expected to invent it on the spot, displaying both technical skill and an understanding of the movement's themes, and audiences listened for how inventively a performer could transform the material they had just heard.
+
+By the early nineteenth century, the practice began to change. Some composers, distrusting the taste of performers or wishing to control every part of their works, began writing cadenzas into their scores. Others published cadenzas for their earlier concertos. As concert life grew more formal and the works of earlier composers came to be treated as a fixed repertory to be performed faithfully, improvisation declined. By the twentieth century, most soloists played written cadenzas, either by the composer or by a famous performer of the past, and the idea that a soloist might invent one was regarded by many as presumptuous.
+
+In recent decades, some performers have returned to improvisation or to writing their own cadenzas, arguing that this restores the original spirit of the music. Their critics reply that an eighteenth-century audience heard improvisations by musicians steeped in the style of their own time, while a modern performer, however gifted, is imitating a style learned from books and recordings. A modern improvised cadenza, on this view, is not a recovery of the past but a new kind of performance wearing old clothes.
+
+Both sides, however, may be overlooking what the original practice valued. The point of the improvised cadenza was not improvisation for its own sake but the presence of a performer's own voice at a moment designed for it. A soloist who writes a cadenza in a modern idiom, openly acknowledging the distance between her time and the composer's, may honor that purpose better than one who strains to imitate a vanished style or one who plays another performer's cadenza note for note.
+
+=== rc25-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Soloists should always play the composer's own cadenzas.
+B) Improvisation should be banned from concerts.
+C) The cadenza originated in the twentieth century.
+D) The original purpose of the cadenza, giving the performer a voice, may be best served by a soloist's own cadenza, even one in a modern style.
+E) Modern performers cannot play classical music well.
+* D
+> The author's resolution in the last paragraph.
+- A: The author suggests otherwise.
+- B: Not argued.
+- C: It began as an eighteenth-century practice.
+- E: Not claimed.
+
+=== rc25-2 | RD | 2
+? According to the passage, in the eighteenth century soloists were expected to
+A) play cadenzas written by the composer
+B) skip the cadenza
+C) play the cadenza with the orchestra
+D) memorize famous performers' cadenzas
+E) invent the cadenza on the spot
+* E
+> Stated in the first paragraph.
+- A: Later practice.
+- B: Not stated.
+- C: The orchestra falls silent.
+- D: Later practice.
+
+=== rc25-3 | RF | 4
+? The author describes the critics' view that a modern improvised cadenza is "a new kind of performance wearing old clothes" primarily in order to
+A) present an objection to the claim that modern improvisation restores the original practice
+B) endorse the critics fully
+C) explain how cadenzas are written
+D) praise eighteenth-century audiences
+E) argue that improvisation is easy
+* A
+> The critics' reply to the performers.
+- B: The author goes beyond both sides.
+- C: Not its role.
+- D: Not its role.
+- E: Not claimed.
+
+=== rc25-4 | RI | 4
+? The author would most likely regard which one of the following as best honoring the purpose of the original cadenza?
+A) A pianist who plays a famous nineteenth-century performer's cadenza exactly as written
+B) A violinist who leaves out the cadenza
+C) A cellist who closely imitates an eighteenth-century style she learned from recordings
+D) A conductor who has the orchestra play during the cadenza
+E) A violinist who composes her own cadenza in a contemporary style that openly reflects her time
+* E
+> The author's example in the last paragraph.
+- A: Criticized.
+- B: Loses the performer's voice.
+- C: "Strains to imitate a vanished style."
+- D: Contrary to the cadenza.
+
+=== rc25-5 | RO | 3
+? Which one of the following best describes the organization of the passage?
+A) A practice is described, its decline is explained, a recent revival and its critics are presented, and the author proposes a view that reframes the debate.
+B) A theory is introduced and proved.
+C) Two composers are compared.
+D) The development of the orchestra is traced.
+E) A single performance is reviewed.
+* A
+> Matches the four paragraphs.
+- B: No theory is proved.
+- C: No two composers.
+- D: Not the orchestra.
+- E: No single performance.
+
+=== rc25-6 | RS | 4
+? Which one of the following, if true, would most support the author's claim about what the original practice valued?
+A) Eighteenth-century audiences rarely attended concerts.
+B) Some composers wrote very long cadenzas.
+C) Accounts by eighteenth-century listeners praise soloists' cadenzas chiefly for revealing each performer's individual musical personality, rather than for their fidelity to any particular style.
+D) Modern pianos are louder than old ones.
+E) Many cadenzas were never written down.
+* C
+> Shows the performer's own voice was what mattered.
+- A: Irrelevant.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Fits improvisation but doesn't show what was valued.
+
+=== rc25-7 | RA | 3
+? The author's attitude toward the soloists who play another performer's cadenza note for note is best described as
+A) admiring
+B) indifferent
+C) mildly critical
+D) hostile and contemptuous
+E) uncertain
+* C
+> They may honor the purpose less well, a measured criticism.
+- A: Not admiring.
+- B: The author takes a view.
+- D: Too strong.
+- E: The author's view is clear.

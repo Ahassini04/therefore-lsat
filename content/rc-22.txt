@@ -1,0 +1,110 @@
+### rc22 | Science | Bringing back extinct species | comp
+Passage A
+
+Advances in genetics have made it conceivable to restore, at least approximately, species that humans drove to extinction. Scientists have recovered fragments of DNA from preserved specimens of extinct animals and can now edit the genomes of living relatives to carry some of the extinct species' traits. An elephant engineered to bear the woolly mammoth's thick coat and cold-adapted blood, for instance, might eventually live in the Arctic grasslands that mammoths once grazed.
+
+The case for such work is partly ecological. Large animals shape their environments: by trampling shrubs and grazing, mammoths may have helped maintain open grasslands, which reflect more sunlight and store carbon in their soils better than the shrubland that replaced them. Restoring an animal with the mammoth's habits could help restore those landscapes. The work would also yield techniques useful for protecting species that are endangered now, such as methods for increasing the genetic diversity of small, inbred populations. And there is a moral dimension: having destroyed these species, we may have some obligation to restore what we can.
+
+Passage B
+
+The prospect of reviving extinct species draws attention and money, but both are scarce, and their use in one place means their absence in another. The sums required to produce even a few engineered animals, and to maintain them for decades, would protect large areas of habitat for species that still exist and are at risk of disappearing. A program that brought back a handful of mammoth-like animals while thousands of living species slipped away would be a poor bargain.
+
+There is also a risk that the promise of revival will weaken the case for preventing extinction in the first place. If extinction comes to seem reversible, the urgency of protecting threatened species may fade. Yet an animal rebuilt from fragments of DNA is not the species that was lost. It lacks the learned behaviors that its ancestors passed down, the community of other species it lived among, and the habitat to which it was adapted, much of which no longer exists. What would be restored is at best an approximation, and an approximation is no substitute for the species we still have the chance to save.
+
+=== rc22-1 | RX | 3
+? Which one of the following most accurately describes the relationship between the passages?
+A) Passage B provides evidence for Passage A's claims.
+B) Both passages argue against reviving extinct species.
+C) Passage A describes the techniques, and Passage B describes their history.
+D) Passage A presents reasons in favor of reviving extinct species, and Passage B argues that doing so would divert resources and could weaken efforts to prevent extinction.
+E) Both passages are neutral.
+* D
+> Passage A argues for revival; Passage B argues against it.
+- A: B opposes A.
+- B: A supports revival.
+- C: B isn't historical.
+- E: Both take positions.
+
+=== rc22-2 | RD | 2
+? According to Passage A, mammoths may have helped maintain open grasslands by
+A) eating trees' roots
+B) trampling shrubs and grazing
+C) spreading seeds
+D) digging burrows
+E) migrating in winter
+* B
+> Passage A says mammoths trampled shrubs and grazed.
+- A: Not stated.
+- C: Not stated.
+- D: Not stated.
+- E: Not stated.
+
+=== rc22-3 | RX | 4
+? The author of Passage B would most likely respond to Passage A's claim that revival research would produce techniques useful for endangered species by arguing that
+A) such techniques are impossible
+B) endangered species need no help
+C) genetics is unreliable
+D) the money would do more for endangered species if spent directly on protecting their habitat
+E) the techniques are already available
+* D
+> Passage B's opportunity-cost argument.
+- A: Not claimed.
+- B: The opposite.
+- C: Not claimed.
+- E: Not claimed.
+
+=== rc22-4 | RI | 4
+? Passage B suggests that an engineered mammoth-like animal would differ from the original mammoth partly because
+A) it would be smaller
+B) it would live longer
+C) it would lack behaviors that mammoths learned from one another
+D) it would eat different plants
+E) it would be immune to disease
+* C
+> "It lacks the learned behaviors that its ancestors passed down."
+- A: Not stated.
+- B: Not stated.
+- D: Not stated.
+- E: Not stated.
+
+=== rc22-5 | RX | 5
+? Both authors would most likely agree that
+A) reviving extinct species is impossible
+B) an engineered animal would be identical to the extinct species
+C) money for conservation is unlimited
+D) extinction should be prevented when possible
+E) habitat protection is useless
+* D
+> A speaks of an obligation to restore what humans destroyed; B urges saving species still living.
+- A: A thinks it conceivable.
+- B: B denies this; A says "approximately."
+- C: B denies this.
+- E: B favors it.
+
+=== rc22-6 | RF | 4
+? The author of Passage B states that "an approximation is no substitute for the species we still have the chance to save" primarily in order to
+A) conclude that resources should go to protecting existing species rather than to revival
+B) praise genetic engineering
+C) argue that all extinct species can be revived
+D) criticize habitat protection
+E) define the word "species"
+* A
+> It sums up the case against revival.
+- B: The opposite.
+- C: The opposite.
+- D: B favors habitat protection.
+- E: Not a definition.
+
+=== rc22-7 | RS | 4
+? Which one of the following, if true, would most weaken the argument in Passage B?
+A) Mammoths lived in cold climates.
+B) Many people find extinct species fascinating.
+C) DNA degrades over time.
+D) Habitat protection is expensive.
+E) Most of the money for revival research comes from private donors who would not otherwise have given to any conservation cause.
+* E
+> If the money wouldn't have gone to conservation anyway, B's diversion argument fails.
+- A: Irrelevant.
+- B: Irrelevant.
+- C: Supports doubts about revival.
+- D: Doesn't address diversion.

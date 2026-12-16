@@ -1,0 +1,110 @@
+### rc18 | Law | Plea bargaining | comp
+Passage A
+
+The great majority of criminal convictions in many countries are obtained not through trials but through plea bargains, in which a defendant agrees to plead guilty, usually to a lesser charge or in exchange for a lighter sentence. Critics describe this as justice on the cheap, but the practice serves defendants as well as the state. A trial is uncertain, and a defendant who goes to trial and loses may face a far harsher sentence than the one offered in exchange for a plea. A bargain lets the defendant trade that uncertainty for a known, and usually lesser, outcome. It also spares victims the ordeal of testifying and frees courts to give full trials to the cases that most need them.
+
+Without plea bargaining, the courts would be overwhelmed. If even a modest share of defendants who now plead guilty insisted on trial, the backlog would grow so large that defendants held before trial would wait months or years for their day in court. A system that relies on bargains is imperfect, but the alternative is not a system of careful trials for all; it is a system of long delays for all.
+
+Passage B
+
+The defenders of plea bargaining describe it as a choice freely made by defendants weighing their options. But a choice is only as free as the options among which it is made. When prosecutors can threaten charges that carry penalties many times greater than the penalty offered for a plea, the gap itself becomes a form of pressure. A defendant who believes he is innocent but faces a possible thirty-year sentence after trial, against two years for a plea, may rationally plead guilty to a crime he did not commit. Studies of wrongful convictions later overturned by evidence have found a significant number of such cases.
+
+The problem is not bargaining as such but the size of the gap between the plea offer and the sentence threatened at trial, which prosecutors largely control. Limits on that gap, together with earlier disclosure of the evidence against the defendant, would let bargaining continue to relieve crowded courts while making the choice it offers closer to a genuine one.
+
+=== rc18-1 | RX | 3
+? Which one of the following most accurately describes the relationship between the two passages?
+A) Passage A rejects plea bargaining, and Passage B defends it.
+B) Both passages argue that plea bargaining should be abolished.
+C) Passage B provides historical background for Passage A.
+D) Passage A defends plea bargaining as beneficial and necessary, while Passage B argues that it can coerce defendants and proposes reforms rather than abolition.
+E) Both passages argue that trials should be shorter.
+* D
+> A defends; B criticizes a feature and proposes limits.
+- A: Reversed.
+- B: Neither does.
+- C: B isn't historical.
+- E: Not discussed.
+
+=== rc18-2 | RD | 2
+? According to Passage A, plea bargaining benefits victims by
+A) sparing them the ordeal of testifying
+B) guaranteeing longer sentences
+C) giving them a say in sentencing
+D) compensating them financially
+E) speeding up appeals
+* A
+> Passage A says a bargain spares victims the ordeal of testifying.
+- B: The opposite tends to be true.
+- C: Not stated.
+- D: Not stated.
+- E: Not stated.
+
+=== rc18-3 | RI | 4
+? The author of Passage B would most likely respond to Passage A's claim that a bargain lets the defendant "trade that uncertainty for a known, and usually lesser, outcome" by arguing that
+A) trials are never uncertain
+B) defendants always prefer trials
+C) the size of the threatened trial sentence, which prosecutors control, can make the trade coercive rather than a genuine choice
+D) victims want trials
+E) courts are not crowded
+* C
+> Passage B's central objection.
+- A: Not claimed.
+- B: Not claimed.
+- D: Not discussed.
+- E: Passage B accepts that courts are crowded.
+
+=== rc18-4 | RX | 4
+? Both authors would most likely agree that
+A) plea bargaining should be abolished
+B) plea bargaining helps relieve crowded courts
+C) prosecutors should have unlimited discretion
+D) most defendants are innocent
+E) trials are always fairer than pleas
+* B
+> A says so; B says reforms would "let bargaining continue to relieve crowded courts."
+- A: Neither says so.
+- C: B opposes this.
+- D: Neither says so.
+- E: Neither says so.
+
+=== rc18-5 | RF | 4
+? The author of Passage B mentions studies of wrongful convictions primarily in order to
+A) show that trials are unreliable
+B) argue that evidence is often lost
+C) praise defense lawyers
+D) show that the problem B describes actually occurs
+E) support Passage A's view
+* D
+> Evidence that innocent people do plead guilty.
+- A: The studies concern pleas.
+- B: Not stated.
+- C: Not stated.
+- E: The opposite.
+
+=== rc18-6 | RS | 5
+? Which one of the following, if true, would most weaken the argument in Passage B?
+A) Many defendants who plead guilty are guilty.
+B) Courts in many countries are crowded.
+C) Prosecutors receive training.
+D) Victims prefer pleas.
+E) In jurisdictions that sharply limited the gap between plea offers and trial sentences, the rate of guilty pleas by defendants later shown to be innocent did not change.
+* E
+> If narrowing the gap doesn't help, B's diagnosis and remedy look wrong.
+- A: Compatible with B's concern about the innocent.
+- B: B accepts this.
+- C: Irrelevant.
+- D: Irrelevant to coercion.
+
+=== rc18-7 | RA | 3
+? The author of Passage A would most likely describe the alternative to plea bargaining as
+A) a system of long delays for all
+B) a system of careful trials for all
+C) more just for victims
+D) cheaper
+E) preferred by prosecutors
+* A
+> Passage A's own words.
+- B: A explicitly denies this.
+- C: Not stated.
+- D: A implies it would be costlier.
+- E: Not stated.

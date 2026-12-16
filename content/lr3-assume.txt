@@ -1,0 +1,644 @@
+=== na-028 | NA | 2 | PLAN
+To attract more young families, the town of Hadley plans to build a large new playground in its central park.
+? The plan's success depends on which one of the following assumptions?
+A) Most young families prefer parks to beaches.
+B) The playground will be built within a year.
+C) Older residents will not object to the playground.
+D) A lack of playground facilities is among the things that discourage some young families from moving to Hadley.
+E) Hadley has more parks than neighboring towns.
+* D
+> If playgrounds play no role in where families choose to live, building one won't attract them.
+- A: Beaches are irrelevant.
+- B: Timing isn't required.
+- C: Objections don't decide whether families come.
+- E: Comparisons aren't needed.
+
+=== na-029 | NA | 3 | CAU
+People who drink green tea daily have lower rates of heart disease than those who don't. Researchers conclude that a compound in green tea protects the heart.
+? The researchers' conclusion depends on the assumption that
+A) green tea is more popular than coffee
+B) daily green tea drinkers do not differ from non-drinkers in other ways, such as diet, that substantially affect heart disease
+C) the compound is found only in green tea
+D) heart disease is the leading cause of death
+E) people who drink green tea also drink other teas
+* B
+> If tea drinkers also eat better, diet could explain the difference.
+- A: Popularity is irrelevant.
+- C: Not required; it could be elsewhere too.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== na-030 | NA | 3
+Kim will finish the marathon on Sunday, since she has trained for months and has finished three marathons before.
+? The argument assumes which one of the following?
+A) Kim will run faster than she did before.
+B) Kim enjoys running marathons.
+C) Kim will not be prevented from running on Sunday by an injury or illness.
+D) Most people who train for months finish marathons.
+E) The marathon on Sunday is shorter than the others Kim has run.
+* C
+> If something keeps her from running, training and experience don't matter.
+- A: Speed isn't needed to finish.
+- B: Enjoyment isn't needed.
+- D: Helpful, but not required: the argument rests on Kim's own record.
+- E: Not required.
+
+=== na-031 | NA | 4 | SAM
+In a poll of 1,000 people who visited the city's website, 72 percent said they support the new transit plan. So most city residents support the plan.
+? The argument requires the assumption that
+A) the people who visited the city's website are not substantially more likely to support the plan than city residents in general
+B) the transit plan will be approved
+C) most city residents visit the city's website
+D) everyone polled is a city resident
+E) the poll was conducted by an independent firm
+* A
+> If website visitors lean in favor, the result doesn't reflect residents generally.
+- B: Not needed.
+- C: Not needed: a representative minority would do.
+- D: Not strictly needed if nearly all were residents.
+- E: Not needed.
+
+=== na-032 | NA | 3 | NUM
+Cyclists' share of downtown commuters rose from 5 to 9 percent after the city added bike lanes. So the bike lanes increased the number of people cycling downtown.
+? The argument depends on which one of the following assumptions?
+A) Bike lanes are safe.
+B) Most cyclists use the bike lanes.
+C) The city plans to add more lanes.
+D) Cycling is healthier than driving.
+E) The total number of downtown commuters did not fall enough to explain the higher share without more cyclists.
+* E
+> A rising share could come from fewer commuters overall, with the same number of cyclists.
+- A: Not required.
+- B: Not required.
+- C: Irrelevant.
+- D: Irrelevant.
+
+=== na-033 | NA | 4 | SRC
+Historian: The account of the battle in the soldier's letter is reliable, since the letter was written the day after the battle.
+? The historian's argument assumes which one of the following?
+A) The soldier was present at the battle or had access to reliable reports of it.
+B) The soldier was an officer.
+C) The letter was never read by anyone else.
+D) Accounts written long after a battle are always unreliable.
+E) The soldier survived the war.
+* A
+> Timing helps only if the writer could know what happened.
+- B: Rank isn't needed.
+- C: Irrelevant.
+- D: Too strong.
+- E: Irrelevant.
+
+=== na-034 | NA | 3 | PLAN
+To cut costs, a delivery company plans to replace its gasoline vans with electric vans, which cost much less to fuel.
+? The plan's success in cutting costs depends on the assumption that
+A) electric vans are quieter than gasoline vans
+B) the company's drivers prefer electric vans
+C) the savings on fuel will not be outweighed by other costs of the electric vans, such as their purchase price or maintenance
+D) gasoline prices will rise
+E) other companies have switched to electric vans
+* C
+> Fuel savings matter only if they aren't swamped by other new costs.
+- A: Irrelevant.
+- B: Not needed.
+- D: Not needed; electric is already cheaper to fuel.
+- E: Irrelevant.
+
+=== na-035 | NA | 4
+Ecologist: The decline in the region's bee population cannot be due to pesticides, since farmers in the region have used the same pesticides for twenty years and the decline began only five years ago.
+? The ecologist's argument assumes which one of the following?
+A) Bees are not affected by any pesticides.
+B) The amount of pesticide used, or the way it was used, did not change substantially around five years ago.
+C) The decline is due to disease.
+D) Farmers in other regions use different pesticides.
+E) The bee population will recover.
+* B
+> If usage rose sharply five years ago, the same pesticides could still be the cause.
+- A: Too strong and not needed.
+- C: The argument doesn't name another cause.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== na-036 | NA | 3 | VAL
+Principal: We should cancel the school's spelling bee. It makes students who perform poorly feel embarrassed in front of their classmates.
+? The principal's argument depends on the assumption that
+A) the embarrassment caused by the spelling bee is not outweighed by benefits the bee provides
+B) all students dislike the spelling bee
+C) spelling is less important than math
+D) the spelling bee was introduced recently
+E) students who do well enjoy the bee
+* A
+> If the benefits outweigh the embarrassment, the harm alone wouldn't justify canceling.
+- B: Too strong.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: This would cut against the argument, not support it.
+
+=== na-037 | NA | 4 | CAU
+Studies show that children who are read to every night have larger vocabularies when they start school. So parents who want their children to have large vocabularies should read to them nightly.
+? Which one of the following is an assumption required by the argument?
+A) Children who are not read to have small vocabularies.
+B) Reading aloud is the only way to build vocabulary.
+C) Parents who read nightly also talk more with their children.
+D) The larger vocabularies are not due mainly to other features of households in which children are read to nightly.
+E) Vocabulary size predicts success in school.
+* D
+> If nightly-reading homes differ in other ways that build vocabulary, reading may not be the cause.
+- A: Not needed.
+- B: Too strong.
+- C: This would weaken the argument.
+- E: Irrelevant to the conclusion.
+
+=== na-038 | NA | 2
+Ana must have left the office before noon, since the security log shows her badge was used to exit at 11:40.
+? The argument depends on the assumption that
+A) Ana usually leaves before noon
+B) the badge used at 11:40 was used by Ana herself
+C) the security log is checked daily
+D) no one else left at 11:40
+E) Ana returned later in the day
+* B
+> If someone else used her badge, the log tells us nothing about Ana.
+- A: Habit isn't needed.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Would not affect whether she left before noon.
+
+=== na-039 | NA | 5 | NUM
+Economist: Last year, Valtoria's exports rose by 10 percent in value. Since the prices of its exports did not change, Valtoria must have exported a larger quantity of goods.
+? The economist's argument depends on which one of the following assumptions?
+A) Valtoria's imports also rose.
+B) Valtoria exported mainly manufactured goods.
+C) Prices of exports rose in other countries.
+D) Valtoria's currency did not weaken.
+E) The mix of goods Valtoria exported did not shift so far toward higher-priced goods that it alone accounts for the rise in value.
+* E
+> Unchanged prices for each good still allow total value to rise by selling more of the expensive ones, without more goods overall.
+- A: Irrelevant.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Prices are already stated to be unchanged.
+
+=== na-040 | NA | 3 | PLAN
+Library director: To reduce the number of overdue books, we will send email reminders three days before books are due.
+? The director's plan relies on the assumption that
+A) most patrons who return books late have email addresses on file with the library that they check
+B) overdue fines are too low
+C) the library has too many books
+D) patrons prefer reminders by text
+E) the library's staff can send emails easily
+* A
+> Reminders work only if late returners actually receive and read them.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: This would weaken the plan.
+- E: Helpful but not what success depends on.
+
+=== na-041 | NA | 4 | ANA
+Food scientist: The new sweetener did not cause any health problems in mice, even at high doses. So it is safe for people.
+? The argument requires the assumption that
+A) mice are the best animals for testing
+B) the sweetener tastes like sugar
+C) people would consume the sweetener only in small amounts
+D) other sweeteners have caused health problems
+E) the sweetener does not affect people in ways that it does not affect mice
+* E
+> The inference from mice to people fails if people respond differently.
+- A: "Best" isn't needed.
+- B: Irrelevant.
+- C: Not needed; high doses were safe in mice.
+- D: Irrelevant.
+
+=== na-042 | NA | 3 | VAL
+Critic: The museum should not display the newly acquired sculpture. It was taken from its country of origin without permission a century ago.
+? The critic's argument assumes which one of the following?
+A) The museum paid too much for the sculpture.
+B) A museum should not display works that were taken from their country of origin without permission.
+C) The sculpture is not valuable.
+D) The country of origin wants the sculpture back.
+E) The museum knew of the sculpture's history.
+* B
+> The fact only supports the conclusion given a principle linking improper removal to not displaying.
+- A: Irrelevant.
+- C: Irrelevant.
+- D: Not required.
+- E: Not required.
+
+=== na-043 | NA | 4 | CAU
+Since the city began fining residents who do not sort their recycling, the amount of recycling collected has risen sharply. So the fines encouraged residents to recycle more.
+? Which one of the following is an assumption on which the argument depends?
+A) Most residents opposed the fines.
+B) The fines are large.
+C) The rise in collected recycling did not result mainly from items that had previously been thrown away as trash being newly accepted as recyclable at about the same time.
+D) Residents understand how to sort recycling.
+E) Recycling is good for the environment.
+* C
+> A change in what counts as recyclable could explain the rise without any change in behavior.
+- A: Irrelevant.
+- B: Not required.
+- D: Not required.
+- E: Irrelevant.
+
+=== na-044 | NA | 3
+Dr. Patel will be the next chief of surgery. The hospital board always promotes the longest-serving surgeon, and Dr. Patel has served longer than any other surgeon.
+? The argument relies on the assumption that
+A) Dr. Patel wants the position, or at least will not turn it down
+B) the board is fair
+C) Dr. Patel is the best surgeon
+D) the current chief is retiring this year
+E) other hospitals follow the same practice
+* A
+> If Patel declines, the board's practice doesn't make her chief.
+- B: Not needed; the practice is given.
+- C: Not needed.
+- D: Timing isn't required for "next."
+- E: Irrelevant.
+
+=== na-045 | NA | 5
+Astronomer: The faint signal we detected cannot have come from our equipment, since we detected it with two telescopes on different continents.
+? The astronomer's argument depends on assuming that
+A) the signal came from a distant galaxy
+B) two telescopes are always more reliable than one
+C) the signal was detected at the same time by both telescopes
+D) the two telescopes do not share any equipment or software that could produce the same false signal
+E) the telescopes were built by different companies
+* D
+> If both used the same faulty processing software, the equipment could still be the source.
+- A: Not needed.
+- B: Too broad.
+- C: Helpful, but the core assumption is independence.
+- E: Different builders aren't required if nothing is shared.
+
+=== na-046 | NA | 3 | SAM
+Taste-test results show that diners prefer the new burger recipe to the old one. So the restaurant should switch to the new recipe.
+? The argument assumes which one of the following?
+A) The new recipe is cheaper.
+B) The diners who took part in the taste test have preferences similar to those of the restaurant's customers.
+C) The old recipe is unpopular.
+D) Other restaurants use the new recipe.
+E) All diners prefer the new recipe.
+* B
+> If the testers aren't like actual customers, their preference doesn't support switching.
+- A: Not needed.
+- C: Not needed.
+- D: Irrelevant.
+- E: Too strong.
+
+=== na-047 | NA | 4
+Manager: Our new scheduling software will reduce overtime costs, since it assigns shifts to minimize overlap between workers.
+? The manager's argument assumes which one of the following?
+A) Overlapping shifts are a significant source of the company's overtime costs.
+B) Workers like the new software.
+C) The software was expensive.
+D) The company has too many workers.
+E) Overtime pay rates will fall.
+* A
+> If overtime comes from something else, reducing overlap won't cut it.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Not needed.
+
+=== na-048 | NA | 3 | VAL
+Columnist: Schools should teach personal finance. Many adults make poor financial decisions, and those decisions cause them serious hardship.
+? The columnist's argument depends on which one of the following assumptions?
+A) Most adults never learned math.
+B) Teaching personal finance in school would improve at least some people's financial decisions as adults.
+C) Financial hardship is the most serious problem adults face.
+D) Schools currently teach no practical skills.
+E) Parents cannot teach personal finance.
+* B
+> If teaching it wouldn't help, the hardship gives no reason to teach it.
+- A: Irrelevant.
+- C: Too strong.
+- D: Irrelevant.
+- E: Too strong.
+
+=== na-049 | NA | 4 | SRC
+Wine expert: This bottle cannot be from the 1945 vintage, since the label is printed in a typeface that was designed in 1960.
+? The expert's argument assumes that
+A) the 1945 vintage was especially good
+B) typefaces are rarely redesigned
+C) the label is the one originally put on the bottle
+D) the wine has gone bad
+E) labels from 1945 were all handwritten
+* C
+> If the bottle was relabeled later, a modern typeface says nothing about the wine's age.
+- A: Irrelevant.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Too strong and not needed.
+
+=== na-050 | NA | 3 | CAU
+Employees who took the company's leadership course were promoted at twice the rate of those who did not. So the course helps employees get promoted.
+? Which one of the following is an assumption required by the argument?
+A) The course is long.
+B) Promotions are based on merit.
+C) Employees who took the course were not chosen for it because managers had already marked them for promotion.
+D) Most employees took the course.
+E) The course was taught by senior managers.
+* C
+> If the course was offered to people already slated for promotion, it doesn't help them get promoted.
+- A: Irrelevant.
+- B: Not required.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== na-051 | NA | 4
+Biologist: The rare orchid must be pollinated by a moth, not a bee, since its flowers open only at night, when bees are inactive.
+? The biologist's reasoning requires which one of the following assumptions?
+A) Moths are attracted to all night-blooming flowers.
+B) Bees never visit orchids.
+C) The orchid's flowers are white.
+D) The orchid is not pollinated by some other night-active creature, such as a bat, rather than a moth.
+E) The orchid's flowers close before dawn.
+* D
+> Ruling out bees doesn't show moths unless other night pollinators are ruled out.
+- A: Too strong.
+- B: Too strong.
+- C: Irrelevant.
+- E: Not needed; "open only at night" covers it.
+
+=== na-052 | NA | 3
+Developer: Our new app will be popular with older adults, since it has large text and simple menus.
+? The developer's argument depends on the assumption that
+A) older adults use smartphones less than younger adults
+B) the app is free
+C) small text and complicated menus are among the things that keep older adults from using apps
+D) younger adults will also like the app
+E) no other app has large text
+* C
+> If those features aren't what older adults care about, they won't make the app popular.
+- A: Irrelevant.
+- B: Not needed.
+- D: Irrelevant.
+- E: Not needed.
+
+=== sa-021 | SA | 3 | CON
+Every member of the orchestra who plays a string instrument rehearses on Tuesdays. Lena is a member of the orchestra who plays the cello. So Lena rehearses on Tuesdays.
+? The conclusion follows logically if which one of the following is assumed?
+A) The cello is a string instrument.
+B) Lena rehearses more than other members.
+C) Some cellists rehearse on Tuesdays.
+D) Every member who rehearses on Tuesdays plays a string instrument.
+E) The orchestra rehearses only on Tuesdays.
+* A
+> With the cello counted as a string instrument, the rule covers Lena.
+- B: Irrelevant.
+- C: "Some" doesn't cover Lena.
+- D: Reverses the rule.
+- E: Doesn't link Lena to Tuesdays clearly; the rehearsal rule is about string players.
+
+=== sa-022 | SA | 4 | VAL
+It is wrong to break a promise unless keeping it would cause serious harm to someone. Tomas promised to help his friend move on Saturday but went to a concert instead. So Tomas acted wrongly.
+? Which one of the following, if assumed, enables the conclusion to be properly drawn?
+A) Tomas's friend was upset.
+B) The concert was expensive.
+C) Keeping the promise would not have caused serious harm to anyone.
+D) Tomas often breaks promises.
+E) Concerts are less important than promises.
+* C
+> The exception is ruled out, so breaking the promise was wrong.
+- A: Feelings don't trigger the principle.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Not the principle's test.
+
+=== sa-023 | SA | 3 | CON
+No one who lives in the dormitory may keep a car on campus. Everyone on the soccer team lives in the dormitory. So Jenna does not keep a car on campus.
+? The conclusion follows logically if which one of the following is assumed?
+A) Jenna does not own a car.
+B) Jenna is on the soccer team.
+C) Most dormitory residents do not own cars.
+D) Jenna lives off campus.
+E) Some soccer players keep cars on campus.
+* B
+> Soccer team → dormitory → no car. Put Jenna on the team.
+- A: Would make the conclusion likely but isn't the logical link.
+- C: "Most" doesn't help.
+- D: Would break the chain.
+- E: Contradicts the premises.
+
+=== sa-024 | SA | 3 | NUM
+Brennan Bakery sold more loaves of bread this year than last year. So Brennan Bakery used more flour this year than last year.
+? Which one of the following, if assumed, enables the conclusion to be properly inferred?
+A) Brennan Bakery opened a new store this year.
+B) Flour prices rose this year.
+C) Brennan Bakery used no less flour per loaf, on average, this year than last year, and it sold every loaf it made.
+D) Brennan Bakery's revenue rose this year.
+E) Most of Brennan's loaves are made with flour.
+* C
+> More loaves sold, all of them made, at no less flour each, means more flour in total.
+- A: More stores don't fix the flour per loaf.
+- B: Price is irrelevant to quantity.
+- D: Revenue doesn't settle flour use.
+- E: Doesn't rule out using less flour per loaf.
+
+=== sa-025 | SA | 2 | CON
+Anyone who completes the training is certified. Marco is certified. So Marco may operate the crane.
+? The conclusion follows if which one of the following is assumed?
+A) Marco completed the training.
+B) Only people who complete the training are certified.
+C) Everyone who is certified may operate the crane.
+D) Some certified people operate the crane.
+E) Marco has operated cranes before.
+* C
+> Certified → may operate. Marco is certified.
+- A: Doesn't reach the crane.
+- B: Doesn't reach the crane.
+- D: "Some" doesn't cover Marco.
+- E: Experience isn't permission.
+
+=== sa-026 | SA | 4 | VAL
+Ethicist: A company acts responsibly only if it discloses every risk its products pose. Larkin Corp. failed to disclose that its heater can overheat. So Larkin did not act responsibly.
+? The conclusion follows logically if which one of the following is assumed?
+A) Larkin's heaters have injured people.
+B) Other companies disclose overheating risks.
+C) Larkin knew about the risk.
+D) A heater's ability to overheat is a risk the heater poses.
+E) Larkin sells many heaters.
+* D
+> The principle covers "every risk." Overheating must count as one.
+- A: Not needed.
+- B: Irrelevant.
+- C: Not needed under this principle.
+- E: Irrelevant.
+
+=== sa-027 | SA | 3 | CON
+Some of the tenants in the Arden Building have pets. All pets in the Arden Building are registered with the landlord. So some tenants in the Arden Building have paid a pet deposit.
+? Which one of the following, if assumed, allows the conclusion to be properly drawn?
+A) The landlord charges a high deposit.
+B) Every tenant who has a pet registered with the landlord has paid a pet deposit.
+C) Some tenants without pets have paid a deposit.
+D) Pets must be registered within a week.
+E) Most tenants have dogs.
+* B
+> Some tenants have pets, all registered, and registered-pet owners paid. So some tenants paid.
+- A: Doesn't say who paid.
+- C: Wouldn't link pets to deposits; and it would already give the conclusion only loosely.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== sa-028 | SA | 5 | CON
+Every painting in the gallery's east wing is by a living artist. No painting by a living artist is insured by the gallery. Every painting in the gallery that is not insured is displayed behind glass. So the painting Morning Tide is displayed behind glass.
+? The conclusion follows if which one of the following is assumed?
+A) Morning Tide is by a living artist or hangs in the east wing.
+B) Morning Tide is not behind glass.
+C) Morning Tide is insured.
+D) Every painting behind glass is in the east wing.
+E) Morning Tide is a painting in the gallery that is by a living artist.
+* E
+> Living artist → not insured → behind glass, given it's in the gallery.
+- A: If Morning Tide is by a living artist but isn't in the gallery, the glass rule doesn't apply.
+- B: Contradicts the conclusion.
+- C: Breaks the chain.
+- D: Reverses direction.
+
+=== sa-029 | SA | 3
+Mayor: If the city wins the grant, it will build the new clinic. The city will win the grant if its application is submitted by Friday. So the clinic will be built.
+? Which one of the following, if assumed, enables the mayor's conclusion to be properly inferred?
+A) The application will be submitted by Friday.
+B) The clinic is needed.
+C) The grant is large.
+D) Other cities applied.
+E) The application is well written.
+* A
+> Submitted by Friday → grant → clinic.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Not the condition stated.
+
+=== sa-030 | SA | 4 | VAL
+Critic: A novel deserves the prize only if it is both original and well crafted. The Salt Road is well crafted. So The Salt Road does not deserve the prize.
+? The critic's conclusion follows logically if which one of the following is assumed?
+A) The Salt Road is long.
+B) Most well-crafted novels are original.
+C) The Salt Road is not original.
+D) The prize is given every year.
+E) Only original novels are well crafted.
+* C
+> Deserving requires both; lacking originality fails the test.
+- A: Irrelevant.
+- B: If anything suggests it's original.
+- D: Irrelevant.
+- E: Would make it original, the opposite.
+
+=== sa-031 | SA | 3 | CON
+Only students who have taken chemistry can enroll in biochemistry. Raj has never taken chemistry. So Raj cannot join the research lab.
+? Which one of the following, if assumed, allows the conclusion to be properly drawn?
+A) Only students who have enrolled in biochemistry can join the research lab.
+B) Raj wants to join the research lab.
+C) Everyone in biochemistry joins the lab.
+D) Some students in the research lab have taken chemistry.
+E) Raj has taken biology.
+* A
+> Raj can't enroll in biochemistry, and the lab requires biochemistry enrollment.
+- B: Irrelevant.
+- C: Reverses the needed link.
+- D: "Some" says nothing about what the lab requires.
+- E: Irrelevant.
+
+=== sa-032 | SA | 4
+Every candidate endorsed by the teachers' union won last year's school board election. Patel won last year's school board election. So Patel supports smaller class sizes.
+? The conclusion follows logically if which one of the following is assumed?
+A) The teachers' union endorsed Patel.
+B) Every candidate endorsed by the union supports smaller class sizes.
+C) Everyone who won the election was endorsed by the union, and the union endorses only candidates who support smaller class sizes.
+D) Most winners support smaller class sizes.
+E) Patel is a teacher.
+* C
+> Winner → endorsed → supports smaller classes. Both links are needed since the premise runs the other way.
+- A: Then we still need the union-policy link.
+- B: Patel's endorsement is not established.
+- D: "Most" doesn't cover Patel.
+- E: Irrelevant.
+
+=== sa-033 | SA | 3 | VAL
+Parents should limit a child's screen time if it interferes with the child's sleep. Theo's screen time interferes with his homework. So Theo's parents should limit his screen time.
+? Which one of the following, if assumed, enables the conclusion to be properly drawn?
+A) Theo's homework suffers when he sleeps poorly.
+B) Theo's parents set rules for him.
+C) Homework is more important than sleep.
+D) Parents should limit a child's screen time if it interferes with the child's homework.
+E) Screen time is unhealthy.
+* D
+> The given principle is about sleep; the fact is about homework. D supplies a matching principle.
+- A: Doesn't show screen time affects sleep.
+- B: Irrelevant.
+- C: Doesn't yield the conclusion.
+- E: Too vague.
+
+=== sa-034 | SA | 4 | CON
+No reptile in the zoo's collection is venomous unless it is kept in the restricted wing. The zoo's newest snake is not kept in the restricted wing. So it may be handled by volunteers.
+? The conclusion follows logically if which one of the following is assumed?
+A) Volunteers prefer to handle snakes.
+B) Every reptile that is not venomous may be handled by volunteers.
+C) Most snakes are not venomous.
+D) The newest snake is small.
+E) Venomous reptiles are kept in the restricted wing.
+* B
+> Not in the restricted wing → not venomous → may be handled.
+- A: Irrelevant.
+- C: "Most" doesn't settle this snake.
+- D: Irrelevant.
+- E: Restates the premise; doesn't reach handling.
+
+=== sa-035 | SA | 3
+A plant will flower only if it gets at least six hours of sun a day. The fern in Rina's apartment gets four hours of sun a day. So it will not produce seeds.
+? Which one of the following, if assumed, allows the conclusion to be properly drawn?
+A) Ferns need little sun.
+B) Rina waters the fern often.
+C) Most plants produce seeds.
+D) The fern is old.
+E) A plant produces seeds only if it flowers.
+* E
+> No sun → no flowers → no seeds.
+- A: Doesn't reach seeds.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+
+=== sa-036 | SA | 4 | SRC
+Any report that relies on a single anonymous source should not be published. The report on the mayor's finances should not be published. Therefore, the report relies on a single anonymous source.
+? The argument's conclusion follows logically if which one of the following is assumed?
+A) Only reports that rely on a single anonymous source should not be published.
+B) The mayor's finances are private.
+C) Most reports rely on several sources.
+D) Anonymous sources are unreliable.
+E) The report was written quickly.
+* A
+> "Only" makes the single-source condition necessary for non-publication, so the conclusion follows.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Doesn't reach this report.
+- E: Irrelevant.
+
+=== sa-037 | SA | 3 | CON
+All of the tomatoes at the market today were grown locally. Whatever is grown locally is free of shipping costs. So Ezra's tomato sauce costs less to make this week.
+? Which one of the following, if assumed, enables the conclusion to be properly drawn?
+A) Ezra buys tomatoes.
+B) Ezra's sauce uses only tomatoes bought at the market today, and any ingredient free of shipping costs lowers the cost of making the sauce compared with last week.
+C) Tomatoes are cheaper in summer.
+D) Ezra grows his own tomatoes.
+E) Locally grown food tastes better.
+* B
+> B links the market's local tomatoes to Ezra's sauce and to lower cost.
+- A: Too thin.
+- C: Irrelevant.
+- D: Breaks the link to the market.
+- E: Irrelevant.
+
+=== sa-038 | SA | 4 | VAL
+A law should be repealed if it does more harm than good. The parking ordinance has caused merchants to lose business. So the ordinance should be repealed.
+? The conclusion follows logically if which one of the following is assumed?
+A) The merchants have complained.
+B) The ordinance is new.
+C) Other cities have similar ordinances.
+D) The harm the ordinance does to merchants is greater than whatever good it does.
+E) Merchants are the most important residents.
+* D
+> D shows the ordinance does more harm than good, triggering the principle.
+- A: Complaints aren't the test.
+- B: Irrelevant.
+- C: Irrelevant.
+- E: Doesn't weigh harm and good.

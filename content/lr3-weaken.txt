@@ -1,0 +1,554 @@
+=== wk-028 | WK | 3 | CAU
+Since the town began adding fluoride to its water, children's dental cavities have fallen by 40 percent. The fluoride must be responsible.
+? Which one of the following, if true, most weakens the argument?
+A) Fluoride is used in toothpaste.
+B) The town's dentists support fluoride.
+C) Over the same period, the town's schools began a daily tooth-brushing program and banned sugary drinks.
+D) Fluoride is cheap.
+E) Cavities are painful.
+* C
+> Two other changes could explain the drop.
+- A: Irrelevant.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== wk-029 | WK | 4 | SAM
+In a survey of readers of Outdoor Life Monthly, 85 percent said they hike at least once a month. So most adults in the country hike regularly.
+? Which one of the following, if true, most weakens the argument?
+A) The survey was long.
+B) The magazine is popular.
+C) Hiking is good exercise.
+D) Readers of outdoor magazines are much more likely to hike than adults in general.
+E) The survey was taken in summer.
+* D
+> The sample isn't representative.
+- A: Irrelevant.
+- B: Popularity doesn't make readers typical.
+- C: Irrelevant.
+- E: Weakens slightly, but D is the core problem.
+
+=== wk-030 | WK | 3 | PLAN
+To reduce litter in Cole Park, the city will install twenty new trash cans.
+? Which one of the following, if true, most casts doubt on the plan's effectiveness?
+A) Most litter in the park is left by people who live nearby.
+B) The trash cans are made of steel.
+C) The park already has trash cans within a short walk of every spot, and surveys show that people who litter do so regardless of how close a can is.
+D) The city has a limited budget.
+E) The park is popular in summer.
+* C
+> If access isn't the problem, more cans won't help.
+- A: Irrelevant.
+- B: Irrelevant.
+- D: Budget doesn't bear on effectiveness.
+- E: Irrelevant.
+
+=== wk-031 | WK | 4 | CAU
+Hospital data show that patients treated by doctors with more than twenty years of experience have higher death rates than patients treated by less experienced doctors. So experienced doctors provide worse care.
+? Which one of the following, if true, most weakens the argument?
+A) Experienced doctors work longer hours.
+B) Younger doctors are trained in newer methods.
+C) Some patients prefer younger doctors.
+D) Death rates have fallen overall.
+E) The most serious and difficult cases are usually referred to the most experienced doctors.
+* E
+> Sicker patients go to experienced doctors, which explains higher death rates.
+- A: Could support the argument (fatigue).
+- B: Supports it.
+- C: Irrelevant.
+- D: Irrelevant.
+
+=== wk-032 | WK | 3
+Economist: The national unemployment rate fell last year, so jobs became easier to find.
+? Which one of the following, if true, most weakens the economist's argument?
+A) The unemployment rate fell largely because many people stopped looking for work and so were no longer counted as unemployed.
+B) Wages rose.
+C) Many new jobs were part-time.
+D) Unemployment was high the year before.
+E) Some industries cut jobs.
+* A
+> A falling rate can reflect people leaving the labor force, not finding jobs.
+- B: Neutral or supportive.
+- C: Doesn't show jobs were harder to find.
+- D: Irrelevant.
+- E: Normal; doesn't undermine the overall trend.
+
+=== wk-033 | WK | 4 | ANA
+Advocate: Banning cars from the old town center in Rivoli increased shop sales by 20 percent. Our city should do the same in its downtown.
+? Which one of the following, if true, most weakens the advocate's argument?
+A) Rivoli is in a different country.
+B) Rivoli's old town is mostly visited by tourists who arrive on foot from nearby hotels, while our downtown's shoppers mostly drive in from the suburbs.
+C) Shop owners in Rivoli opposed the ban at first.
+D) Our city has a larger downtown.
+E) Rivoli's ban took effect five years ago.
+* B
+> A key difference: our shoppers depend on cars.
+- A: Country alone is no reason.
+- C: The outcome matters, not early opposition.
+- D: Size alone doesn't undermine it.
+- E: Irrelevant.
+
+=== wk-034 | WK | 3 | CAU
+People who own dogs live longer, on average, than people who do not. So owning a dog increases lifespan.
+? Which one of the following, if true, most weakens the argument?
+A) Dogs need walking.
+B) Most dog owners also own cats.
+C) People in poor health are less likely to take on a dog, since dogs require exercise and care.
+D) Dogs are expensive.
+E) Some people are allergic to dogs.
+* C
+> Healthier people are more likely to own dogs: reverse causation or selection.
+- A: A mechanism; supports.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== wk-035 | WK | 4 | NUM
+Mayor: Crime in our city fell 10 percent last year, so our new policing strategy is working.
+? Which one of the following, if true, most seriously weakens the mayor's argument?
+A) The strategy was introduced in January.
+B) Police officers like the strategy.
+C) Crime is still high.
+D) The city spent more on policing.
+E) Crime fell by about 10 percent in nearly every city in the country last year, including cities that made no changes to policing.
+* E
+> A nationwide drop suggests a general cause.
+- A: Neutral.
+- B: Irrelevant.
+- C: Doesn't address cause.
+- D: Neutral.
+
+=== wk-036 | WK | 3 | SRC
+A study funded by a dairy association found that drinking milk strengthens bones. So people should drink more milk.
+? Which one of the following, if true, most weakens the argument?
+A) The study was conducted carefully.
+B) Several independent studies have found that people who drink more milk do not have stronger bones than those who drink less.
+C) Milk contains calcium.
+D) Most people like milk.
+E) The dairy association funds many studies.
+* B
+> Independent evidence contradicts the study.
+- A: Supports.
+- C: Supports.
+- D: Irrelevant.
+- E: Hints at bias but doesn't refute the finding.
+
+=== wk-037 | WK | 4 | PLAN
+Railway: To reduce delays caused by passengers boarding slowly, we will add more doors to each train car.
+? Which one of the following, if true, most seriously calls into question the plan's likely effectiveness?
+A) Most boarding delays occur because platforms are too narrow for crowds to reach the doors quickly.
+B) New doors cost money.
+C) Passengers like the new doors.
+D) Trains with more doors are lighter.
+E) Some trains are already crowded.
+* A
+> If the bottleneck is the platform, more doors won't help.
+- B: Cost isn't effectiveness.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== wk-038 | WK | 3
+Art historian: The portrait was painted by Van Rijn, since it uses the same rare blue pigment that Van Rijn used.
+? Which one of the following, if true, most weakens the argument?
+A) Van Rijn painted many portraits.
+B) The portrait is unsigned.
+C) The portrait was recently cleaned.
+D) The rare blue pigment was also used by several of Van Rijn's students, who often copied his style.
+E) Van Rijn was famous.
+* D
+> Others had the pigment too.
+- A: Irrelevant.
+- B: Neutral; many works are unsigned.
+- C: Irrelevant.
+- E: Irrelevant.
+
+=== wk-039 | WK | 5 | CAU
+Researchers found that people who sleep fewer than six hours a night are more likely to be obese. They concluded that lack of sleep causes weight gain.
+? Which one of the following, if true, most seriously weakens the researchers' conclusion?
+A) Sleep needs vary.
+B) Obesity is a growing problem.
+C) Most people sleep about seven hours.
+D) Some people who sleep a lot are obese.
+E) Obesity frequently causes sleep apnea, a condition that disrupts sleep and shortens the hours a person sleeps.
+* E
+> Reverse causation: obesity can cause short sleep.
+- A: Irrelevant.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Exceptions don't undermine a trend.
+
+=== wk-040 | WK | 3
+The company's new logo has made its products more popular, since sales rose after the logo was introduced.
+? Which one of the following, if true, most weakens the argument?
+A) The logo was expensive to design.
+B) The company cut prices by 20 percent at the same time it introduced the logo.
+C) Customers noticed the logo.
+D) Competitors changed their logos.
+E) Sales have risen for three years.
+* B
+> A price cut could explain the rise.
+- A: Irrelevant.
+- C: Neutral.
+- D: Irrelevant.
+- E: Weakens somewhat, but B is a clear rival cause.
+
+=== wk-041 | WK | 4
+Biologist: The new species of beetle found in the forest must have arrived recently, since none was found in a survey of the forest ten years ago.
+? Which one of the following, if true, most weakens the biologist's argument?
+A) Beetles are common.
+B) The forest is large.
+C) The new beetle lives only high in the forest canopy, which the earlier survey did not examine.
+D) Some beetles live for years.
+E) The beetle is small.
+* C
+> The survey didn't look where the beetle lives.
+- A: Irrelevant.
+- B: Weakens slightly, but C is specific.
+- D: Irrelevant.
+- E: Weakens slightly.
+
+=== wk-042 | WK | 3 | CAU
+Students who take Latin score higher on verbal tests. So studying Latin improves verbal skills.
+? Which one of the following, if true, most weakens the argument?
+A) Latin is difficult.
+B) Latin is offered only at schools with strong programs.
+C) Students who choose Latin already had higher verbal scores before they began studying it.
+D) Latin has many grammar rules.
+E) Some students dislike Latin.
+* C
+> Strong students choose Latin.
+- A: Irrelevant.
+- B: Could weaken somewhat, but C directly shows prior scores.
+- D: A mechanism; supports.
+- E: Irrelevant.
+
+=== wk-043 | WK | 4 | PLAN
+Farm co-op: To raise prices for our apples, we will market them as organic.
+? Which one of the following, if true, most casts doubt on the plan?
+A) Organic apples can be shipped long distances.
+B) Some customers like organic food.
+C) Apples are popular.
+D) Customers in the co-op's market pay no more for organic apples than for regular ones.
+E) Organic farming is hard.
+* D
+> No premium, no higher price.
+- A: Irrelevant.
+- B: Supports a little.
+- C: Irrelevant.
+- E: Cost isn't price.
+
+=== wk-044 | WK | 3 | SAM
+Teacher: My students enjoyed the new textbook, so it will be popular with students nationwide.
+? Which one of the following, if true, most weakens the argument?
+A) The teacher wrote the textbook.
+B) The textbook is long.
+C) The teacher's students are from a specialized arts school whose students differ greatly from typical students.
+D) The textbook was published recently.
+E) Some students prefer older books.
+* C
+> A specialized school's students aren't typical of students nationwide.
+- A: Suggests bias but doesn't directly undercut the students' enjoyment.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Weak.
+
+=== wk-045 | WK | 4 | CAU
+Since the town introduced curbside composting, the amount of trash sent to the landfill has fallen by 30 percent. So composting has reduced landfill waste.
+? Which one of the following, if true, most weakens the argument?
+A) Composting is popular.
+B) The landfill is full.
+C) Composting bins are free.
+D) Food waste is heavy.
+E) At the same time composting began, the town started sending most of its trash to an incinerator instead of the landfill.
+* E
+> Trash was diverted elsewhere for a different reason.
+- A: Neutral.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: A mechanism; supports.
+
+=== wk-046 | WK | 3
+Analyst: Gas prices will fall next month, since the price of crude oil dropped sharply this month.
+? Which one of the following, if true, most weakens the argument?
+A) Gas stations have large stockpiles bought at the old high price.
+B) Crude prices often change.
+C) Most drivers fill up weekly.
+D) Gas taxes are stable.
+E) Some countries produce crude oil.
+* A
+> Stations may keep prices high to recoup costs.
+- B: Too vague.
+- C: Irrelevant.
+- D: Supports.
+- E: Irrelevant.
+
+=== wk-047 | WK | 4 | ANA
+Columnist: Allowing employees to choose their own hours worked well at the software company Brightline, which saw productivity rise. Factories should adopt the same policy.
+? Which one of the following, if true, most weakens the columnist's argument?
+A) Brightline is profitable.
+B) Some factories have adopted the policy.
+C) Factory workers like flexible hours.
+D) Factory production requires many workers to be present at the same time to operate machinery together, which Brightline's work does not.
+E) Brightline has many employees.
+* D
+> The key difference: factories need workers to coordinate.
+- A: Irrelevant.
+- B: Neutral without results.
+- C: Supports.
+- E: Irrelevant.
+
+=== wk-048 | WK | 3 | VAL
+Columnist: Banning smartphones in schools is unfair because students need phones to contact parents in emergencies.
+? Which one of the following, if true, most weakens the columnist's argument?
+A) Many students have phones.
+B) Phones distract students.
+C) Under the ban, students may keep phones in lockers and use the school office phone in emergencies.
+D) Parents support the ban.
+E) Phones are expensive.
+* C
+> The emergency concern is already met.
+- A: Irrelevant.
+- B: Supports the ban but doesn't address the argument's premise.
+- D: Opinion.
+- E: Irrelevant.
+
+=== wk-049 | WK | 4 | NUM
+Report: Online sales at Harmon's rose by 50 percent last year, while sales in its stores rose by only 5 percent. So most of Harmon's revenue now comes from online sales.
+? Which one of the following, if true, most weakens the report's conclusion?
+A) Online customers are younger.
+B) Harmon's online sales were only a tiny fraction of its total sales before last year.
+C) Harmon's opened new stores.
+D) Store sales rose because of a holiday.
+E) Online shopping is growing.
+* B
+> Fast growth from a small base can still leave online sales small.
+- A: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== wk-050 | WK | 3 | CAU
+A city planner argues that the new streetlights reduced crime, since crime on lit streets fell after they were installed.
+? Which one of the following, if true, most weakens the planner's argument?
+A) Streetlights cost little.
+B) Residents like the lights.
+C) Crime on streets that did not get new lights fell by the same amount over the same period.
+D) The lights use LED bulbs.
+E) Some crimes occur indoors.
+* C
+> The same drop without lights means the lights weren't the cause.
+- A: Irrelevant.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== wk-051 | WK | 4
+Zoologist: The decline of the river's frogs is due to a fungus, since most dead frogs found carried the fungus.
+? Which one of the following, if true, most weakens the zoologist's argument?
+A) The fungus is found worldwide.
+B) The fungus is present in just as large a share of healthy frogs in the river as in dead ones.
+C) Frogs are sensitive to pollution.
+D) The fungus is hard to detect.
+E) Some frogs survived.
+* B
+> If healthy frogs carry it equally, the fungus doesn't explain the deaths.
+- A: Irrelevant.
+- C: Offers an alternative but is general.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== wk-052 | WK | 3 | PLAN
+To cut paper costs, the office will require double-sided printing.
+? Which one of the following, if true, most casts doubt on whether the plan will reduce paper costs?
+A) Employees dislike double-sided printing.
+B) Paper is cheap.
+C) Most of the office's documents are single-page, so double-sided printing would rarely save paper.
+D) Printers can print on both sides.
+E) Other offices print double-sided.
+* C
+> Single pages can't use the second side.
+- A: Dislike doesn't stop the plan.
+- B: Doesn't bear on reducing costs.
+- D: Supports.
+- E: Irrelevant.
+
+=== ev-012 | EV | 3 | PLAN
+To reduce wait times, a clinic plans to hire two more nurses.
+? Which one of the following would be most useful to know in evaluating the plan?
+A) Whether nurses like the clinic
+B) Whether wait times are caused mainly by a shortage of nurses or by something else, such as too few examination rooms
+C) How many doctors the clinic has
+D) Whether patients complain
+E) How much nurses earn elsewhere
+* B
+> The plan works only if nurse shortage is the bottleneck.
+- A: Irrelevant.
+- C: Partly relevant, but B is directly about the cause.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== ev-013 | EV | 4 | CAU
+Since a new library opened in Ashford, test scores at Ashford's schools have risen. The school board credits the library.
+? Which one of the following would be most useful to know in evaluating the board's claim?
+A) Whether students who use the library improved more than students who don't
+B) How big the library is
+C) Whether the library has computers
+D) How many books it holds
+E) When the library is open
+* A
+> Comparing users with non-users tests the library's role.
+- B: Irrelevant.
+- C: Detail.
+- D: Detail.
+- E: Detail.
+
+=== ev-014 | EV | 3 | SAM
+A survey of shoppers at a mall found that most support building a new parking garage nearby. The developer concludes that most residents support it.
+? Which one of the following would be most useful to know in evaluating the developer's conclusion?
+A) How large the garage will be
+B) Whether shoppers at the mall are representative of residents in their views on parking
+C) How much parking costs now
+D) Whether the mall is profitable
+E) Who designed the garage
+* B
+> Representativeness decides whether the sample supports the conclusion.
+- A: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== ev-015 | EV | 4 | CAU
+Participants who took a new vitamin reported fewer colds than those who didn't. The maker concludes that the vitamin prevents colds.
+? The answer to which one of the following questions would be most useful in evaluating the maker's conclusion?
+A) Is the vitamin expensive?
+B) Did the participants know whether they were taking the vitamin or a placebo?
+C) Is the vitamin popular?
+D) Do colds spread in winter?
+E) Are colds serious?
+* B
+> If participants knew, expectations could have shaped their reports.
+- A: Irrelevant.
+- C: Irrelevant.
+- D: Background.
+- E: Irrelevant.
+
+=== ev-016 | EV | 3 | NUM
+Bus ridership in Morton rose by 2,000 riders per day last year. The transit agency says this shows its service improvements are working.
+? Which one of the following would be most useful to know in evaluating the agency's claim?
+A) Whether Morton's population also grew substantially last year
+B) Whether buses are clean
+C) How old the buses are
+D) Whether fares are high
+E) How many drivers the agency employs
+* A
+> Population growth could explain more riders without any improvement.
+- B: Detail.
+- C: Detail.
+- D: Partly relevant, but A tests the rival explanation directly.
+- E: Irrelevant.
+
+=== ev-017 | EV | 4
+Archaeologist: The tools found at the site were made by early humans, since they are sharpened stones of the kind early humans made.
+? Which one of the following would be most useful to know in evaluating the archaeologist's argument?
+A) How old the site is
+B) Whether stones can be broken into similar shapes by natural processes, such as rockfalls or river action
+C) Whether other sites have tools
+D) How large the stones are
+E) Who found them
+* B
+> If nature can make similar shapes, the stones' shape doesn't prove human origin.
+- A: Helpful but secondary.
+- C: Irrelevant.
+- D: Detail.
+- E: Irrelevant.
+
+=== ev-018 | EV | 3 | PLAN
+A school plans to raise math scores by adding an extra hour of math each week.
+? Which one of the following would be most useful to know in evaluating the plan?
+A) Whether students like math
+B) Whether math teachers are paid more
+C) Whether the extra hour would come at the expense of time needed for subjects that also support math learning, such as science
+D) Whether other schools teach more math
+E) Whether math is hard
+* C
+> If the hour replaces something useful, gains may be offset.
+- A: Partly relevant, but C addresses trade-offs.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== ev-019 | EV | 4 | CAU
+After the city painted bike lanes green, bike accidents fell. The city credits the paint.
+? Which one of the following would be most useful to know in evaluating the city's claim?
+A) Whether the paint is expensive
+B) Whether the number of people cycling in the city changed after the lanes were painted
+C) Whether cyclists like green
+D) Whether drivers like the lanes
+E) How long the paint lasts
+* B
+> Fewer cyclists could explain fewer accidents.
+- A: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== ev-020 | EV | 3
+A company claims its new air filter removes 99 percent of pollen from indoor air.
+? Which one of the following would be most useful to know in evaluating the claim?
+A) Whether the filter is quiet
+B) Whether the filter is attractive
+C) Whether the 99 percent figure was measured under ordinary household conditions rather than only in a sealed laboratory chamber
+D) How long the company has existed
+E) Whether pollen causes allergies
+* C
+> Lab conditions might not reflect real use.
+- A: Irrelevant.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== ev-021 | EV | 4 | SRC
+Columnist: The senator's new bill would hurt small businesses, according to a report by the Small Business Alliance.
+? The answer to which one of the following would be most helpful in evaluating the columnist's argument?
+A) Is the senator popular?
+B) Does the report present evidence about the bill's effects, and is that evidence sound?
+C) How long is the bill?
+D) When was the Alliance founded?
+E) Does the senator own a business?
+* B
+> The report's evidence matters, not just its source.
+- A: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== ev-022 | EV | 3 | CAU
+Since the company began allowing dogs in the office, employee turnover has dropped. Managers credit the dog policy.
+? Which one of the following would be most useful to know in evaluating the managers' explanation?
+A) How many employees own dogs
+B) Whether turnover also dropped at similar companies without dog policies
+C) Whether dogs are noisy
+D) Whether the office is large
+E) Whether visitors like dogs
+* B
+> A similar drop elsewhere would point to a broader cause.
+- A: Helpful but secondary.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== ev-023 | EV | 4
+Developer: The new apartment tower will ease the city's housing shortage, since it adds 400 units.
+? Which one of the following would be most useful to know in evaluating the developer's argument?
+A) Whether the tower is tall
+B) Whether the tower's construction required demolishing existing housing, and if so how many units
+C) Whether the units have balconies
+D) Who designed the tower
+E) Whether the tower has parking
+* B
+> If 400 units replace 380, the net gain is small.
+- A: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.

@@ -1,0 +1,106 @@
+### rc21 | Humanities | Reconsidering concrete architecture
+For much of the late twentieth century, the large concrete public buildings of the 1950s through 1970s, often grouped under the name brutalism, were among the least loved structures in the cities that built them. Their raw concrete surfaces stained in the rain, their massive forms seemed to loom over the streets around them, and their association with failed housing projects and impersonal government offices made them symbols of a bureaucratic age. Many were demolished, often to little protest.
+
+In recent years the reputation of these buildings has begun to change. Photographers and designers have celebrated their sculptural forms, and preservation campaigns have saved several prominent examples. To their new admirers, the buildings embody an ambition that later architecture abandoned: the belief that public institutions deserved buildings of weight and permanence, and that good design should be available to everyone, not only to those who could pay for it. Much of the social housing built in this style, its defenders note, was designed with care, with generous apartments, shared gardens, and walkways meant to encourage neighbors to meet.
+
+The defense has its own blind spots. Some of these buildings did fail their residents, not only because they were later neglected by the authorities that ran them but because their designs, admired on paper, worked poorly in practice: elevated walkways became unlit corridors where crime flourished, and vast plazas were empty and windswept. To admire the buildings now, largely through photographs taken in good light, is to risk repeating the error of the architects who designed them, judging a building by its form rather than by the lives lived in it.
+
+The fairest judgment may be that these buildings varied as much as any other kind of architecture. Some were thoughtfully designed and failed because they were starved of maintenance; others were flawed from the start. Deciding which buildings deserve to be saved requires asking, case by case, how they served the people who used them, a question that neither their early critics nor their recent admirers have always taken the trouble to ask.
+
+=== rc21-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Brutalist buildings should all be demolished.
+B) Brutalist buildings should all be preserved.
+C) Concrete is a poor building material.
+D) Photographs of brutalist buildings are misleading.
+E) Brutalist buildings varied in quality, and decisions about preserving them should depend on how well each served its users.
+* E
+> The last paragraph's judgment.
+- A: Not argued.
+- B: Not argued.
+- C: Not claimed.
+- D: A narrower point.
+
+=== rc21-2 | RD | 2
+? According to the passage, admirers of brutalist buildings say they embody the belief that
+A) concrete is beautiful
+B) public institutions deserved buildings of weight and permanence
+C) cities should grow upward
+D) private housing is better than public housing
+E) architecture should be cheap
+* B
+> Stated in the second paragraph.
+- A: Not stated as their belief.
+- C: Not stated.
+- D: The opposite.
+- E: Not stated.
+
+=== rc21-3 | RF | 4
+? The author mentions elevated walkways that became unlit corridors primarily in order to
+A) praise the architects' imagination
+B) explain why concrete stains
+C) give an example of a design that worked poorly in practice despite being admired on paper
+D) argue that walkways should be removed from all buildings
+E) show that residents were careless
+* C
+> Supports the "flawed from the start" point.
+- A: Not praise.
+- B: Unrelated.
+- D: Too broad.
+- E: Not claimed.
+
+=== rc21-4 | RI | 4
+? The author suggests that the recent admirers of brutalist buildings may share which one of the following tendencies with the buildings' architects?
+A) a preference for wood
+B) indifference to cost
+C) a dislike of public housing
+D) judging buildings by their form rather than by how they served the people who used them
+E) a desire to demolish old buildings
+* D
+> "Repeating the error of the architects."
+- A: Not stated.
+- B: Not stated.
+- C: Not stated.
+- E: Not stated.
+
+=== rc21-5 | RA | 3
+? The author's attitude toward the recent defense of brutalist buildings is best described as
+A) partly sympathetic but critical of its tendency to overlook how the buildings worked in practice
+B) wholly supportive
+C) entirely dismissive
+D) indifferent
+E) hostile to all preservation
+* A
+> Acknowledges merits, names blind spots.
+- B: The author criticizes it.
+- C: The author grants some merit.
+- D: Engaged.
+- E: Not hostile to preservation.
+
+=== rc21-6 | RS | 4
+? Which one of the following, if true, would most support the author's view that some brutalist buildings failed because of neglect rather than design?
+A) Brutalist buildings are expensive to heat.
+B) Some brutalist buildings have been demolished.
+C) Photographs of brutalist buildings are popular.
+D) Concrete stains in rain.
+E) Several brutalist housing estates whose residents once reported high crime and poor conditions became well liked after being properly repaired and maintained, with no change to their design.
+* E
+> Same design, better upkeep, better outcome.
+- A: Doesn't address neglect versus design.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+
+=== rc21-7 | RN | 5
+? The approach the author recommends in the final paragraph is most analogous to which one of the following?
+A) A critic who praises every film by a certain director
+B) A doctor who evaluates each patient's treatment by how the patient actually fares rather than by the treatment's reputation
+C) A school that bans all textbooks published before 1980
+D) A museum that displays only famous works
+E) A city that demolishes all buildings over fifty years old
+* B
+> Judge each case by real outcomes, not by reputation or category.
+- A: Judges by category.
+- C: Judges by category.
+- D: Judges by fame.
+- E: Judges by category.

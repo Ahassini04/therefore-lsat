@@ -1,0 +1,106 @@
+### rc24 | Social science | Reviving endangered languages
+Linguists estimate that of the roughly seven thousand languages spoken today, a large share may fall silent within this century, as children in many communities grow up speaking a dominant regional or national language instead of the language of their parents and grandparents. A language is generally considered endangered not when its speakers are few but when they stop passing it on to children; a language with a hundred thousand elderly speakers and no young ones is in greater danger than one with a few thousand speakers of all ages.
+
+Efforts to reverse this decline have taken several forms. The first wave, beginning in the mid-twentieth century, focused on documentation: recording speakers, compiling dictionaries, and writing grammars. Such work preserved knowledge that would otherwise have been lost, but by itself it did little to keep languages in use. A dictionary on a library shelf does not create new speakers.
+
+Later programs shifted attention to transmission. The most successful have created settings in which children hear and use the language throughout the day, not just in an hour of weekly lessons. In "language nests," young children are cared for entirely in the community's language by fluent elders; in immersion schools, all subjects are taught in it. Communities that adopted such programs have, in several cases, produced a generation of young fluent speakers where there had been almost none.
+
+Even these programs face obstacles. Fluent elders are often few and aging, and training teachers who are both fluent and qualified takes years. Parents who did not learn the language themselves may struggle to support their children's learning at home, so that the language remains confined to school. And the young speakers produced by immersion programs often speak a form of the language that elders find simplified or influenced by the dominant language. Some linguists regard this as a failure; others reply that every living language changes, and that a language spoken imperfectly by the young has a future that a language spoken perfectly only by the old does not.
+
+=== rc24-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Documentation alone has saved most endangered languages.
+B) Language revitalization is impossible.
+C) Efforts to revive endangered languages have shifted from documentation to transmission through immersion, which has had notable successes despite real obstacles.
+D) Elders should not teach children.
+E) Dominant languages should be banned.
+* C
+> The passage traces the shift and its results.
+- A: The passage says documentation did little alone.
+- B: Successes are described.
+- D: Elders are central.
+- E: Not suggested.
+
+=== rc24-2 | RD | 2
+? According to the passage, a language is generally considered endangered when
+A) it has fewer than a thousand speakers
+B) it lacks a dictionary
+C) it is not taught in schools
+D) it has no written form
+E) its speakers stop passing it on to children
+* E
+> Stated in the first paragraph.
+- A: Number isn't the test.
+- B: Not the test.
+- C: Not the test.
+- D: Not the test.
+
+=== rc24-3 | RF | 3
+? The author's statement that "A dictionary on a library shelf does not create new speakers" serves primarily to
+A) dismiss the value of dictionaries entirely
+B) argue that libraries should be closed
+C) praise early linguists
+D) explain why documentation alone did little to keep languages in use
+E) describe how dictionaries are compiled
+* D
+> Documentation preserves but doesn't transmit.
+- A: The author grants it preserved knowledge.
+- B: Irrelevant.
+- C: Not praise.
+- E: Not described.
+
+=== rc24-4 | RI | 4
+? Based on the passage, which one of the following would most likely be the greatest concern for a community starting an immersion school?
+A) finding enough teachers who are both fluent in the language and trained to teach
+B) building a library
+C) recording elders' stories
+D) choosing a dominant language
+E) translating the national anthem
+* A
+> Named as an obstacle.
+- B: Not mentioned.
+- C: Documentation, not immersion.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== rc24-5 | RN | 4
+? The view of those linguists who reply that "every living language changes" is most analogous to which one of the following?
+A) A chef who insists that a traditional recipe never be altered
+B) A gardener who would rather have a living hedge that has grown somewhat out of shape than a perfectly trimmed hedge that is dying
+C) A museum that keeps artifacts behind glass
+D) A teacher who grades strictly
+E) A historian who studies ancient texts
+* B
+> Imperfect life beats perfect decline.
+- A: The opposite view.
+- C: Preservation, not living use.
+- D: Unrelated.
+- E: Unrelated.
+
+=== rc24-6 | RS | 5
+? Which one of the following, if true, would most strengthen the claim that immersion programs keep languages in use?
+A) Immersion schools are costly.
+B) Some elders dislike immersion.
+C) Many dictionaries have been published.
+D) Dominant languages are spreading.
+E) Many graduates of early immersion programs now speak the language with their own children at home.
+* E
+> Shows transmission to the next generation, the test of a living language.
+- A: Irrelevant.
+- B: Doesn't bear on use.
+- C: Documentation.
+- D: Background.
+
+=== rc24-7 | RA | 3
+? The author's attitude toward the young speakers' simplified form of the language is best described as
+A) presenting both critical and favorable views without explicitly rejecting either
+B) contempt
+C) enthusiasm for simplification
+D) certainty that it is a failure
+E) indifference to the debate
+* A
+> The author reports both sides.
+- B: Not expressed.
+- C: Not expressed.
+- D: The author doesn't decide.
+- E: The author presents the debate carefully.

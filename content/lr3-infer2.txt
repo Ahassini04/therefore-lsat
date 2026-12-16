@@ -1,0 +1,584 @@
+=== mbt-036 | MBT | 3 | CON
+Any employee at Corban Ltd. who works more than 40 hours in a week is paid overtime for that week. No one who is paid overtime for a week may work on the Saturday that follows it. Last week Rosa, a Corban employee, worked 45 hours.
+? If the statements above are true, which one of the following must be true?
+A) Rosa will work more than 40 hours this week.
+B) Rosa asked to be paid overtime.
+C) Every Corban employee who does not work on Saturday was paid overtime.
+D) Rosa may not work on the Saturday following last week.
+E) Rosa worked on the Saturday before last week.
+* D
+> 45 hours → overtime → no work on the following Saturday.
+- A: Only last week is described.
+- B: Overtime is automatic here.
+- C: Reverses the second rule.
+- E: Not stated.
+
+=== mbt-037 | MBT | 4 | NUM
+In Harlan's last city election, 60 percent of registered voters cast a ballot. Of those who cast a ballot, 55 percent voted for the library measure.
+? If the statements above are true, which one of the following must be true?
+A) Most registered voters voted against the library measure.
+B) The library measure was supported by most registered voters.
+C) Fewer than half of Harlan's registered voters voted for the library measure.
+D) Most registered voters who did not vote supported the measure.
+E) Turnout was higher than in the previous election.
+* C
+> 55 percent of 60 percent is 33 percent of registered voters.
+- A: Only 27 percent of registered voters voted against it.
+- B: Only 33 percent voted for it.
+- D: Non-voters' views are unknown.
+- E: No earlier election is described.
+
+=== mbt-038 | MBT | 2
+The only flights from Carver Airport to Halden leave in the morning. Every morning flight from Carver Airport is operated by Skyline Air.
+? Which one of the following must be true?
+A) Skyline Air flies only to Halden.
+B) Every Skyline Air flight leaves in the morning.
+C) Halden has only one airport.
+D) Some afternoon flights from Carver go to Halden.
+E) Every flight from Carver Airport to Halden is operated by Skyline Air.
+* E
+> Carver-to-Halden → morning → Skyline.
+- A: Skyline may fly elsewhere.
+- B: Reverses the second statement.
+- C: Not stated.
+- D: Contradicts the first statement.
+
+=== mbt-039 | MBT | 4 | CON
+If the committee approves the budget, the library will extend its hours. The library will extend its hours only if it hires more staff. The library will not hire more staff.
+? If the statements above are true, which one of the following must be true?
+A) The library will close early.
+B) The committee will not approve the budget.
+C) The committee opposes extending the library's hours.
+D) The library already has enough staff.
+E) The budget is too small to pay for more staff.
+* B
+> Approve → extend → hire. No hiring means no extension, which means no approval.
+- A: Not stated.
+- C: The committee's reasons are unknown.
+- D: Not stated.
+- E: Not stated.
+
+=== mbt-040 | MBT | 2
+All of the coats on the sale rack are wool. Some of the coats on the sale rack are black.
+? Which one of the following must be true?
+A) Some wool coats are black.
+B) All black coats are on the sale rack.
+C) Most of the store's coats are wool.
+D) Every wool coat in the store is on sale.
+E) None of the coats on the sale rack is gray.
+* A
+> The black coats on the rack are wool.
+- B: Reverses the second statement.
+- C: Only the sale rack is described.
+- D: Reverses the first statement.
+- E: Not stated.
+
+=== mbt-041 | MBT | 5 | NUM
+Over five years, enrollment at Ridge School rose from 800 to 1,000 students. Over the same period, the number of students receiving free lunch rose from 200 to 230.
+? If the statements above are true, which one of the following must be true?
+A) Fewer students received free lunch at the end of the period.
+B) Families at Ridge School became wealthier.
+C) None of the new students qualified for free lunch.
+D) The percentage of Ridge students receiving free lunch fell over the period.
+E) The percentage of Ridge students not receiving free lunch fell over the period.
+* D
+> 200 of 800 is 25 percent; 230 of 1,000 is 23 percent.
+- A: 230 is more than 200.
+- B: A share can fall for many reasons.
+- C: Students' status can change, so this isn't required.
+- E: It rose, from 75 to 77 percent.
+
+=== mbt-042 | MBT | 3
+Every painting in the exhibit was lent by a private collector, except for the three by Alma Vance, which belong to the museum.
+? If the statement above is true, which one of the following must be true?
+A) Alma Vance painted only three paintings.
+B) The museum owns no paintings other than the three by Vance.
+C) Most of the paintings in the exhibit are by Vance.
+D) Alma Vance is a private collector.
+E) Any painting in the exhibit that was not lent by a private collector is by Alma Vance.
+* E
+> The only exceptions are Vance's three.
+- A: Only her paintings in this exhibit are described.
+- B: The museum may own paintings not in the exhibit.
+- C: Not stated.
+- D: Not stated.
+
+=== mbt-043 | MBT | 4 | CON
+No vehicle weighing over three tons may cross the Old Mill bridge. Every truck in Harlan Freight's fleet weighs over three tons. Some of Harlan's vehicles are vans that weigh under two tons.
+? Which one of the following must be true?
+A) Harlan's vans may cross the Old Mill bridge.
+B) Every Harlan vehicle is a truck or a van.
+C) None of Harlan's trucks may cross the Old Mill bridge.
+D) Harlan's fleet never travels near the bridge.
+E) Most of Harlan's vehicles are trucks.
+* C
+> Trucks weigh over three tons, and nothing over three tons may cross.
+- A: Other rules might bar them; weight is only one test.
+- B: Not stated.
+- D: Not stated.
+- E: Not stated.
+
+=== mbt-044 | MBT | 3 | NUM
+Every ticket at the Royale cinema costs $12 on weekdays and $8 on weekends. Last month the Royale sold exactly as many tickets on weekdays as on weekends.
+? If the statements above are true, which one of the following must be true?
+A) The Royale earned more from weekday tickets than from weekend tickets last month.
+B) More people go to the Royale on weekends.
+C) The Royale should lower its weekday price.
+D) The Royale sold more tickets last month than the month before.
+E) Most of the Royale's ticket revenue last month came from weekends.
+* A
+> Same number of tickets at a higher price.
+- B: Sales were equal.
+- C: A recommendation.
+- D: No earlier month is given.
+- E: The opposite.
+
+=== mss-017 | MSS | 2
+When the town library began lending free museum passes, most requests came from families with young children. Passes to the science museum were requested three times as often as passes to the art museum.
+? The statements above most strongly support which one of the following?
+A) Families prefer science to art.
+B) Among patrons who requested passes, the science museum was more popular than the art museum.
+C) The art museum is expensive.
+D) The program increased museum attendance.
+E) Most library patrons have children.
+* B
+> Directly reflected in the request numbers.
+- A: Overgeneralizes beyond this program.
+- C: Not supported.
+- D: Attendance isn't mentioned.
+- E: Only requesters are described.
+
+=== mss-018 | MSS | 4 | CAU
+In regions where a certain moth's caterpillars are abundant, oak trees produce leaves with high levels of bitter tannins. In regions where the caterpillars are rare, oaks of the same species produce far less tannin. Tannins make leaves harder for caterpillars to digest.
+? The information above most strongly supports which one of the following?
+A) Tannins kill caterpillars.
+B) The caterpillars prefer oaks to other trees.
+C) Oaks with less tannin grow faster.
+D) The moth is endangered.
+E) Oak trees may increase tannin production in response to caterpillar feeding.
+* E
+> Same species, more tannin where caterpillars are common, and tannin deters them: a defense response is the natural reading.
+- A: Only harder digestion is stated.
+- B: Other trees aren't mentioned.
+- C: Growth isn't mentioned.
+- D: Not supported.
+
+=== mss-019 | MSS | 3
+Most customers who return items to Harlow's department store do so within a week of purchase. Harlow's allows returns up to 90 days after purchase.
+? Which one of the following is most strongly supported by the information above?
+A) Customers dislike Harlow's products.
+B) Most items Harlow's sells are returned.
+C) Harlow's return policy is unusually generous.
+D) If Harlow's limited returns to 30 days, most returns that it now receives would still be allowed.
+E) Harlow's loses money on returns.
+* D
+> Most returns happen within a week, well inside 30 days.
+- A: Not supported.
+- B: Only returners are described.
+- C: No comparison with other stores.
+- E: Not supported.
+
+=== mss-020 | MSS | 4 | NUM
+Over the past decade, the average age of first-time home buyers in Corvin rose from 29 to 36. Over the same period, average home prices in Corvin doubled, while wages rose only slightly.
+? The information above most strongly supports which one of the following?
+A) Home prices rising much faster than wages may have led people in Corvin to buy their first homes later.
+B) People in Corvin now prefer renting.
+C) Wages in Corvin fell.
+D) Most home buyers in Corvin are over 36.
+E) Home prices in Corvin will keep rising.
+* A
+> Affordability fell sharply, which plausibly delayed buying.
+- B: Preference isn't shown.
+- C: Wages rose slightly.
+- D: Only first-time buyers' average age is given.
+- E: A prediction.
+
+=== mss-021 | MSS | 2
+The rare Elden violet grows only in soil with a high iron content. Botanists found Elden violets growing in the Marlow Valley last spring.
+? Which one of the following is most strongly supported?
+A) Most of the Marlow Valley's soil is rich in iron.
+B) Elden violets are not actually rare.
+C) Some soil in the Marlow Valley has a high iron content.
+D) Elden violets will spread throughout the valley.
+E) The botanists planted the violets.
+* C
+> Where the violets grow, the soil must be iron-rich.
+- A: Only some soil is shown.
+- B: Not supported.
+- D: A prediction.
+- E: Not supported.
+
+=== mss-022 | MSS | 5
+Studies found that expert chess players remember positions from real games far better than novices do. But when shown pieces placed on the board at random, experts remember them no better than novices.
+? The findings most strongly support which one of the following?
+A) Experts have better general memory than novices.
+B) Experts' superior memory for chess positions depends on recognizing patterns that occur in real games.
+C) Novices cannot remember random positions.
+D) Practice cannot improve memory.
+E) Random positions are useless for chess training.
+* B
+> The advantage vanishes when real-game patterns are removed.
+- A: Contradicted by the random-board result.
+- C: Not stated.
+- D: Not supported.
+- E: Not supported.
+
+=== mss-023 | MSS | 3 | NUM
+The city cut ferry fares by 30 percent. Afterward, ferry ridership rose, but the city's revenue from ferry fares fell.
+? Which one of the following is most strongly supported?
+A) Ridership rose by more than 50 percent.
+B) The city lost money on the ferry overall.
+C) The city will raise fares again.
+D) Most new riders were tourists.
+E) Ridership did not rise enough to make up for the lower fare.
+* E
+> Revenue = fare × riders. It fell, so the rise in riders didn't offset the cut.
+- A: That would have raised revenue.
+- B: Other costs and income are unknown.
+- C: A prediction.
+- D: Not supported.
+
+=== mss-024 | MSS | 4 | CAU
+A study of 400 companies found that those allowing remote work had lower employee turnover. But among companies that introduced remote work during the study, turnover fell only at those that also trained managers to supervise remote staff.
+? The information above most strongly supports which one of the following?
+A) Training managers is expensive.
+B) Remote work raises productivity.
+C) Most companies allow remote work.
+D) Allowing remote work may not by itself reduce turnover.
+E) Companies without remote work have untrained managers.
+* D
+> Remote work alone didn't lower turnover; training mattered.
+- A: Cost isn't mentioned.
+- B: Productivity isn't mentioned.
+- C: Not stated.
+- E: Not supported.
+
+=== mss-025 | MSS | 2
+Every student who scored in the top 10 percent on the entrance exam was offered a scholarship. Rafael took the entrance exam but was not offered a scholarship.
+? Which one of the following is most strongly supported?
+A) Rafael did not score in the top 10 percent on the entrance exam.
+B) Rafael scored poorly on the exam.
+C) Scholarships go only to top-10-percent scorers.
+D) Rafael did not apply for a scholarship.
+E) Most students were offered scholarships.
+* A
+> Top 10 percent → offer. No offer → not top 10 percent.
+- B: He may have scored well, just not top 10 percent.
+- C: Reverses the rule.
+- D: Not supported.
+- E: Not supported.
+
+=== mss-026 | MSS | 4 | CAU
+Hospitals that switched from paper to electronic records generally saw medication errors fall within a year. But hospitals that switched without training their staff on the new system saw errors rise for several months before falling.
+? The information most strongly supports which one of the following?
+A) Electronic records are cheaper than paper.
+B) Paper records are safer than electronic records.
+C) Training staff affects how quickly the benefits of electronic records appear.
+D) Every hospital should switch to electronic records immediately.
+E) Most medication errors are made by doctors.
+* C
+> Untrained hospitals had a worse start before improving.
+- A: Cost isn't mentioned.
+- B: Errors eventually fell everywhere.
+- D: A recommendation beyond the data.
+- E: Not supported.
+
+=== mss-027 | MSS | 3
+Bakers at Fenn's have noticed that bread dough rises faster on warm days than on cold ones, and faster on the counter near the oven than on the counter near the door.
+? Which one of the following is most strongly supported?
+A) Ovens improve the taste of bread.
+B) Dough rises only when it is warm.
+C) The door lets in drafts.
+D) Warmth speeds the rising of dough.
+E) Fenn's bakes more bread in summer.
+* D
+> Both observations point to warmth.
+- A: Taste isn't mentioned.
+- B: "Only" is too strong; it rises on cold days too.
+- C: Likely but not stated.
+- E: Not supported.
+
+=== mss-028 | MSS | 5 | NUM
+In Delmont, 40 percent of adults own a bicycle, and 25 percent of adults ride a bicycle at least once a week. Everyone in Delmont who rides weekly owns a bicycle.
+? If the statements above are true, which one of the following is most strongly supported?
+A) Most adults in Delmont ride a bicycle weekly.
+B) Most adult bicycle owners in Delmont ride at least once a week.
+C) Some weekly riders in Delmont do not own bicycles.
+D) Bicycle ownership in Delmont is rising.
+E) Fewer than half of Delmont's adult bicycle owners ride weekly.
+* B
+> All 25 percent of riders are among the 40 percent of owners: 25/40 is about 63 percent.
+- A: Only 25 percent ride.
+- C: Contradicts the last statement.
+- D: No trend is given.
+- E: The opposite.
+
+=== mss-029 | MSS | 3 | SRC
+Every account of the treaty signing written by people who were present says it took place in the morning. The only account placing it in the afternoon was written fifty years later by someone who was not present.
+? Which one of the following is most strongly supported?
+A) The later account is a forgery.
+B) The people present agreed among themselves on what to say.
+C) The time of the signing does not matter.
+D) The author of the later account lied.
+E) The treaty was most likely signed in the morning.
+* E
+> Firsthand accounts all agree.
+- A: Error is likelier than forgery.
+- B: Not supported.
+- C: Not supported.
+- D: An honest mistake is possible.
+
+=== mss-030 | MSS | 4
+Farmers who rotated their crops each year got higher yields than farmers who planted the same crop every year, but only in fields with poor soil. In fields with rich soil, yields were about the same.
+? Which one of the following is most strongly supported?
+A) The benefit of crop rotation depends partly on soil quality.
+B) Rich soil needs no care.
+C) Farmers with poor soil rotate crops more often.
+D) Crop rotation lowers yields in rich soil.
+E) Poor soil is common.
+* A
+> Rotation helped only on poor soil.
+- B: Not supported.
+- C: Not stated.
+- D: Yields were about the same.
+- E: Not stated.
+
+=== mss-031 | MSS | 3
+Since the Bellport aquarium added a touch tank, visits by families with young children have doubled, while visits by adults without children have not changed.
+? Which one of the following is most strongly supported?
+A) Adults dislike the touch tank.
+B) The aquarium's revenue doubled.
+C) The touch tank appeals especially to families with young children.
+D) Most visitors are children.
+E) Touch tanks harm sea animals.
+* C
+> Only family visits rose after the tank opened.
+- A: Their visits didn't fall.
+- B: Revenue isn't given.
+- D: Not stated.
+- E: Not stated.
+
+=== mss-032 | MSS | 4
+Within a few months of a new highway opening, traffic on the old road beside it fell by half. Within two years, traffic on the old road had returned to its earlier level, and the new highway was also crowded.
+? Which one of the following is most strongly supported?
+A) The highway was badly designed.
+B) The old road should be closed.
+C) Drivers prefer old roads.
+D) Traffic will keep rising forever.
+E) Adding road capacity can be followed by more total driving in an area.
+* E
+> Both roads ended up full, so total traffic grew.
+- A: Not supported.
+- B: A recommendation.
+- C: Not supported.
+- D: Too strong.
+
+=== mss-033 | MSS | 3 | CAU
+Birds of several species sing at a higher pitch in cities than birds of the same species in the countryside. Most city noise is low-pitched.
+? Which one of the following is most strongly supported?
+A) City birds are smaller than country birds.
+B) City birds may sing at a higher pitch so that their songs are not drowned out by low-pitched noise.
+C) Country birds sing less often.
+D) Noise damages birds' hearing.
+E) Every bird species sings higher in cities.
+* B
+> Higher pitch avoids overlap with low noise.
+- A: Not supported.
+- C: Not supported.
+- D: Not supported.
+- E: Only several species are described.
+
+=== mss-034 | MSS | 4
+Wildlife officials found that deer in Halvern Forest were most often struck by cars on roads that ran between the forest and open fields, and rarely on roads that passed only through forest.
+? Which one of the following is most strongly supported?
+A) Deer prefer open fields to forest.
+B) Drivers in Halvern Forest speed.
+C) Deer often cross roads that separate the forest from open fields.
+D) Roads through forest are safe for drivers.
+E) The deer population is growing.
+* C
+> Strikes cluster where deer would cross between forest cover and fields.
+- A: Too strong.
+- B: Not supported.
+- D: Only deer strikes are described.
+- E: Not supported.
+
+=== mbf-010 | MBF | 3 | CON
+Every member of the jazz band also sings in the choir. No one in the choir is a freshman.
+? If the statements above are true, which one of the following CANNOT be true?
+A) Some freshmen are in the jazz band.
+B) Some choir members are not in the jazz band.
+C) Some freshmen play instruments.
+D) No jazz band member is a freshman.
+E) Some seniors are in the jazz band.
+* A
+> Band → choir → not a freshman.
+- B: Possible.
+- C: Possible.
+- D: Must be true, so it can be.
+- E: Possible.
+
+=== mbf-011 | MBF | 4 | NUM
+A store sold exactly 100 shirts last week, all of them white, blue, or gray. It sold more white shirts than blue ones, and more blue shirts than gray ones.
+? Which one of the following CANNOT be true?
+A) The store sold exactly 1 gray shirt.
+B) The store sold exactly 40 blue shirts.
+C) The store sold exactly 33 white shirts.
+D) The store sold exactly 90 white shirts.
+E) The store sold exactly 32 gray shirts.
+* C
+> With 33 white, blue is at most 32 and gray at most 31: 96 at most, short of 100.
+- A: 60, 39, 1 works.
+- B: 50, 40, 10 works.
+- D: 90, 6, 4 works.
+- E: 35, 33, 32 works.
+
+=== mbf-012 | MBF | 2
+The Corwin Prize is awarded only to novels. No novel published before 2000 is eligible for it.
+? Which one of the following CANNOT be true?
+A) A novel published in 2010 did not win the Corwin Prize.
+B) The Corwin Prize was awarded to a first-time novelist.
+C) Some novels published after 2000 are not eligible.
+D) A novel published in 1995 won the Corwin Prize.
+E) A novel published in 2005 won the Corwin Prize.
+* D
+> Pre-2000 novels aren't eligible.
+- A: Possible.
+- B: Possible.
+- C: Possible, for other reasons.
+- E: Possible.
+
+=== mbf-013 | MBF | 3 | CON
+If Sam goes to the party, Kara will go. If Kara goes to the party, Lee will not go.
+? Which one of the following CANNOT be true?
+A) Kara and Lee both stay home.
+B) Sam and Lee both go to the party.
+C) Kara goes and Sam does not.
+D) Lee goes and Sam does not.
+E) None of the three goes.
+* B
+> Sam → Kara → not Lee. So Sam and Lee can't both go.
+- A: Possible.
+- C: Possible.
+- D: Possible.
+- E: Possible.
+
+=== mbf-014 | MBF | 5
+Five runners, Ana, Ben, Cy, Dee, and Eli, finished a race with no ties. Cy finished ahead of Ana, and Ana finished ahead of Ben. Dee finished immediately after Ben.
+? Which one of the following CANNOT be true?
+A) Eli finished first.
+B) Eli finished last.
+C) Ana finished third.
+D) Ben finished fourth.
+E) Dee finished second.
+* E
+> Dee second would put Ben first, but Ben must be behind both Cy and Ana.
+- A: Eli, Cy, Ana, Ben, Dee.
+- B: Cy, Ana, Ben, Dee, Eli.
+- C: Cy, Eli, Ana, Ben, Dee.
+- D: Cy, Ana, Eli, Ben, Dee.
+
+=== mbf-015 | MBF | 3
+All of Harbor Bakery's breads are made without any dairy. Some of Harbor's breads contain nuts.
+? If the statements above are true, which one of the following CANNOT be true?
+A) Some of Harbor's breads are nut-free.
+B) Harbor sells desserts made with dairy.
+C) Some of Harbor's breads contain milk.
+D) Some of Harbor's nut breads contain eggs.
+E) All of Harbor's breads contain nuts.
+* C
+> Milk is dairy, and the breads have none.
+- A: Possible.
+- B: Only breads are restricted.
+- D: Eggs aren't dairy.
+- E: "Some" doesn't rule out "all."
+
+=== mbf-016 | MBF | 4 | CON
+Every manager at Polk Inc. has completed ethics training. Some Polk employees who completed ethics training work in sales. No one in sales at Polk is a manager.
+? Which one of the following CANNOT be true?
+A) Every Polk employee who completed ethics training is a manager.
+B) Some Polk managers work in finance.
+C) Some Polk employees who completed ethics training are not managers.
+D) Some Polk sales employees have not completed ethics training.
+E) Every Polk manager works in finance.
+* A
+> Some trained employees are in sales, and no one in sales is a manager.
+- B: Possible.
+- C: Must be true.
+- D: Possible.
+- E: Possible.
+
+=== mbf-017 | MBF | 3 | NUM
+Last year a charity raised $50,000. More than half of it came from individual donors, and all the rest came from businesses.
+? Which one of the following CANNOT be true?
+A) One individual gave $30,000.
+B) Businesses gave $10,000.
+C) Most of the charity's donors were businesses.
+D) Businesses gave more than $25,000.
+E) The charity raised more this year.
+* D
+> Individuals gave more than $25,000, so businesses gave less.
+- A: Possible.
+- B: Possible.
+- C: Possible; the count of donors isn't the amount.
+- E: Possible.
+
+=== mbf-018 | MBF | 2
+Whenever the river rises above flood stage, the town closes Mill Road. Mill Road was open all of last week.
+? Which one of the following CANNOT be true?
+A) It rained heavily last week.
+B) The river rose above flood stage last week.
+C) Mill Road was closed the week before.
+D) The river rose last week but stayed below flood stage.
+E) The town closed another road last week.
+* B
+> A flood would have closed Mill Road.
+- A: Possible.
+- C: Possible.
+- D: Possible.
+- E: Possible.
+
+=== mbf-019 | MBF | 5 | CON
+At a conference, every speaker attended the opening dinner. No one who received a badge attended the opening dinner. Every registered attendee received a badge.
+? If the statements above are true, which one of the following CANNOT be true?
+A) Some people at the dinner had no badge.
+B) Some badge holders were not registered attendees.
+C) Some speakers were registered attendees.
+D) Some speakers had no badge.
+E) Some registered attendees did not attend the dinner.
+* C
+> Registered → badge → not at dinner. Speaker → at dinner. No one can be both.
+- A: Must be true if anyone attended.
+- B: Possible.
+- D: Must be true of every speaker.
+- E: Must be true.
+
+=== mbf-020 | MBF | 3
+The Fairview gym is open only on weekdays. Pat goes to the Fairview gym only on days when it is open, and only on days when it is raining.
+? Which one of the following CANNOT be true?
+A) Pat went to the gym on a rainy Tuesday.
+B) Pat skipped the gym on a rainy Monday.
+C) It rained all weekend.
+D) Pat went to the gym every weekday last week.
+E) Pat went to the Fairview gym on a sunny Saturday.
+* E
+> Saturday is closed, and sunny days are out too.
+- A: Possible.
+- B: Possible.
+- C: Possible.
+- D: Possible if it rained every weekday.
+
+=== mbf-021 | MBF | 4 | NUM
+Over three days a bookstore sold exactly 60 books. It sold more books each day than the day before.
+? Which one of the following CANNOT be true?
+A) It sold 15 books on the third day.
+B) It sold 1 book on the first day.
+C) It sold 19 books on the second day.
+D) It sold 40 books on the third day.
+E) It sold exactly twice as many books on the third day as on the second.
+* A
+> The third day had to be the largest, so above 20.
+- B: 1, 2, 57 works.
+- C: 10, 19, 31 works.
+- D: 5, 15, 40 works.
+- E: 12, 16, 32 works.

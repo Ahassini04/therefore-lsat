@@ -1,0 +1,104 @@
+### rc15 | Law | Adverse possession
+Few legal doctrines strike newcomers to property law as stranger than adverse possession. Under it, a person who occupies land belonging to someone else, without permission, can become its legal owner if the occupation continues long enough, typically between ten and twenty years depending on the jurisdiction. The occupation must also meet several conditions: it must be open enough that a reasonably attentive owner would notice it, continuous rather than sporadic, exclusive rather than shared with the owner, and without the owner's permission. When these conditions are met, the owner's right to recover the land expires, and title passes to the occupier.
+
+To many, this looks like a reward for trespass. The traditional justifications, however, focus less on the occupier than on the owner and on the system of land records. An owner who fails for many years to notice or object to an open occupation of his land has, on this view, neglected a basic responsibility of ownership, and the law need not go to great lengths to protect a right he has shown little interest in exercising. Meanwhile, the occupier may have built a house, planted orchards, or simply organized a life around the land; uprooting those arrangements after decades can cause harm far greater than the original owner's loss. Finally, the doctrine settles disputes that would otherwise grow harder to resolve over time, as witnesses die and documents are lost: after the statutory period, the question of who owns the land has a clear answer.
+
+Critics respond that these justifications made more sense when land records were unreliable and owners might genuinely lose track of distant holdings. Today, they argue, title can be checked in public registries, and an owner's failure to patrol his land is no reason to transfer it to someone who knowingly took it. Some jurisdictions have responded by requiring that the occupier have acted in good faith, believing the land to be his own, as when a fence was built a few feet over a boundary line by mistake. Others require the occupier to have paid property taxes on the land throughout the period. Such reforms preserve the doctrine's role in settling long-standing boundary errors while denying its benefits to those who set out to take what they knew was not theirs.
+
+=== rc15-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Adverse possession should be abolished.
+B) Adverse possession rewards trespassers and has no justification.
+C) Adverse possession has traditional justifications that critics consider outdated, and some jurisdictions have reformed it to limit its benefits to occupiers who acted in good faith.
+D) Land records today are unreliable.
+E) Occupiers who pay property taxes always gain title.
+* C
+> Doctrine, justifications, criticisms, reforms.
+- A: Not argued.
+- B: The passage presents justifications.
+- D: The critics say records are reliable now.
+- E: Overstated.
+
+=== rc15-2 | RD | 2
+? According to the passage, which one of the following is a condition for adverse possession?
+A) The occupier must have the owner's permission.
+B) The occupation must be secret.
+C) The occupier must be a neighbor.
+D) The occupation must be continuous rather than sporadic.
+E) The occupier must build a house.
+* D
+> Listed in the first paragraph.
+- A: The opposite.
+- B: It must be open.
+- C: Not required.
+- E: Only an example of reliance.
+
+=== rc15-3 | RF | 4
+? The author mentions witnesses dying and documents being lost primarily in order to
+A) explain one way in which the doctrine is said to serve the legal system
+B) criticize the courts
+C) argue that land records are unreliable today
+D) show that occupiers are usually honest
+E) describe how the doctrine began
+* A
+> It supports the "settling disputes" justification.
+- B: Not a criticism.
+- C: The critics argue the opposite.
+- D: Not addressed.
+- E: Not historical.
+
+=== rc15-4 | RI | 4
+? Which one of the following occupiers would be most likely to gain title in a jurisdiction that has adopted the good-faith requirement described in the last paragraph?
+A) A person who knowingly built a shed on a neighbor's empty lot.
+B) A person who farmed a field for twelve years after being told it belonged to someone else.
+C) A person who visited a cabin on someone else's land each summer.
+D) A person who occupied land for one year.
+E) A homeowner who, for twenty years, used a strip of land inside a fence she believed marked her boundary, though the fence was actually a few feet over the line.
+* E
+> Good faith, open, continuous, and long enough.
+- A: Not good faith.
+- B: Not good faith.
+- C: Not continuous.
+- D: Too short.
+
+=== rc15-5 | RS | 4
+? Which one of the following, if true, would most weaken the critics' argument as described in the passage?
+A) Many owners check public registries often.
+B) Property taxes have risen.
+C) Some occupiers build houses.
+D) Most land in the jurisdiction is owned by corporations.
+E) Public registries in many regions still contain frequent errors in boundary descriptions, so owners relying on them often misjudge where their land ends.
+* E
+> The critics rely on reliable records.
+- A: Supports the critics.
+- B: Irrelevant.
+- C: Already noted by the doctrine's defenders; doesn't touch the critics' premise.
+- D: Irrelevant.
+
+=== rc15-6 | RA | 3
+? The author's attitude toward the reforms described in the last paragraph is best described as
+A) strongly opposed
+B) apparently approving, as a way to keep the doctrine's useful role while limiting its abuse
+C) uninterested
+D) skeptical that they will be adopted
+E) confused about their purpose
+* B
+> The author says they "preserve the doctrine's role" while denying benefits to deliberate takers.
+- A: Not opposed.
+- C: The author describes them with evident approval.
+- D: Not stated.
+- E: The author explains them clearly.
+
+=== rc15-7 | RN | 5
+? Which one of the following is most analogous to the traditional justification that an owner who neglects his land has a weaker claim to the law's protection?
+A) A library's rule that books must be returned in good condition
+B) A lost-and-found office that keeps items for a year and then gives unclaimed items to the people who turned them in
+C) A store that refunds purchases within thirty days
+D) A bank that charges fees for overdrafts
+E) A town that fines residents for overgrown lawns
+* B
+> Failure to claim over time shifts ownership to someone who has held the item.
+- A: About care, not lapse of a claim.
+- C: A time limit, but nothing passes to another holder.
+- D: A penalty.
+- E: A penalty.

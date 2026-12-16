@@ -1,0 +1,106 @@
+### rc20 | Social science | The endowment effect
+In a well-known kind of experiment, half the people in a room are given a coffee mug and the other half are given nothing. Those with mugs are asked how much they would accept to sell them, and those without are asked how much they would pay to buy one. Standard economic theory predicts that the two figures should be about the same, since the mug is worth whatever it is worth regardless of who happens to be holding it. Yet in many versions of the experiment, owners demand roughly twice what buyers are willing to pay. Economists call this gap the endowment effect: people seem to value things more simply because they own them.
+
+The finding has been used to explain a range of behavior, from homeowners who refuse reasonable offers to investors who hold losing stocks too long. Its usual explanation is loss aversion, the tendency to feel a loss more sharply than an equal gain. Giving up the mug is experienced as a loss, while acquiring it is only a gain, so sellers demand more.
+
+Later research has complicated the picture. When the experiment is run with subjects who trade regularly, such as experienced dealers at sports-card shows, the gap shrinks or disappears. When the procedures are explained carefully, so that subjects clearly understand that stating a high selling price is not a bargaining move, the gap is also smaller in some studies, though not in others. And people show little endowment effect for goods they acquired in order to trade, such as money or items held for resale; a shopkeeper does not grow attached to inventory.
+
+These findings do not show that the endowment effect is an illusion. They suggest, rather, that it depends on how a person regards an object. When something is held for use, parting with it feels like a loss; when it is held for exchange, it does not. Experience in trading may teach people to regard more of their possessions in the second way. If so, the endowment effect is less a fixed feature of human psychology than a habit of mind, strong in some settings and weak or absent in others.
+
+=== rc20-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) The endowment effect is an illusion.
+B) Standard economic theory correctly predicts behavior in mug experiments.
+C) The endowment effect is real but depends on whether people regard objects as held for use or for exchange.
+D) Experienced traders always demand more than they pay.
+E) Loss aversion has been disproven.
+* C
+> The last paragraph's conclusion.
+- A: Explicitly rejected.
+- B: The experiments contradict it.
+- D: The opposite.
+- E: Not claimed.
+
+=== rc20-2 | RD | 2
+? According to the passage, in many versions of the mug experiment, owners
+A) refused to sell at any price
+B) demanded about twice what buyers were willing to pay
+C) gave away their mugs
+D) demanded less than buyers offered
+E) demanded the same as buyers offered
+* B
+> Stated in the first paragraph.
+- A: Not stated.
+- C: Not stated.
+- D: The opposite.
+- E: That's the standard prediction.
+
+=== rc20-3 | RF | 4
+? The author mentions experienced dealers at sports-card shows primarily in order to
+A) show that the endowment effect is weaker among people who trade regularly
+B) argue that sports cards are valuable
+C) explain loss aversion
+D) praise dealers' honesty
+E) describe the original experiment
+* A
+> Their gap shrinks or disappears.
+- B: Irrelevant.
+- C: Not explained by this.
+- D: Irrelevant.
+- E: The original used mugs.
+
+=== rc20-4 | RI | 5
+? It can be inferred that the author would expect which one of the following to show the smallest endowment effect?
+A) A homeowner selling the house she has lived in for twenty years
+B) A child asked to trade a favorite toy
+C) A collector selling a painting he bought to hang in his home
+D) A person asked to sell a gift from a friend
+E) A wholesaler selling boxes of shoes from her warehouse stock
+* E
+> Goods held for exchange show little effect.
+- A: Held for use.
+- B: Held for use.
+- C: Held for use.
+- D: Held for use and sentiment.
+
+=== rc20-5 | RS | 4
+? Which one of the following, if true, would most support the author's interpretation in the last paragraph?
+A) Mug experiments are cheap to run.
+B) When subjects were told that the mug they received was to be resold later, they demanded about the same price as buyers offered.
+C) Some people dislike mugs.
+D) Buyers often bargain.
+E) Loss aversion appears in many cultures.
+* B
+> Framing the mug as held for exchange removes the gap.
+- A: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Doesn't address use versus exchange.
+
+=== rc20-6 | RA | 3
+? The author's attitude toward the claim that the endowment effect is a fixed feature of human psychology is best described as
+A) firm agreement
+B) indifference
+C) uncertainty about what the experiments show
+D) skepticism, favoring a view on which the effect depends on setting
+E) hostility toward the researchers who proposed it
+* D
+> "Less a fixed feature ... than a habit of mind."
+- A: The opposite.
+- B: Takes a position.
+- C: The author interprets the experiments.
+- E: Not hostile.
+
+=== rc20-7 | RO | 3
+? Which one of the following best describes the organization of the passage?
+A) A puzzle is presented and immediately solved.
+B) Two theories are tested in one experiment.
+C) A history of economics is traced.
+D) An argument against loss aversion is developed.
+E) A finding and its usual explanation are presented, complicating evidence is reviewed, and the author proposes a refined interpretation.
+* E
+> Matches the four paragraphs.
+- A: Not immediately.
+- B: Not one experiment.
+- C: Not a history.
+- D: Loss aversion isn't rejected.

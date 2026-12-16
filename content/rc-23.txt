@@ -1,0 +1,106 @@
+### rc23 | Law | Transformative use in copyright
+Copyright law gives authors exclusive control over copying their work, but it has always recognized exceptions. In the United States, the most important is fair use, which permits some uses of copyrighted material without permission, such as quotation in a review or a parody. Courts deciding whether a use is fair consider several factors, including the purpose of the use, the nature of the original work, how much of it was taken, and the effect of the use on the market for the original.
+
+For several decades, one question came to dominate the first factor: whether the new use was "transformative," adding new expression, meaning, or purpose rather than merely repackaging the original. The idea had obvious appeal. A critic who quotes a novel to analyze it, or a satirist who imitates a song to mock it, creates something new, and copyright exists to encourage new creation. Courts applying the test found many uses transformative, from thumbnail images in search engines to scanned books made searchable online.
+
+But the concept proved elastic. Almost any use of a work adds something, and some courts began finding uses transformative merely because they placed an image in a new context or altered its colors. Critics argued that the test was swallowing the author's right to control adaptations, such as translations and film versions, which also add new expression but have long been treated as within the author's control. If any meaningful change made a use transformative, an artist could take another's photograph, alter it slightly, and sell the result in direct competition with the original.
+
+Some recent decisions have responded by emphasizing purpose over appearance. On this approach, a use is transformative chiefly when it serves a different purpose from the original, such as commentary or criticism, rather than when it merely looks different. A new work that serves substantially the same purpose as the original, such as an illustration licensed to magazines that competes with the original photograph for the same magazine market, weighs against fair use even if its style differs. This approach narrows the transformative test without abandoning it, and returns attention to the market effects that the other factors were meant to capture.
+
+=== rc23-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Fair use should be abolished.
+B) Authors have no right to control adaptations.
+C) The transformative test, after becoming too broad, has been narrowed in some recent decisions by an emphasis on purpose rather than appearance.
+D) Search engines violate copyright.
+E) Parody is never fair use.
+* C
+> Rise, overextension, and correction of the test.
+- A: Not argued.
+- B: The passage says they do.
+- D: The passage says courts found this fair.
+- E: Parody is an example of fair use.
+
+=== rc23-2 | RD | 2
+? According to the passage, which one of the following is a factor courts consider in deciding fair use?
+A) the author's fame
+B) the effect of the use on the market for the original
+C) the user's income
+D) the age of the work
+E) the number of copies sold
+* B
+> Listed in the first paragraph.
+- A: Not listed.
+- C: Not listed.
+- D: Not listed.
+- E: Not listed.
+
+=== rc23-3 | RF | 4
+? The author mentions translations and film versions primarily in order to
+A) praise translators
+B) show that adaptations are always fair use
+C) argue that films are more creative than books
+D) show that adding new expression cannot by itself make a use fair, since such adaptations have long been within the author's control
+E) describe recent court cases
+* D
+> They add expression yet belong to the author.
+- A: Not praise.
+- B: The opposite.
+- C: Not claimed.
+- E: Not cases.
+
+=== rc23-4 | RI | 5
+? Under the approach described in the last paragraph, which one of the following uses would most likely be found transformative?
+A) A poster that reproduces a famous painting in brighter colors and is sold in museum gift shops
+B) A book cover that uses a photograph without permission
+C) A translation of a novel sold in another country
+D) A film version of a short story
+E) A scholarly article that reproduces portions of a photograph to analyze how the photographer used light
+* E
+> Serves a different purpose: analysis.
+- A: Same purpose, different look.
+- B: Same decorative purpose.
+- C: An adaptation within the author's control.
+- D: Same.
+
+=== rc23-5 | RA | 3
+? The author's attitude toward the recent decisions described in the last paragraph is best described as
+A) approving, as a sensible correction
+B) hostile
+C) indifferent
+D) confused
+E) skeptical that they will last
+* A
+> "Narrows the test without abandoning it" and returns attention to market effects.
+- B: Not hostile.
+- C: Evaluative.
+- D: Clear.
+- E: Not stated.
+
+=== rc23-6 | RS | 4
+? Which one of the following, if true, would most support the critics' concern described in the third paragraph?
+A) Most parodies are short.
+B) Search engines use thumbnails.
+C) After courts began finding slight alterations transformative, sales of altered copies of photographs rose sharply while licensing fees paid to the original photographers fell.
+D) Critics often quote novels.
+E) Many authors support fair use.
+* C
+> Shows the market harm the critics predicted.
+- A: Irrelevant.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== rc23-7 | RO | 3
+? Which one of the following best describes the organization of the passage?
+A) A legal rule is stated and then rejected entirely.
+B) Two court cases are compared in detail.
+C) A history of copyright is traced from its origins.
+D) A legal doctrine is described, the rise of one test within it is explained, problems with the test are identified, and a recent response is described and evaluated.
+E) A proposal for new legislation is presented.
+* D
+> Matches the four paragraphs.
+- A: The test is narrowed, not rejected.
+- B: No detailed cases.
+- C: Not from the origins.
+- E: No legislation is proposed.

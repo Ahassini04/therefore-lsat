@@ -1,0 +1,329 @@
+=== st-025 | ST | 3 | CAU
+Since Pell County lowered its speed limit on rural roads, fatal crashes on those roads have dropped by a third. County officials credit the lower limit.
+? Which one of the following, if true, most strengthens the officials' claim?
+A) Traffic on the rural roads has increased slightly.
+B) Most drivers support the lower limit.
+C) The county also repaved several rural roads.
+D) Neighboring counties with similar roads that kept the old limit saw no decline in fatal crashes over the same period.
+E) Fatal crashes are more common on highways.
+* D
+> A comparison group without the change saw no drop, pointing to the limit.
+- A: Slightly more traffic makes the drop a bit more impressive, but less directly than D.
+- B: Opinion isn't evidence.
+- C: A rival cause; weakens.
+- E: Irrelevant.
+
+=== st-026 | ST | 4 | SAM
+Researchers found that 70 percent of patients at Hilltop Clinic who used the clinic's new online booking system were satisfied with it. They concluded that most of the clinic's patients would be satisfied with it.
+? Which one of the following, if true, most strengthens the researchers' conclusion?
+A) The clinic's staff designed the booking system.
+B) Online booking is popular in other clinics.
+C) Some patients prefer booking by phone.
+D) The system is free.
+E) Users of the system were randomly assigned to it rather than choosing to use it.
+* E
+> Random assignment means users weren't self-selected tech fans, so they represent patients generally.
+- A: Irrelevant.
+- B: Other clinics don't show this.
+- C: Weakens.
+- D: Irrelevant to satisfaction.
+
+=== st-027 | ST | 3
+Paleontologist: The dinosaur Ornithomimus probably ate plants, not meat. Its beak lacked teeth, which meat-eating dinosaurs needed to tear flesh.
+? Which one of the following, if true, most strengthens the paleontologist's argument?
+A) Ornithomimus was fast.
+B) Many plant-eating dinosaurs had beaks.
+C) Fossilized stomach contents of Ornithomimus include gizzard stones, which plant-eating animals swallow to grind tough plants.
+D) Some birds without teeth eat meat.
+E) Ornithomimus lived in forests.
+* C
+> Direct evidence of plant-grinding supports a plant diet.
+- A: Speed fits either diet.
+- B: Mildly supportive, but weaker than direct evidence.
+- D: Weakens.
+- E: Forests have both prey and plants.
+
+=== st-028 | ST | 4 | PLAN
+Retail chain: To reduce shoplifting, we will place greeters at store entrances. Greeters make customers feel noticed, which discourages theft.
+? Which one of the following, if true, most supports the chain's plan?
+A) Greeters are paid less than security guards.
+B) In a trial, stores with greeters had substantially less shoplifting than similar stores without greeters, and the difference held over a full year.
+C) Most shoplifters are teenagers.
+D) Customers like greeters.
+E) Some stores already have cameras.
+* B
+> A controlled trial with lasting results directly supports the plan.
+- A: Cost isn't effectiveness.
+- C: Irrelevant.
+- D: Liking isn't the goal.
+- E: Irrelevant.
+
+=== st-029 | ST | 3 | CAU
+Studies show that people who keep plants in their offices report less stress. A psychologist concludes that caring for plants reduces stress.
+? Which one of the following, if true, would most strengthen the psychologist's conclusion?
+A) Plants improve air quality.
+B) Most offices have windows.
+C) People who keep plants also tend to have larger offices.
+D) Many people dislike caring for plants.
+E) When office workers were randomly given plants to care for, their reported stress fell over the following months.
+* E
+> An experiment with random assignment shows the plants made the difference.
+- A: Air quality isn't caring for plants.
+- B: Irrelevant.
+- C: A rival explanation; weakens.
+- D: Weakens.
+
+=== st-030 | ST | 4 | ANA
+Critic: The new history museum will draw large crowds, just as the city's science museum did when it opened ten years ago.
+? Which one of the following, if true, most strengthens the critic's prediction?
+A) The science museum is closed on Mondays.
+B) History is a popular subject.
+C) The new museum will be in the same neighborhood as the science museum.
+D) The features that drew crowds to the science museum, such as free admission and hands-on exhibits for children, will also be offered at the history museum.
+E) The city's population has grown over ten years.
+* D
+> The analogy holds if the causes of the science museum's success are shared.
+- A: Irrelevant.
+- B: General but vague.
+- C: Location alone is weak.
+- E: Helps a little, but D is direct.
+
+=== st-031 | ST | 3
+Dietitian: Eating breakfast helps children concentrate at school.
+? Which one of the following, if true, most supports the dietitian's claim?
+A) Children who skip breakfast are often tired.
+B) In schools that introduced free breakfast programs, teachers reported improved attention in class compared with before the programs.
+C) Some children prefer lunch.
+D) Breakfast foods are often sugary.
+E) Adults also eat breakfast.
+* B
+> A before-and-after change linked to breakfast supports the claim.
+- A: Suggestive but indirect.
+- C: Irrelevant.
+- D: Weakens.
+- E: Irrelevant.
+
+=== st-032 | ST | 4 | CAU
+Archaeologist: The ancient city of Terun was abandoned because its river changed course, leaving the city without water.
+? Which one of the following, if true, most strengthens the archaeologist's hypothesis?
+A) Terun's population was large.
+B) Other cities in the region were also abandoned.
+C) Geological evidence shows the river shifted away from Terun at about the time the city was abandoned, and the latest pottery found in the city's wells dates from that time.
+D) Terun had many temples.
+E) There is no evidence of war near Terun.
+* C
+> Timing of the shift matches abandonment, and the wells stop being used then.
+- A: Irrelevant.
+- B: Might suggest a regional cause; weakens.
+- D: Irrelevant.
+- E: Helps a little by removing one rival, but C is direct.
+
+=== st-033 | ST | 3 | PLAN
+To reduce absenteeism, the company will let employees work from home two days a week.
+? Which one of the following, if true, most strongly supports the prediction that the policy will reduce absenteeism?
+A) Many absences occur because employees must stay home to care for children or wait for repairs, situations that working from home would accommodate.
+B) Employees like the policy.
+C) Commuting is expensive.
+D) The company's office is large.
+E) Managers dislike remote work.
+* A
+> If common reasons for absence can be handled while working from home, absences should fall.
+- B: Liking it doesn't show fewer absences.
+- C: Indirect.
+- D: Irrelevant.
+- E: Weakens.
+
+=== st-034 | ST | 5 | SAM
+Linguist: Speakers of Merish are more likely than speakers of other languages to remember the direction from which objects came. Merish describes location using compass directions rather than "left" and "right," so its grammar trains speakers to track direction.
+? Which one of the following, if true, most strengthens the linguist's argument?
+A) Merish is spoken in a mountainous region.
+B) Merish is an old language.
+C) Merish speakers live in small villages.
+D) Some Merish speakers also speak other languages.
+E) People raised in Merish-speaking villages who never learned Merish do not show the same skill.
+* E
+> The skill tracks the language, not the place or culture.
+- A: Terrain could be a rival cause; weakens.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Neutral.
+
+=== st-035 | ST | 3
+Engineer: The bridge's cracks were caused by heavy trucks, not by age.
+? Which one of the following, if true, most supports the engineer's claim?
+A) The bridge is fifty years old.
+B) Cracks are worst in the lanes used by heavy trucks and nearly absent in lanes closed to them, though all lanes are the same age.
+C) Trucks are heavier than cars.
+D) The bridge was painted recently.
+E) Other bridges have cracks.
+* B
+> Same age, different truck traffic, different cracking.
+- A: Supports age.
+- C: General.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== st-036 | ST | 4 | CAU
+Teachers at Wilton School noticed that students who sat near the front of the class earned higher grades. They concluded that sitting near the front improves grades.
+? Which one of the following, if true, most strengthens the teachers' conclusion?
+A) Most students prefer the back.
+B) Students who sit in front ask more questions.
+C) Front seats have better lighting.
+D) When seats were assigned randomly, students who happened to sit in front still earned higher grades.
+E) The best students choose front seats.
+* D
+> Random seating removes self-selection.
+- A: Irrelevant.
+- B: Might be a mechanism, but motivated students may ask more anyway.
+- C: A mechanism, but weaker than D.
+- E: Weakens.
+
+=== st-037 | ST | 3 | ANA
+Commentator: Reducing the city's speed limit to 30 kilometers per hour will reduce pedestrian deaths, as it did in Velden.
+? Which one of the following, if true, most strengthens the commentator's argument?
+A) Velden is smaller than our city.
+B) Our city's pedestrians, roads, and drivers' habits are similar to Velden's.
+C) Velden's police issued many tickets.
+D) Pedestrian deaths in Velden were already falling before the change.
+E) Our city has more parks.
+* B
+> The analogy is only as good as the similarity.
+- A: Weakens.
+- C: Irrelevant.
+- D: Weakens.
+- E: Irrelevant.
+
+=== st-038 | ST | 4
+Historian: The poet Eliana Ruiz did not write the anonymous pamphlet attributed to her. The pamphlet uses words that did not exist until after her death.
+? Which one of the following, if true, most strengthens the historian's argument?
+A) Ruiz wrote many pamphlets.
+B) Ruiz was famous.
+C) The pamphlet was printed many times.
+D) The pamphlet's style differs from Ruiz's.
+E) The words in question do not appear in any later printing that might have revised her original text, since the only surviving copy is a first printing.
+* E
+> If the copy could have been revised later, new words wouldn't show Ruiz didn't write it. E rules that out.
+- A: Irrelevant.
+- B: Irrelevant.
+- C: Suggests later revisions were possible; weakens.
+- D: Supports somewhat, but E closes the main gap.
+
+=== st-039 | ST | 3 | CAU
+Coaches at Ridley College claim that their new stretching program reduced athletes' injuries.
+? Which one of the following, if true, provides the most support for the coaches' claim?
+A) Injury rates fell among athletes who followed the program but not among Ridley athletes who skipped it.
+B) The program was popular.
+C) The program takes twenty minutes a day.
+D) Other colleges have similar programs.
+E) Injuries are costly.
+* A
+> Comparison within the same college isolates the program.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== st-040 | ST | 4 | NUM
+Analyst: The new subway line has increased the number of people traveling downtown, since total ridership on all downtown transit rose 15 percent after the line opened.
+? Which one of the following, if true, most strengthens the analyst's argument?
+A) Ridership on downtown buses did not fall after the subway line opened, and car traffic downtown did not decline.
+B) The subway line is fast.
+C) Fares rose.
+D) The subway line cost a great deal.
+E) Most new riders were students.
+* A
+> If people just switched from cars or buses, total travel wouldn't rise. A rules that out.
+- B: Irrelevant.
+- C: Weakens, if anything.
+- D: Irrelevant.
+- E: Doesn't bear on whether they're new travelers.
+
+=== st-041 | ST | 3
+Ecologist: Wolves returning to the valley are responsible for the recovery of its riverside willows, because wolves scare elk away from the riverbanks, where elk had been eating young willows.
+? Which one of the following, if true, most strengthens the ecologist's argument?
+A) Elk are larger than wolves.
+B) Willows grow quickly.
+C) Willows recovered only in areas where wolves are active, and fenced plots that kept elk out showed similar recovery before the wolves returned.
+D) Wolves eat rabbits.
+E) The valley has had more rain.
+* C
+> Recovery matches wolf presence, and removing elk alone produces the same effect.
+- A: Irrelevant.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: A rival cause; weakens.
+
+=== st-042 | ST | 4 | VAL
+Columnist: Charging tolls on the downtown bridge is fair, because those who use the bridge, not all taxpayers, should pay for its upkeep.
+? Which one of the following, if true, most strengthens the columnist's argument?
+A) The bridge is used mostly by residents.
+B) Toll revenue will be used entirely for the bridge's upkeep.
+C) Tolls reduce traffic.
+D) Most taxpayers never use the bridge.
+E) Other cities charge tolls.
+* B
+> If tolls go to upkeep, users really do pay for it, matching the fairness claim.
+- A: Neutral.
+- C: Irrelevant to fairness.
+- D: Helps a bit, but B shows the toll serves the stated purpose.
+- E: Irrelevant.
+
+=== st-043 | ST | 3 | CAU
+Some researchers believe that the bright coloring of certain frogs warns predators that they are poisonous.
+? Which one of the following, if true, most strengthens this belief?
+A) Bright frogs are easy to see.
+B) Some poisonous frogs are dull.
+C) Predators that have once tasted a bright poisonous frog avoid brightly colored frogs afterward.
+D) Bright frogs live in rainforests.
+E) Frogs are eaten by snakes.
+* C
+> Predators learn from the color, which is how a warning works.
+- A: Visibility alone isn't warning.
+- B: Weakens slightly.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== st-044 | ST | 4 | SRC
+Investigator: The fire was set deliberately. Traces of gasoline were found at three separate points in the building.
+? Which one of the following, if true, most strengthens the investigator's conclusion?
+A) The building was old.
+B) The building's owner was in debt.
+C) Firefighters used foam.
+D) Nothing stored in the building contained gasoline, and the three points were not connected by any pipe or drain.
+E) Fires spread quickly in old buildings.
+* D
+> Rules out innocent sources of gasoline and spread between points.
+- A: Irrelevant.
+- B: A motive, but weaker than D.
+- C: Irrelevant.
+- E: Irrelevant.
+
+=== st-045 | ST | 3 | PLAN
+To increase attendance at its summer concerts, the city will move them from weekday afternoons to weekend evenings.
+? Which one of the following, if true, most strongly supports the prediction that attendance will rise?
+A) Surveys show that most residents who have not attended the concerts say they work during weekday afternoons.
+B) Weekend evenings are cooler.
+C) The concerts are free.
+D) The city has a new mayor.
+E) Concerts in other cities are held on weekdays.
+* A
+> The main barrier, work, is removed by the change.
+- B: Helps a little, but A is direct.
+- C: Already true; doesn't explain a change.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== st-046 | ST | 5
+Astronomer: The planet Kestor-4 has liquid water on its surface, since its temperature is between freezing and boiling.
+? Which one of the following, if true, most strengthens the astronomer's argument?
+A) Kestor-4 is larger than Earth.
+B) Kestor-4 orbits a red star.
+C) Kestor-4 has moons.
+D) Kestor-4 has an atmosphere dense enough to keep surface water from boiling away, and its spectrum shows water vapor.
+E) Many planets have ice.
+* D
+> Temperature alone isn't enough: without enough pressure, water vaporizes. D supplies the pressure and evidence of water.
+- A: Irrelevant.
+- B: Irrelevant.
+- C: Irrelevant.
+- E: Irrelevant.

@@ -1,0 +1,404 @@
+=== pr-012 | PR | 3 | CON
+All members of the chess club are students. No students may vote in faculty elections. So no member of the chess club may vote in faculty elections.
+? Which one of the following arguments is most similar in its reasoning to the argument above?
+A) All the paintings are oils. Some oils are valuable. So some of the paintings are valuable.
+B) All the paintings are oils. All the sketches are oils. So all the paintings are sketches.
+C) Some of the paintings are oils. No oils are cheap. So some of the paintings are not cheap.
+D) Every apartment in the building has a balcony. No apartment with a balcony rents for under $1,000. So no apartment in the building rents for under $1,000.
+E) All the paintings are oils. No sketches are paintings. So no sketches are oils.
+* D
+> All A are B; no B are C; so no A are C.
+- A: Uses "some" and is invalid.
+- B: Invalid.
+- C: Uses "some."
+- E: Invalid.
+
+=== pr-013 | PR | 3 | CON
+If it rains, the picnic will be canceled. If the picnic is canceled, the band will not be paid. It will rain. So the band will not be paid.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) If the shipment arrives, the store will open. If the store opens, Mia will work. Mia is working. So the shipment arrived.
+B) If the shipment arrives, the store will open. If the store opens, Mia will work. The shipment will arrive. So Mia will work.
+C) If the shipment arrives, the store will open. If the store opens, Mia will work. So if Mia works, the shipment arrived.
+D) If the shipment arrives, the store will open. The store won't open. So the shipment won't arrive.
+E) Either the shipment arrives or the store stays closed. The shipment won't arrive. So the store stays closed.
+* B
+> A → B, B → C, A; so C.
+- A: Reasons backward; invalid.
+- C: Reverses the chain.
+- D: A single contrapositive.
+- E: A disjunction.
+
+=== pr-014 | PR | 4 | NUM
+The north orchard produced more apples than the south orchard, and the south orchard produced more than the east orchard. So the north orchard produced more apples than the east orchard.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) Ruth is taller than Sam, and Tim is taller than Sam. So Ruth is taller than Tim.
+B) The north orchard is the largest, so it produced the most apples.
+C) Ruth likes Sam, and Sam likes Tim. So Ruth likes Tim.
+D) Ruth lives near Sam, and Sam lives near Tim. So Ruth lives near Tim.
+E) Ruth is older than Sam, and Sam is older than Tim. So Ruth is older than Tim.
+* E
+> A relation that carries through: more than, older than.
+- A: Invalid.
+- B: Different reasoning.
+- C: Liking doesn't carry through.
+- D: Nearness doesn't reliably carry through.
+
+=== pr-015 | PR | 4
+Either the alarm is faulty or someone entered the building. The alarm was tested this morning and works properly. So someone entered the building.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) Either the soup is too salty or Dana's taste is off. The soup is too salty. So Dana's taste is fine.
+B) If the alarm is faulty, it rings. It rang. So it's faulty.
+C) Either the soup is too salty or Dana's sense of taste is off. Dana's sense of taste was checked and is normal. So the soup is too salty.
+D) Either the soup is salty or Dana's taste is off. The soup is probably salty. So Dana's taste is probably fine.
+E) Either the soup is salty or Dana's taste is off. Neither is confirmed. So we cannot know.
+* C
+> Two options; one ruled out by a check; so the other.
+- A: Affirms one option to deny the other; invalid.
+- B: Conditional, and invalid.
+- D: Probabilistic, and invalid.
+- E: Draws no conclusion.
+
+=== pr-016 | PR | 5 | CAU
+In the trial, plants given the new fertilizer grew taller than identical plants grown under the same conditions without it. So the fertilizer made the plants grow taller.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) In the study, mice given the supplement lived longer than genetically identical mice raised under the same conditions without it. So the supplement lengthened the mice's lives.
+B) Plants near the window grew taller than others. So sunlight made them grow.
+C) People who take vitamins live longer. So vitamins extend life.
+D) The supplement is popular. So it works.
+E) After I started using the fertilizer, my plants grew. So it made them grow.
+* A
+> A controlled comparison isolates the cause.
+- B: Uncontrolled.
+- C: A correlation.
+- D: Popularity.
+- E: Before and after.
+
+=== pr-017 | PR | 3 | CON
+No one who misses the deadline can enter the contest. Jamal entered the contest. So Jamal did not miss the deadline.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) No one who misses the deadline can enter. Jamal missed it. So he cannot enter.
+B) No one who misses the deadline can enter. Jamal did not miss it. So he entered.
+C) Some who miss the deadline enter anyway. Jamal missed it. So he may have entered.
+D) No dish containing peanuts may be served at the school. The curry was served at the school. So the curry contains no peanuts.
+E) Everyone who entered met the deadline. Jamal met the deadline. So he entered.
+* D
+> If X, then not Y; Y; so not X.
+- A: Valid but direct, not by contrapositive.
+- B: Invalid.
+- C: Different.
+- E: Invalid.
+
+=== pr-018 | PR | 4 | VAL
+Any policy that harms the poor without benefiting anyone else should be rejected. The proposed fee harms the poor and benefits no one else. So the proposed fee should be rejected.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) Any drug that causes side effects without treating any illness should be withdrawn. Drug X treats an illness. So Drug X should not be withdrawn.
+B) Any drug that causes side effects without treating any illness should be withdrawn. Drug X causes side effects and treats no illness. So Drug X should be withdrawn.
+C) Most policies that harm the poor should be rejected. So this one should be.
+D) The fee harms the poor. So it must benefit the rich.
+E) Any drug that should be withdrawn causes side effects. Drug X causes side effects. So it should be withdrawn.
+* B
+> A principle applied to a case that meets both conditions.
+- A: Denies a condition; invalid.
+- C: Uses "most."
+- D: Different reasoning.
+- E: Reverses the principle.
+
+=== pr-019 | PR | 3 | CON
+Every ticket holder may enter the gallery. Some ticket holders are children. So some children may enter the gallery.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) Every employee gets a parking space. Some employees are part-time. So some part-time workers get parking spaces.
+B) Every employee gets parking. Some part-timers are not employees. So some part-timers don't get parking.
+C) Some employees get parking. Some employees are part-time. So some part-timers get parking.
+D) Every employee gets parking. Joe gets parking. So Joe is an employee.
+E) No employee gets parking. Some employees are part-time. So some part-timers don't get parking.
+* A
+> All A are B; some A are C; so some C are B.
+- B: Invalid.
+- C: Invalid.
+- D: Invalid.
+- E: Valid but negative.
+
+=== pr-020 | PR | 5
+The museum will open the new wing only if funding arrives and the building passes inspection. Funding has not arrived. So the museum will not open the new wing.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) The team will qualify only if it wins its next two games. It won both. So it will qualify.
+B) The team will qualify if it wins its next two games. It lost the first. So it won't qualify.
+C) The team will qualify only if it wins at least one of its next two games. It lost the first. So it won't qualify.
+D) The team will qualify only if it wins its next game. It won. So it will qualify.
+E) The team will qualify only if it wins both of its next two games. It lost the first. So it will not qualify.
+* E
+> X only if A and B; not A; so not X.
+- A: Affirms the condition; invalid.
+- B: Sufficient, not necessary; invalid.
+- C: The second game could still be won.
+- D: Invalid.
+
+=== pr-021 | PR | 3 | ANA
+The Kallen bridge, built from the same steel by the same firm as the Ross bridge, has lasted eighty years. So the Ross bridge will probably last about eighty years as well.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) Most bridges last eighty years. So the Ross bridge will.
+B) The Ross bridge has lasted eighty years. So it will last eighty more.
+C) Dana's cake, made from the same recipe in the same oven as Lee's prize-winning cake, will probably taste just as good.
+D) Kallen and Ross have different designs. So they'll last different times.
+E) Steel is strong. So steel bridges are strong.
+* C
+> Shared key features → shared outcome.
+- A: Statistical.
+- B: A trend.
+- D: The reverse.
+- E: General.
+
+=== pr-022 | PR | 4 | CON
+If a plant is overwatered, its leaves turn yellow. The fern's leaves are green. So the fern has not been overwatered.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) If a plant is overwatered, its leaves turn yellow. This plant's leaves are yellow. So it was overwatered.
+B) If a plant is overwatered, its leaves turn yellow. This plant wasn't overwatered. So its leaves are green.
+C) If a plant's leaves are yellow, it was overwatered. This plant's leaves are yellow. So it was overwatered.
+D) If a car's battery is dead, its lights won't come on. The van's lights come on. So the van's battery isn't dead.
+E) Overwatered plants often turn yellow. This one is green. So it probably wasn't overwatered.
+* D
+> If A then B; not B; so not A.
+- A: Invalid.
+- B: Invalid.
+- C: Valid but different form.
+- E: Probabilistic.
+
+=== pr-023 | PR | 4 | NUM
+A café's revenue is the price per cup times the number of cups sold. This year both the price and the number of cups sold rose. So the café's revenue rose.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) A rectangle's area is its length times its width. Both the length and the width of the garden increased. So the garden's area increased.
+B) Revenue is price times cups. The price rose. So revenue rose.
+C) Profit is revenue minus costs. Both rose. So profit rose.
+D) Speed is distance divided by time. Both rose. So speed rose.
+E) The garden's area rose. So its length rose.
+* A
+> A product of two positive quantities rises when both rise.
+- B: Only one factor known.
+- C: A difference; invalid.
+- D: A ratio; invalid.
+- E: Reasons backward.
+
+=== pr-024 | PR | 3
+Of the three candidates, Ortiz is the only one with management experience. The job requires management experience. So neither of the other candidates is qualified for the job.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) Of the apartments we saw, only the Elm Street one allows pets. We need one that allows pets. So the Elm Street apartment is perfect for us.
+B) Of the apartments we saw, only the Elm Street one allows pets. We need one that allows pets. So none of the other apartments we saw is suitable.
+C) The Elm Street apartment allows pets. We need one that allows pets. So it's the only suitable one.
+D) Most apartments allow pets. So we'll find one.
+E) Elm Street is cheapest. We need cheap. So we'll rent it.
+* B
+> Only X has a required feature, so the others fail.
+- A: Overclaims, as other requirements may matter.
+- C: Doesn't know the others lack the feature.
+- D: Different.
+- E: Different.
+
+=== pf-013 | PF | 4 | NUM
+Most residents of Vale own cars, and most car owners in Vale drive to work. So most residents of Vale drive to work.
+? Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+A) All club members are students, and all students in the club study economics. So all club members study economics.
+B) Most club members are students. So some club members are students.
+C) Most of the club's members are students, and most of the students in the club study economics. So most of the club's members study economics.
+D) Some club members are students. So most club members are students.
+E) Most members study economics. So the club is an economics club.
+* C
+> "Most of most" need not be most: 60 percent of 60 percent is 36 percent.
+- A: Valid.
+- B: Valid.
+- D: A different flaw.
+- E: A different flaw.
+
+=== pf-014 | PF | 3 | CAU
+Every time Lou wears his lucky shirt, his team wins. So the shirt causes the wins.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) Every time Lou studies, he passes, and studying is known to help. So studying helps him.
+B) Lou's team has won ten games in a row. So it will win the next one.
+C) Lou wore the shirt and the team won, so if he wears it again they'll win.
+D) Lou's team won. So Lou must have played well.
+E) Every time Maya carries an umbrella, it doesn't rain. So carrying the umbrella keeps the rain away.
+* E
+> A coincidence treated as a cause.
+- A: Has independent support.
+- B: A trend.
+- C: A prediction, not a causal claim.
+- D: A different leap.
+
+=== pf-015 | PF | 4 | CON
+Anyone who has a passport can travel abroad. Mira can travel abroad. So Mira has a passport.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) Anyone who owns a key can open the gate. Tom opened the gate. So Tom owns a key.
+B) Anyone who owns a key can open the gate. Tom has no key. So he can't open it.
+C) Only key owners can open the gate. Tom opened it. So Tom owns a key.
+D) Anyone who owns a key can open the gate. Tom owns a key. So he can open it.
+E) Some key owners can open the gate. Tom owns a key. So he can open it.
+* A
+> Affirms the consequent of a sufficient condition.
+- B: Denies the antecedent: a different flaw.
+- C: Valid.
+- D: Valid.
+- E: A different flaw.
+
+=== pf-016 | PF | 5 | SAM
+In a survey of gym members, 90 percent said they exercise regularly. So 90 percent of adults exercise regularly.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) In a random sample of residents, 30 percent exercise regularly. So about 30 percent of residents do.
+B) Ninety percent of gym members exercise. So gyms make people exercise.
+C) Most people surveyed liked the gym. So the gym is good.
+D) In a poll of library patrons, 85 percent said they read every week. So 85 percent of the city's residents read every week.
+E) Gym members exercise. Pat is a gym member. So Pat exercises.
+* D
+> A sample chosen for the trait is used to generalize to everyone.
+- A: A representative sample.
+- B: A causal flaw.
+- C: A different leap.
+- E: A different form.
+
+=== pf-017 | PF | 3 | TERM
+A feather is light. Whatever is light cannot be dark. So a feather cannot be dark.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) Feathers are light, so birds can fly.
+B) Laws must be obeyed. Gravity is a law. So gravity must be obeyed.
+C) All feathers are light. This is a feather. So it is light.
+D) Light things float. This feather floats. So it is light.
+E) Most feathers are white. So this feather is white.
+* B
+> A word shifts meaning midway ("light"; "law").
+- A: Different.
+- C: Valid.
+- D: Affirms the consequent.
+- E: Overgeneralizes.
+
+=== pf-018 | PF | 4 | CAU
+Cities with more hospitals have more deaths. So hospitals must be dangerous.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) Many controlled studies link smoking to cancer. So smoking causes cancer.
+B) Cities with more hospitals have more doctors.
+C) Hospitals spread infections, so they can be dangerous.
+D) One hospital had a death. So all hospitals are dangerous.
+E) Towns with more fire stations have more fires. So fire stations must cause fires.
+* E
+> Ignores a common cause, such as size.
+- A: Well supported.
+- B: Not an argument.
+- C: Gives a mechanism.
+- D: Overgeneralizes.
+
+=== pf-019 | PF | 3 | SRC
+Gina says the movie is good. But Gina likes every movie she sees. So the movie must be bad.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) Raul praises every restaurant. So his praise tells us little.
+B) Raul is a chef. So we should trust his views on food.
+C) Raul says the restaurant is excellent. But Raul praises every restaurant. So the restaurant must be poor.
+D) Raul and the critics say it's excellent. So it's excellent.
+E) Raul hasn't eaten there. So his opinion is uninformed.
+* C
+> Discrediting a source is treated as proving the opposite.
+- A: A reasonable inference.
+- B: An appeal to expertise.
+- D: Different.
+- E: Reasonable.
+
+=== pf-020 | PF | 5 | CON
+If it snows, school will close. It did not snow. So school did not close.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) If it snows, school closes. It snowed. So school closed.
+B) If it snows, school closes. School didn't close. So it didn't snow.
+C) If it snows, school closes. School closed. So it snowed.
+D) If the price drops, sales will rise. The price did not drop. So sales did not rise.
+E) School closes only if it snows. It didn't snow. So school didn't close.
+* D
+> Denying the antecedent.
+- A: Valid.
+- B: Valid.
+- C: Affirming the consequent: a different flaw.
+- E: Valid.
+
+=== pf-021 | PF | 4 | NUM
+The share of the city's budget spent on parks rose from 5 percent to 7 percent. So the city is spending more money on parks.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) The share of Kim's income spent on rent fell from 40 percent to 30 percent. So Kim now pays less rent.
+B) Kim's rent rose from $1,000 to $1,200. So she pays more.
+C) Kim spends 30 percent on rent. So she spends 70 percent on other things.
+D) Most of the budget goes to schools. So schools get the most money.
+E) The city's budget rose. So park spending rose.
+* A
+> A share changes, but the total may have changed too.
+- B: Valid.
+- C: Valid.
+- D: Valid.
+- E: A different flaw.
+
+=== pf-022 | PF | 3 | SRC
+Professor Lin, a celebrated physicist, says this diet is healthy. So it must be healthy.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) A leading cardiologist says exercise strengthens the heart. So it likely does.
+B) Lin says the diet is healthy. So Lin believes it.
+C) Most physicists agree about a physics question. So it's likely true.
+D) Lin is wrong about diets. So Lin is wrong about physics.
+E) A famous novelist says this car is the safest on the market. So it must be the safest.
+* E
+> An expert in one field cited on another.
+- A: A relevant expert.
+- B: Not a flaw.
+- C: Relevant experts.
+- D: A different flaw.
+
+=== pf-023 | PF | 4
+No one has shown that the old well is unsafe. So the well's water is safe to drink.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) Tests have shown the water is safe. So it is safe.
+B) Some have said the water is unsafe. So it is.
+C) No one has proved that the bridge's cables are damaged. So the cables are in good condition.
+D) The well is old. So it is unsafe.
+E) Most wells are safe. So this one probably is.
+* C
+> A lack of proof against is treated as proof for.
+- A: Valid.
+- B: A different flaw.
+- D: A different flaw.
+- E: Statistical.
+
+=== pf-024 | PF | 5 | VAL
+It is wrong to steal, and taking office supplies home is stealing, so Pat's taking a pen home was wrong. And since Pat did something wrong, Pat is a bad person.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) Lying is wrong. Sam lied. So Sam did something wrong.
+B) Lying is wrong, and Sam once lied about his age. So Sam is a dishonest person.
+C) Most people lie. So lying is not wrong.
+D) Sam is dishonest. So he lied.
+E) Stealing is illegal. So it is wrong.
+* B
+> One wrong act is used to judge a person's whole character.
+- A: Valid.
+- C: A different flaw.
+- D: Reverses.
+- E: Different.
+
+=== pf-025 | PF | 4
+Each player on the team is excellent. So the team is excellent.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) Every player is over six feet tall. So the average player is over six feet tall.
+B) The team is excellent. Joe is on the team. So Joe is excellent.
+C) The team practiced hard. So it improved.
+D) Every ingredient in the soup is delicious. So the soup is delicious.
+E) Most players are excellent. So the team wins most games.
+* D
+> Infers a property of the whole from the same property in each part.
+- A: Valid.
+- B: Whole to part: the reverse flaw.
+- C: Different.
+- E: Different.
+
+=== pf-026 | PF | 3
+Either we raise prices or we go out of business. We won't raise prices. So we'll go out of business.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) Either you buy a new car or you'll be stranded. You won't buy one. So you'll be stranded.
+B) Either the light is on or it's off. It's not on. So it's off.
+C) We'll raise prices. So we'll stay in business.
+D) If we raise prices, customers will leave.
+E) Most businesses raise prices.
+* A
+> A false choice: other options exist (repairs, a used car).
+- B: A real either-or.
+- C: Different.
+- D: Not an argument.
+- E: Not an argument.

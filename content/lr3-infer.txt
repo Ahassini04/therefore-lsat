@@ -1,0 +1,194 @@
+=== mbt-023 | MBT | 2 | CON
+All of the buses on Route 9 are electric. Every electric bus in the city is charged overnight at the Fenwick depot.
+? If the statements above are true, which one of the following must be true?
+A) All of the city's buses are electric.
+B) The Fenwick depot charges only Route 9 buses.
+C) Route 9 has more buses than any other route.
+D) Every bus charged at Fenwick runs on Route 9.
+E) The buses on Route 9 are charged overnight at the Fenwick depot.
+* E
+> Route 9 → electric → charged at Fenwick.
+- A: Only Route 9 is said to be electric.
+- B: Other electric buses are charged there too.
+- C: Not stated.
+- D: Reverses the chain.
+
+=== mbt-024 | MBT | 3 | CON
+No one can join the climbing team without passing the safety test. Some people who passed the safety test have never climbed outdoors.
+? Which one of the following must be true?
+A) Everyone who passed the test joined the team.
+B) Some climbing team members have never climbed outdoors.
+C) No one on the team has climbed outdoors.
+D) Everyone on the climbing team has passed the safety test.
+E) Most people who passed the test climb outdoors.
+* D
+> "No one can join without passing" means team → passed.
+- A: Reverses the rule.
+- B: The non-outdoor passers may not be on the team.
+- C: Not supported.
+- E: Not supported.
+
+=== mbt-025 | MBT | 4 | NUM
+In a class of 30 students, every student takes Spanish, French, or both. Exactly 18 take Spanish and exactly 15 take French.
+? If the statements above are true, which one of the following must be true?
+A) More students take only French than take only Spanish.
+B) At least 20 students take Spanish.
+C) Some student takes neither language.
+D) Exactly 3 students take both languages.
+E) Most students take both languages.
+* D
+> 18 + 15 = 33 enrollments among 30 students, so 3 are counted twice.
+- A: Only French is 12; only Spanish is 15. False.
+- B: Exactly 18 take Spanish.
+- C: Ruled out by the first sentence.
+- E: Only 3 do.
+
+=== mbt-026 | MBT | 3
+At Grayson Tech, every engineer who joined before 2020 received stock options. Lena is an engineer at Grayson Tech who did not receive stock options.
+? Which one of the following must be true?
+A) Lena joined Grayson Tech in 2020 or later.
+B) Lena is a junior engineer.
+C) Most engineers received stock options.
+D) Lena joined before 2020.
+E) Engineers who joined after 2020 received no stock options.
+* A
+> By contrapositive: no options → didn't join before 2020.
+- B: Not stated.
+- C: Not stated.
+- D: Contradicts the premises.
+- E: Not stated; later joiners might get options too.
+
+=== mbt-027 | MBT | 4 | CON
+Every recipe in the cookbook that uses saffron is labeled "advanced." No recipe labeled "advanced" can be finished in under an hour. The paella recipe in the cookbook uses saffron.
+? Which one of the following must be true?
+A) Every advanced recipe uses saffron.
+B) The paella recipe takes exactly an hour.
+C) Some recipes that take at least an hour use saffron.
+D) Recipes without saffron can be finished in under an hour.
+E) The paella recipe is the only recipe in the cookbook that uses saffron.
+* C
+> Paella uses saffron, so it's advanced, so it can't be finished in under an hour.
+- A: Reverses the first rule.
+- B: It could take longer.
+- D: Not stated.
+- E: Not stated.
+
+=== mbt-028 | MBT | 3 | NUM
+Last year the Orchard Theater sold more tickets than the Bay Theater. This year the Orchard sold 10 percent fewer tickets than last year, while the Bay sold 10 percent more than last year.
+? If the statements above are true, which one of the following must be true?
+A) The Bay sold more tickets than the Orchard this year.
+B) The Orchard sold fewer tickets this year than last year.
+C) The two theaters sold the same number of tickets this year.
+D) The Bay's prices were lower.
+E) Total ticket sales at the two theaters rose.
+* B
+> A 10 percent drop is fewer tickets.
+- A: Depends on the starting gap.
+- C: Possible only for a specific gap; not required.
+- D: Prices aren't given.
+- E: The Orchard's loss is larger in number than the Bay's gain, so total sales fell.
+
+=== mbt-029 | MBT | 4
+Every witness who saw the accident said the car was blue. Some of the witnesses who saw the accident were standing across the street.
+? Which one of the following must be true?
+A) The car was blue.
+B) All witnesses were across the street.
+C) Some witnesses who said the car was blue were standing across the street.
+D) No witness standing nearby saw the car.
+E) The witnesses agreed on the car's speed.
+* C
+> The across-the-street witnesses saw it, and everyone who saw it said blue.
+- A: Witnesses can be wrong.
+- B: Only some were.
+- D: Not stated.
+- E: Speed isn't mentioned.
+
+=== mbt-030 | MBT | 3 | CON
+If the bridge is closed, traffic on Elm Street will be heavy. Traffic on Elm Street was light all day Tuesday.
+? Which one of the following must be true?
+A) The bridge was open all day Tuesday.
+B) The bridge is never closed.
+C) Traffic is heavy on Elm Street most days.
+D) Elm Street was closed Tuesday.
+E) The bridge was closed Monday.
+* A
+> Contrapositive: light traffic → bridge not closed.
+- B: Only Tuesday is known.
+- C: Not stated.
+- D: Not stated.
+- E: Not stated.
+
+=== mbt-031 | MBT | 5 | NUM
+A jar contains only red, blue, and green marbles. There are more red marbles than blue ones and more blue marbles than green ones. There are 12 marbles in all.
+? Which one of the following must be true?
+A) There are exactly 3 green marbles.
+B) There are at least 5 red marbles.
+C) There are exactly 4 blue marbles.
+D) There are at least 2 green marbles.
+E) There are fewer than 6 red marbles.
+* B
+> If red were 4 or fewer, blue ≤ 3 and green ≤ 2, totaling at most 9. So red ≥ 5.
+- A: 7, 4, 1 is possible.
+- C: 6, 5, 1 is possible.
+- D: 7, 4, 1 has 1 green.
+- E: 7, 4, 1 has 7 red.
+
+=== mbt-032 | MBT | 3
+The museum is open every day except Monday. The café inside the museum is open only when the museum is open, and it closes early on Fridays.
+? Which one of the following must be true?
+A) The café is open on Sundays.
+B) The café is closed on Mondays.
+C) The museum closes early on Fridays.
+D) The café is the museum's only restaurant.
+E) The café is busiest on weekends.
+* B
+> The café needs the museum open, and the museum is closed Mondays.
+- A: The café might also close on other days.
+- C: Only the café is said to close early.
+- D: Not stated.
+- E: Not stated.
+
+=== mbt-033 | MBT | 4 | CON
+Some of the senators who voted for the bill are members of the reform caucus. Every member of the reform caucus pledged to oppose any bill that raises taxes.
+? If the statements above are true, which one of the following must be true?
+A) The bill does not raise taxes.
+B) All senators who voted for the bill pledged to oppose tax increases.
+C) The reform caucus voted against the bill.
+D) Some senators who voted for the bill had pledged to oppose any bill that raises taxes.
+E) No member of the reform caucus voted for the bill.
+* D
+> Some voters are caucus members, and all caucus members made the pledge.
+- A: Members may have broken their pledge.
+- B: Only some voters were members.
+- C: Some voted for it.
+- E: Contradicts the first statement.
+
+=== mbt-034 | MBT | 3 | NUM
+Last week Mira went to work on exactly five days: she drove on three of them and took the train on the other two. Getting to work takes her 25 minutes by car and 40 minutes by train.
+? If the statements above are true, which one of the following must be true?
+A) Mira prefers driving to taking the train.
+B) Driving costs Mira more than the train.
+C) Mira drives more often than she takes the train in most weeks.
+D) Mira spent more than three hours getting to work last week.
+E) Mira spent more time getting to work by train than by car last week.
+* E
+> Train: 2 × 40 = 80 minutes. Car: 3 × 25 = 75 minutes.
+- A: Not stated.
+- B: Not stated.
+- C: Only last week is described.
+- D: 155 minutes is under three hours.
+
+=== mbt-035 | MBT | 4
+Every member of the hiring committee read every application. Dana's application was not read by Mr. Lowe.
+? Which one of the following must be true?
+A) Mr. Lowe is not on the hiring committee, or Dana's application was not among the applications the committee received.
+B) Mr. Lowe is lazy.
+C) Dana was not hired.
+D) Some committee members did not read Dana's application.
+E) Dana's application was late.
+* A
+> If Lowe were a member and Dana's was an application, he'd have read it.
+- B: Not supported.
+- C: Not supported.
+- D: Contradicts the first statement if it was an application.
+- E: One possibility, not required.

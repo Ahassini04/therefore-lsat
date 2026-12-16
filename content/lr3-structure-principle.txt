@@ -1,0 +1,813 @@
+=== rl-014 | RL | 3
+Activist: The city claims its new incinerator is safe. But the city made the same claim about the old incinerator, which was shut down after a decade of safety violations. The city's assurances, therefore, should not settle the matter.
+? The claim that the city made the same claim about the old incinerator plays which one of the following roles in the activist's argument?
+A) It is the main conclusion.
+B) It is a claim the activist argues is false.
+C) It is a concession to the city.
+D) It is offered as a reason to doubt the city's current assurance.
+E) It is a general principle the activist applies.
+* D
+> The city's past error is evidence that its assurances aren't reliable.
+- A: The conclusion is the last sentence.
+- B: The activist accepts it.
+- C: It hurts the city's case.
+- E: It's a specific fact.
+
+=== rl-015 | RL | 4
+Economist: It is often said that raising the minimum wage costs jobs. In some cases it does. But in the region we studied, employment in low-wage industries rose after the increase. So the increase did not cost jobs in this region.
+? The statement "In some cases it does" serves in the economist's argument to
+A) state the main conclusion
+B) provide evidence for the main conclusion
+C) state the view the economist rejects
+D) state an intermediate conclusion
+E) concede that the view the economist argues against is sometimes correct
+* E
+> The economist grants the general claim's partial truth before limiting the conclusion to this region.
+- A: The conclusion is the last sentence.
+- B: It doesn't support the conclusion.
+- C: The economist doesn't reject it outright.
+- D: Nothing is drawn from it.
+
+=== rl-016 | RL | 3
+Teacher: Students should read more fiction. Fiction lets readers imagine the lives of others, and imagining others' lives builds empathy. Empathy is a skill students will need in every career.
+? The claim that fiction lets readers imagine the lives of others plays which one of the following roles?
+A) It is the main conclusion.
+B) It is a premise that, with another claim, supports the conclusion that students should read more fiction.
+C) It is a view the teacher opposes.
+D) It is background with no bearing on the conclusion.
+E) It is a conclusion supported by the claim that empathy is needed.
+* B
+> It's one link in the chain from fiction to empathy to careers.
+- A: The first sentence is the conclusion.
+- C: The teacher endorses it.
+- D: It's central.
+- E: The empathy claim doesn't support it.
+
+=== rl-017 | RL | 4
+Critic: The new film will not win the award. Its director has won the award before, and juries rarely honor the same director twice. Moreover, the film's subject, a war, has been depicted many times.
+? The claim that juries rarely honor the same director twice plays which one of the following roles?
+A) It is offered, together with another premise, as support for the main conclusion.
+B) It is the main conclusion.
+C) It is the only support offered for the conclusion.
+D) It is a claim the critic disputes.
+E) It is an example illustrating a general principle.
+* A
+> It combines with "the director has won before" to support the prediction.
+- B: The first sentence is.
+- C: The war subject is another reason.
+- D: The critic relies on it.
+- E: It's a generalization, not an example.
+
+=== rl-018 | RL | 5 | VAL
+Philosopher: Some argue that because we cannot know the future consequences of our actions, we cannot be blamed for them. But this argument proves too much: since we never know the future with certainty, it would excuse every harmful act. We can be blamed for consequences we could reasonably have foreseen.
+? The claim that we cannot know the future consequences of our actions functions in the argument as
+A) the main conclusion
+B) a premise the philosopher uses to reach the conclusion
+C) a premise of an argument the philosopher criticizes
+D) an intermediate conclusion
+E) a consequence the philosopher derives from the conclusion
+* C
+> It's the opponents' premise.
+- A: The conclusion is the last sentence.
+- B: The philosopher uses it only to show what the opposing argument implies.
+- D: Nothing follows from it in the philosopher's own argument.
+- E: Not derived.
+
+=== rl-019 | RL | 3
+Nutritionist: Eggs were long thought to raise cholesterol dangerously. Recent studies show that, for most people, cholesterol in food has little effect on cholesterol in the blood. So most people need not avoid eggs.
+? The claim that eggs were long thought to raise cholesterol dangerously plays which role?
+A) It is the main conclusion.
+B) It is evidence for the conclusion.
+C) It is a concession that weakens the conclusion.
+D) It is an intermediate conclusion.
+E) It describes a belief that the argument's conclusion opposes.
+* E
+> The argument sets up the old belief and then rejects it.
+- A: The conclusion is the last sentence.
+- B: It doesn't support the conclusion.
+- C: It's not conceded as true.
+- D: Nothing follows from it.
+
+=== rl-020 | RL | 4 | PLAN
+Planner: The city should build housing near the new rail station. Housing near transit reduces car trips, because residents can take the train instead of driving. And fewer car trips mean less congestion and pollution, goals the city has committed to.
+? The claim that housing near transit reduces car trips plays which one of the following roles?
+A) It is the main conclusion.
+B) It is background information.
+C) It is a view the planner rejects.
+D) It is an intermediate conclusion supported by one claim and used to support the main conclusion.
+E) It is an unstated assumption.
+* D
+> Supported by "residents can take the train"; supports "build housing."
+- A: The first sentence is.
+- B: It's central.
+- C: The planner endorses it.
+- E: It's stated.
+
+=== rl-021 | RL | 3 | SRC
+Historian: The king's letters reveal a man more anxious than his public image suggests. He repeatedly asks his advisers whether he is respected, and his handwriting grows shaky when he writes about rivals. Of course, letters can be written for effect. But these were private and stayed unknown until long after his death.
+? The statement that letters can be written for effect plays which role?
+A) It is the main conclusion.
+B) It raises a possible objection that the historian then answers.
+C) It is evidence for the main conclusion.
+D) It is a conclusion the historian draws from the letters.
+E) It is used to undermine the historian's own conclusion.
+* B
+> The historian anticipates the worry and replies that the letters were private.
+- A: The first sentence is.
+- C: It cuts the other way.
+- D: Not drawn from the letters.
+- E: It's answered, not left standing.
+
+=== rl-022 | RL | 4
+Columnist: Banning junk-food ads aimed at children will not end childhood obesity. Children's diets are shaped mostly by what their parents buy. Still, the ban is worth enacting, since it will make parents' job easier.
+? The claim that banning junk-food ads aimed at children will not end childhood obesity plays which role?
+A) It is the main conclusion.
+B) It is a premise supporting the main conclusion.
+C) It is a concession made before arguing for the ban.
+D) It is a claim the columnist rejects.
+E) It is evidence that children eat junk food.
+* C
+> "Still, the ban is worth enacting" is the conclusion; the first claim concedes a limit.
+- A: The conclusion is the last sentence.
+- B: It doesn't support enacting the ban.
+- D: The columnist accepts it.
+- E: Not its role.
+
+=== rl-023 | RL | 5
+Scientist: Many believe the ancient comet strike wiped out the region's mammoths. But mammoth bones are found in rock layers above the impact layer, so mammoths survived the strike. The strike may have weakened them, but something else must explain their final disappearance.
+? The claim that mammoths survived the strike plays which role in the scientist's argument?
+A) It is an intermediate conclusion that supports the claim that something else explains the mammoths' disappearance.
+B) It is the main conclusion.
+C) It is evidence for the view the scientist rejects.
+D) It is a concession.
+E) It is an unstated assumption.
+* A
+> Drawn from the bone layers; supports the final claim.
+- B: The last sentence is.
+- C: It counts against that view.
+- D: The concession is that the strike may have weakened them.
+- E: It's stated.
+
+=== rl-024 | RL | 3
+Gardener: Gardeners in dry regions should mulch their beds. Mulch slows evaporation from the soil, so beds with mulch need less watering. And water is scarce in dry regions.
+? The claim that beds with mulch need less watering plays which role?
+A) It is the main conclusion.
+B) It is a premise with no support given.
+C) It is a concession.
+D) It is an objection the gardener rejects.
+E) It is a conclusion drawn from one premise and used with another to support the main conclusion.
+* E
+> Supported by "mulch slows evaporation," it combines with water scarcity.
+- A: The first sentence is.
+- B: It's supported.
+- C: Not a concession.
+- D: The gardener endorses it.
+
+=== rl-025 | RL | 4 | VAL
+Ethicist: Some say that lying is always wrong. But imagine a murderer asking where your friend is hiding. Lying to him is surely right. So lying is not always wrong.
+? The claim that lying to the murderer is surely right plays which role?
+A) It is the main conclusion.
+B) It is the general claim the ethicist opposes.
+C) It is a general principle.
+D) It is a judgment about a particular case offered as a counterexample to a general claim.
+E) It is a concession.
+* D
+> A single right lie refutes "always wrong."
+- A: The last sentence is.
+- B: The opposed claim is "lying is always wrong."
+- C: It's about one case.
+- E: The ethicist asserts it.
+
+=== rl-026 | RL | 3
+Manager: We should not switch suppliers. The new supplier is cheaper, but it has missed deadlines for two other clients this year, and a missed deadline would cost us far more than we would save.
+? The claim that the new supplier is cheaper plays which role?
+A) It is the main conclusion.
+B) It is evidence for the conclusion.
+C) It acknowledges a consideration in favor of a course of action the manager opposes.
+D) It is an intermediate conclusion.
+E) It is a fact the manager disputes.
+* C
+> A point in favor of switching that the manager outweighs.
+- A: The first sentence is.
+- B: It supports switching.
+- D: Nothing is drawn from it.
+- E: Accepted.
+
+=== rl-027 | RL | 4
+Critic: The novel has been praised as a faithful portrait of rural life. It is not. Its farmers speak in a dialect no farmer of the region ever used, and the farm work it describes follows the wrong seasons.
+? The claim that the novel's farmers speak in a dialect no farmer of the region ever used plays which role?
+A) It is offered as evidence that the novel is not a faithful portrait of rural life.
+B) It is the main conclusion.
+C) It is a concession.
+D) It is the view the critic opposes.
+E) It is a conclusion drawn from the novel's popularity.
+* A
+> One of two details supporting "It is not."
+- B: "It is not" is.
+- C: Not conceded.
+- D: The opposed view is the praise.
+- E: Popularity isn't discussed.
+
+=== mr-013 | MR | 3
+Some say the proposed tax will drive businesses away. But when nearby Corran adopted the same tax, the number of new businesses there rose.
+? The argument proceeds by
+A) attacking the motives of the tax's critics
+B) challenging a prediction by citing what happened in a similar case
+C) showing that the critics contradict themselves
+D) questioning the meaning of a key term
+E) appealing to expert opinion
+* B
+> Corran is a parallel case that went the other way.
+- A: Motives aren't mentioned.
+- C: No contradiction is shown.
+- D: No terms are questioned.
+- E: No experts.
+
+=== mr-014 | MR | 4
+Dara: You say success requires talent. But you've also said that hard work matters more than anything else. If hard work matters more than anything else, talent is not required.
+? Dara's argument proceeds by
+A) offering statistical evidence
+B) appealing to experts
+C) giving a counterexample
+D) questioning the meaning of "success"
+E) pointing out that two of the other person's claims are in tension
+* E
+> Dara sets one of the claims against the other.
+- A: No statistics.
+- B: No experts.
+- C: No specific case.
+- D: Not questioned.
+
+=== mr-015 | MR | 3
+Engineer: The bridge collapsed either because of a design flaw or because of poor maintenance. Inspection records show the bridge was maintained exactly as required. So the collapse was due to a design flaw.
+? The engineer's argument proceeds by
+A) eliminating one of two possible explanations
+B) drawing an analogy with another bridge
+C) generalizing from several cases
+D) questioning the inspection records
+E) relying on statistical evidence
+* A
+> Two options; one is ruled out.
+- B: No analogy.
+- C: One case.
+- D: The engineer relies on them.
+- E: No statistics.
+
+=== mr-016 | MR | 4
+Critic: The council says its new park is a success because the park is crowded on weekends. By that reasoning, a traffic jam would be a successful road.
+? The critic responds to the council by
+A) attacking the council's character
+B) offering data about park use
+C) showing that the council's reasoning, applied to a parallel case, leads to an absurd conclusion
+D) distinguishing two meanings of "success"
+E) conceding the council's point
+* C
+> Crowding as a measure of success yields a silly verdict for roads.
+- A: Not personal.
+- B: No data.
+- D: Not explicitly.
+- E: The critic disagrees.
+
+=== mr-017 | MR | 5
+Historian: Some scholars say the merchant class led the revolution. But the revolution's leaders came from many classes, and in several cities merchants were among its strongest opponents. Still, merchants funded the revolution heavily in the capital, which may explain why the scholars hold their view.
+? The historian's argument proceeds by
+A) relying on the authority of other historians
+B) proposing a compromise between two views
+C) applying a general principle to a case
+D) rejecting a claim while offering an account of why it has been held
+E) showing that the scholars contradict themselves
+* D
+> The historian denies merchant leadership, then explains why scholars might think otherwise.
+- A: No authority is cited.
+- B: The historian rejects the view.
+- C: No principle.
+- E: No contradiction is shown.
+
+=== mr-018 | MR | 3
+Jo: Our state should require students to learn cursive.
+Ken: Requiring cursive would take time from subjects like coding, which matter more for jobs today.
+? Ken responds to Jo by
+A) attacking Jo's motives
+B) pointing out a cost of Jo's proposal
+C) arguing that cursive is harmful
+D) questioning whether cursive is taught well
+E) agreeing with Jo's conclusion
+* B
+> The cost is lost time for more useful subjects.
+- A: Not personal.
+- C: Not claimed.
+- D: Not raised.
+- E: Ken disagrees.
+
+=== mr-019 | MR | 4
+Scientist: A theory that can explain any possible observation predicts nothing. Astrology claims to explain every personality trait by the stars, whatever the trait turns out to be. So astrology has no predictive power.
+? The scientist's argument proceeds by
+A) citing the results of experiments
+B) drawing an analogy
+C) attacking astrologers
+D) questioning definitions
+E) applying a general principle to a particular case
+* E
+> General rule about theories, applied to astrology.
+- A: No experiments.
+- B: No analogy.
+- C: Not personal.
+- D: No definitions.
+
+=== mr-020 | MR | 3
+Ming: The restaurant must be good. It's always busy.
+Fay: The bus station is always busy, too.
+? Fay responds to Ming by
+A) using a parallel case to show that the feature Ming cites does not indicate quality
+B) denying that the restaurant is busy
+C) claiming that the restaurant is bad
+D) attacking Ming's judgment
+E) agreeing with Ming
+* A
+> Busy places aren't always good ones.
+- B: Not denied.
+- C: Not claimed.
+- D: Not personal.
+- E: She's objecting.
+
+=== mr-021 | MR | 4 | CAU
+Professor: The study claims that students learn more in small classes. But the small classes in the study were all taught by the school's most experienced teachers.
+? The professor's response proceeds by
+A) questioning the study's sample size
+B) offering a counterexample
+C) pointing out a factor other than class size that could explain the result
+D) attacking the researchers
+E) conceding the study's conclusion
+* C
+> Teacher experience is a confounding factor.
+- A: Not raised.
+- B: No counterexample.
+- D: Not personal.
+- E: Not conceded.
+
+=== mr-022 | MR | 5
+Lawyer: My opponent argues that the contract is void because he signed it under pressure. But by his own account, my client gave him a week to decide, and he signed after one day. Pressure that one is free to wait out is not pressure that voids a contract.
+? The lawyer's argument proceeds by
+A) citing a statute
+B) using the opponent's own account of events to undermine his claim
+C) attacking the opponent's character
+D) drawing an analogy
+E) conceding the opponent's point
+* B
+> The opponent's own description shows he had time.
+- A: No statute.
+- C: Not personal.
+- D: No analogy.
+- E: Not conceded.
+
+=== mr-023 | MR | 3 | CAU
+Ava: Social media harms teenagers. Studies show that teens who use it heavily are more often depressed.
+Ben: Perhaps depressed teens turn to social media more.
+? Ben responds to Ava by
+A) denying the studies' findings
+B) offering new data
+C) attacking Ava
+D) suggesting that the causal relationship may run in the opposite direction
+E) agreeing with Ava
+* D
+> Depression might cause heavy use.
+- A: He accepts the correlation.
+- B: No new data.
+- C: Not personal.
+- E: He questions her.
+
+=== mr-024 | MR | 4
+Columnist: We are told that the city cannot afford new libraries. Yet last year the city found money for a new stadium that cost three times as much. So the question is not whether we can afford libraries but whether we value them.
+? The columnist's argument proceeds by
+A) presenting cost data for libraries
+B) rejecting the stadium's cost
+C) appealing to popularity
+D) drawing an analogy between libraries and stadiums
+E) arguing that a stated reason conceals a choice about priorities
+* E
+> "Can't afford" is recast as "don't value."
+- A: No library costs given.
+- B: Not rejected.
+- C: No appeal to popularity.
+- D: A comparison of spending, not an analogy.
+
+=== mr-025 | MR | 3
+Rao: Every swan I've seen is white, so all swans are white.
+Lin: There are black swans in Australia.
+? Lin responds to Rao by
+A) offering a counterexample to a generalization
+B) attacking Rao's experience
+C) questioning a definition
+D) offering an analogy
+E) agreeing with Rao
+* A
+> One black swan disproves "all swans are white."
+- B: Not personal.
+- C: No definitions.
+- D: No analogy.
+- E: Disagrees.
+
+=== pj-015 | PJ | 3 | VAL
+Last week rescuers saved two hikers who had walked past a sign announcing that the trail was closed. The hikers should pay the cost of their rescue.
+? Which one of the following principles most helps to justify the conclusion above?
+A) Rescue services should be funded by taxes.
+B) Hikers should carry maps.
+C) No one should be charged for emergency help.
+D) People who knowingly take risks they were warned against should bear the costs those risks impose on others.
+E) People who are rescued should thank their rescuers.
+* D
+> They ignored a warning, so they should bear the cost.
+- A: Supports the opposite.
+- B: Irrelevant.
+- C: Supports the opposite.
+- E: Irrelevant.
+
+=== pj-016 | PJ | 4
+Ella should not tell her friend that his business plan is weak, even though it is. He didn't ask for her opinion, and he has already invested his savings in the plan and cannot get them back.
+? Which one of the following principles most helps to justify the reasoning above?
+A) One should always tell the truth.
+B) Friends should support each other's businesses.
+C) One should share criticism whenever it could help.
+D) Business plans should be reviewed by experts.
+E) One should not volunteer unrequested criticism when it can no longer help the person avoid harm.
+* E
+> Unasked, and too late to help.
+- A: Supports telling.
+- B: Too vague and doesn't address criticism.
+- C: Supports telling, if it could help.
+- D: Irrelevant.
+
+=== pj-017 | PJ | 3
+The city council should not have approved the new tower. Most nearby residents opposed it, and it will block their views of the river.
+? Which one of the following principles most helps to justify the argument?
+A) A city should not approve a building that most nearby residents oppose and that will significantly harm their enjoyment of their property.
+B) Towers should be built near rivers.
+C) Councils should follow experts.
+D) Residents should be compensated for lost views.
+E) Views matter less than housing.
+* A
+> Both facts match its conditions.
+- B: Supports the tower.
+- C: Experts aren't mentioned.
+- D: Doesn't say not to approve.
+- E: Supports the tower.
+
+=== pj-018 | PJ | 5 | VAL
+Professor Hale acted wrongly in giving Ali an extension on his essay. Ali's reason, a family wedding, was known months in advance, and other students who asked for extensions because of planned events were refused.
+? Which one of the following principles most helps to justify the argument?
+A) Extensions should never be granted.
+B) Students should plan ahead.
+C) An instructor should not grant one student an accommodation that the instructor has refused other students in relevantly similar circumstances.
+D) Instructors should explain their decisions.
+E) Students who are refused extensions should appeal.
+* C
+> Others in the same position were refused.
+- A: Too broad, and ignores the argument's focus on consistency.
+- B: Doesn't say the professor erred.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== pj-019 | PJ | 3
+The store was right to refund Ms. Cole's money even though she returned her blender after the 30-day limit. The blender broke on day 25, and she was in the hospital until day 34.
+? Which one of the following principles most helps to justify the store's action?
+A) Stores should always give refunds.
+B) Deadlines should be relaxed for customers who could not reasonably meet them for reasons beyond their control.
+C) Defective products should be replaced.
+D) Return limits should be 60 days.
+E) Customers should keep receipts.
+* B
+> Her hospital stay was beyond her control.
+- A: Too broad.
+- C: Replacement isn't refund.
+- D: Arbitrary.
+- E: Irrelevant.
+
+=== pj-020 | PJ | 4 | VAL
+The newspaper was wrong to print the name of the teenager arrested for vandalism. The arrest was of no interest beyond the neighborhood, and the published name could follow the teenager for years.
+? Which one of the following principles most helps to justify the argument?
+A) Newspapers should print every arrest.
+B) Vandalism should be punished severely.
+C) Newspapers should cover neighborhood news.
+D) A newspaper should not publish a minor's name in connection with a minor offense when the harm to the minor outweighs the public's interest.
+E) Teenagers should not be arrested.
+* D
+> Low public interest, lasting harm.
+- A: Supports printing.
+- B: Irrelevant.
+- C: Irrelevant.
+- E: Irrelevant.
+
+=== pj-021 | PJ | 3 | VAL
+Owen should return the extra $200 his bank mistakenly deposited into his account, even though the bank may never notice the error.
+? Which one of the following principles most helps to justify the conclusion?
+A) Banks should check their records carefully.
+B) People should report errors that benefit them only if they are likely to be caught.
+C) Money should be saved.
+D) Banks should pay interest.
+E) People should return money they know they received by mistake, whether or not the mistake would be discovered.
+* E
+> Covers the "may never notice" point directly.
+- A: About the bank.
+- B: Supports keeping it.
+- C: Irrelevant.
+- D: Irrelevant.
+
+=== pj-022 | PJ | 4 | VAL
+Although Jun's company would make more money selling its old factory site to a developer, it should sell to the city instead, at a lower price, because the city will turn the site into a park that thousands of residents would use.
+? Which one of the following principles most helps to justify the reasoning?
+A) A company should give up some profit when doing so would provide a substantial benefit to many people.
+B) Companies should always maximize profit.
+C) Cities should buy all vacant land.
+D) Developers should build parks.
+E) Factories should never be demolished.
+* A
+> Some profit traded for a large public benefit.
+- B: Supports the developer.
+- C: Too broad and about cities.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== pj-023 | PJ | 5
+The award committee was right to give its prize to Torres rather than Kim, even though Kim's research was more groundbreaking. The prize honors contributions to teaching, and Torres's textbook has been used by more students than any other in the field.
+? Which one of the following principles most helps to justify the reasoning?
+A) Research matters more than teaching.
+B) A prize should be awarded according to the criteria it was established to honor, not according to other kinds of merit.
+C) Textbooks deserve prizes.
+D) Prizes should go to the most famous candidates.
+E) Committees should explain their choices.
+* B
+> Kim's merit is of a different kind than the prize honors.
+- A: Supports Kim.
+- C: Too broad.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== pj-024 | PJ | 3
+The coach should let Rina play in Saturday's game, even though she missed Thursday's practice. She missed it to take a required exam that could not be rescheduled.
+? Which one of the following principles most helps to justify the conclusion?
+A) Players who miss practice should sit out the next game.
+B) Exams should not be scheduled on practice days.
+C) A player should not be penalized for missing practice when the absence was required by an obligation that could not be moved.
+D) Coaches should play their best players.
+E) Players should tell the coach before missing practice.
+* C
+> Fits the facts exactly.
+- A: Supports benching her.
+- B: Irrelevant to the coach's decision.
+- D: Not about the absence.
+- E: Not addressed.
+
+=== pj-025 | PJ | 4 | VAL
+Mayor Fry was right to close the beach despite protests from local businesses. Tests showed bacteria levels high enough to make swimmers ill.
+? Which one of the following principles most helps to justify the argument?
+A) Beaches should be closed in winter.
+B) Business interests should be weighed equally with health.
+C) Officials should follow the majority.
+D) Officials should protect the public from significant health risks even when doing so causes economic losses.
+E) Bacteria tests are reliable.
+* D
+> Health risk over business losses.
+- A: Irrelevant.
+- B: Doesn't settle it.
+- C: Irrelevant.
+- E: A factual claim, not a principle.
+
+=== pj-026 | PJ | 3 | VAL
+Vik should not take the higher-paying job in Denver. He would have to move away from his elderly mother, who depends on him for daily help, and the extra pay is modest.
+? Which one of the following principles most helps to justify the reasoning?
+A) One should always take the highest-paying job.
+B) Adult children should live with their parents.
+C) Moving is stressful.
+D) Cities are expensive.
+E) One should not accept a modest gain if it requires abandoning a person who depends on one for essential help.
+* E
+> Modest gain, dependent mother.
+- A: Supports taking it.
+- B: Too broad.
+- C: Irrelevant.
+- D: Irrelevant.
+
+=== pj-027 | PJ | 4
+The journal should publish Dr. Ames's study, even though its results contradict the journal editor's own research. The study's methods are sound, and reviewers found no errors.
+? Which one of the following principles most helps to justify the conclusion?
+A) A journal should publish methodologically sound research whether or not its results agree with the views of the journal's editors.
+B) Editors should not publish their own research.
+C) All studies should be published.
+D) Contradictory results are more interesting.
+E) Reviewers should be anonymous.
+* A
+> Sound methods, and disagreement with the editor is no bar.
+- B: Irrelevant.
+- C: Too broad.
+- D: Not a principle about publishing.
+- E: Irrelevant.
+
+=== pj-028 | PJ | 3 | VAL
+Dale was wrong to read his roommate's diary, even though he found nothing embarrassing in it.
+? Which one of the following principles most helps to justify the conclusion?
+A) Roommates should share their belongings.
+B) Diaries should be kept locked.
+C) Whether reading someone's private writing is wrong does not depend on what one finds in it.
+D) It is wrong to read anything embarrassing.
+E) People should keep diaries.
+* C
+> Addresses the "found nothing" point.
+- A: Supports Dale.
+- B: About the roommate.
+- D: Implies Dale was fine.
+- E: Irrelevant.
+
+=== pj-029 | PJ | 5 | VAL
+The hospital should give its last available bed to Mr. Diaz rather than Ms. Lee, even though Ms. Lee arrived first. Mr. Diaz's condition is life-threatening, while Ms. Lee's, though painful, is not.
+? Which one of the following principles most helps to justify the conclusion?
+A) Patients should be treated in the order in which they arrive.
+B) When resources are scarce, they should go to those whose need is most urgent rather than to those who asked first.
+C) Hospitals should build more beds.
+D) Painful conditions should be treated first.
+E) All patients should be treated equally.
+* B
+> Urgency over arrival order.
+- A: Supports Lee.
+- C: Irrelevant.
+- D: Supports Lee.
+- E: Doesn't choose.
+
+=== pa-011 | PA | 3
+Principle: An employee should report a coworker's misconduct to a supervisor only if the misconduct puts others at risk.
+? Which one of the following judgments most closely conforms to the principle?
+A) Lin reported a coworker who took long lunches, since doing so was unfair to others.
+B) Lin reported a coworker who stole office supplies.
+C) Lin reported a coworker for being rude in meetings.
+D) Lin did not report a coworker who took long lunches, since the long lunches put no one at risk.
+E) Lin reported a coworker who arrived late, since lateness is against company rules.
+* D
+> No risk, so no report, for the principle's reason.
+- A: Violates it.
+- B: Violates it; no one is put at risk.
+- C: Violates it.
+- E: Violates it.
+
+=== pa-012 | PA | 4
+Principle: A teacher should change a student's grade only to correct an error in how the work was graded, never because the student complains.
+? Which one of the following judgments most closely conforms to the principle?
+A) Ms. Ruiz raised a student's grade because he complained convincingly.
+B) Ms. Ruiz refused to raise a grade after finding she had added the points wrong.
+C) Ms. Ruiz lowered a student's grade because he was rude.
+D) Ms. Ruiz raised a grade after the student's parents asked her to.
+E) Ms. Ruiz raised a student's grade after discovering she had added the points wrong, even though the student had not complained.
+* E
+> Corrects a grading error.
+- A: Violates it.
+- B: Ignores an error that should be fixed.
+- C: Violates it.
+- D: Violates the spirit; a complaint by proxy.
+
+=== pa-013 | PA | 3
+Principle: A news site should prominently correct any error that could mislead readers about something important.
+? Which one of the following judgments most closely conforms to the principle?
+A) The site posted a prominent correction after misreporting the date of an election.
+B) The site made no correction after misreporting an election date, because few readers noticed.
+C) The site corrected a wrong vote count in small print at the bottom of an old page.
+D) The site deleted an article containing a major error without noting the deletion.
+E) The site prominently corrected a misspelled word but left a wrong vote count uncorrected.
+* A
+> Important error, prominent correction.
+- B: Violates it.
+- C: Not prominent.
+- D: No correction at all.
+- E: The important error went uncorrected.
+
+=== pa-014 | PA | 4 | VAL
+Principle: It is acceptable to break a rule when following it would defeat the very purpose for which the rule was made.
+? Which one of the following judgments most closely conforms to the principle?
+A) A student broke the library's quiet rule because she was bored.
+B) A driver sped because he was late for a meeting.
+C) A lifeguard swam outside the roped area, against pool rules meant to keep people safe, to rescue a drowning child.
+D) A guard let a friend into the building after hours.
+E) A nurse followed a rule even though doing so harmed a patient.
+* C
+> The safety rule's purpose is served by breaking it.
+- A: Boredom doesn't involve the rule's purpose.
+- B: Lateness doesn't either.
+- D: Neither does friendship.
+- E: The principle permits breaking, but this isn't a case of applying it.
+
+=== pa-015 | PA | 3
+Principle: A landlord may enter a tenant's apartment without notice only in an emergency.
+? Which one of the following judgments most closely conforms to the principle?
+A) The landlord entered without notice to test the smoke alarm.
+B) The landlord entered without notice because water was pouring through the ceiling of the apartment below.
+C) The landlord entered without notice to show the apartment to buyers.
+D) The landlord entered without notice because the tenant was away.
+E) The landlord entered without notice because the rent was late.
+* B
+> Water pouring through a ceiling is a real emergency.
+- A: Routine.
+- C: Not an emergency.
+- D: Not an emergency.
+- E: Not an emergency.
+
+=== pa-016 | PA | 4 | VAL
+Principle: One should keep a secret unless revealing it is necessary to prevent serious harm to someone.
+? Which one of the following judgments most closely conforms to the principle?
+A) Tara told everyone about her friend's crush.
+B) Tara revealed her friend's secret recipe to win a contest.
+C) Tara revealed a secret because she was angry.
+D) Tara told her parents about her friend's grades to impress them.
+E) Tara told a teacher that her friend planned to drive drunk, though her friend had sworn her to secrecy.
+* E
+> Revealing prevents serious harm.
+- A: Violates it.
+- B: Violates it.
+- C: Violates it.
+- D: Violates it.
+
+=== pa-017 | PA | 3
+Principle: A company should hire the most qualified applicant unless that applicant has been dishonest in the hiring process.
+? Which one of the following judgments most closely conforms to the principle?
+A) The firm hired its second-best applicant because the best applicant had lied about her degree.
+B) The firm hired its second-best applicant because she would accept a lower salary.
+C) The firm hired the best applicant even though he had lied on his application.
+D) The firm hired the owner's friend.
+E) The firm hired its second-best applicant because she lived nearby.
+* A
+> The exception applies.
+- B: Salary isn't the exception.
+- C: Violates it.
+- D: Violates it.
+- E: Living nearby isn't the exception.
+
+=== pa-018 | PA | 5 | VAL
+Principle: A charity should spend donations only on the purpose for which donors gave them, unless that purpose has become impossible, in which case it should ask donors before redirecting the money.
+? Which one of the following judgments most closely conforms to the principle?
+A) When the government rebuilt the village school the charity was raising money for, the charity moved the funds to a nearby clinic without asking donors.
+B) The charity spent money raised for the school on staff salaries.
+C) The charity kept the school money unspent indefinitely after the school was rebuilt.
+D) When the government rebuilt the village school the charity was raising money for, the charity wrote to donors asking whether their gifts could go to a nearby clinic.
+E) The charity used some school money for a clinic because the clinic needed it more.
+* D
+> The purpose became impossible, and donors were asked.
+- A: Didn't ask.
+- B: Violates it.
+- C: Doesn't follow the required step.
+- E: The purpose wasn't impossible.
+
+=== pa-019 | PA | 3
+Principle: A park should be closed at night only if nighttime use has led to significant damage or danger.
+? Which one of the following judgments most closely conforms to the principle?
+A) The city closed Oak Park at night because neighbors complained about noise.
+B) The city closed Elm Park at night after nighttime vandals damaged its playground.
+C) The city closed Pine Park at night to save on lighting costs.
+D) The city closed Ash Park at night because a few people left litter.
+E) The city closed Birch Park at night because few people used it then.
+* B
+> Significant damage occurred.
+- A: Noise complaints aren't damage or danger.
+- C: Cost isn't the test.
+- D: Minor.
+- E: Low use isn't the test.
+
+=== pa-020 | PA | 4
+Principle: A scientist who discovers an error in her published work should publicly correct it, even if doing so harms her reputation.
+? Which one of the following judgments most closely conforms to the principle?
+A) Dr. Wu quietly fixed the error in her later work.
+B) Dr. Wu publicly corrected an error in a colleague's paper.
+C) Dr. Wu published a correction to her own paper after finding a calculation error, though the correction weakened her main result.
+D) Dr. Wu made no correction because the error was small.
+E) Dr. Wu withdrew from a conference to avoid questions about the error.
+* C
+> Public correction despite the cost.
+- A: Not public.
+- B: Not her own work.
+- D: Violates it.
+- E: Violates it.
+
+=== pa-021 | PA | 3
+Principle: A referee should stop a match whenever a player is injured badly enough that continuing would risk further harm.
+? Which one of the following judgments most closely conforms to the principle?
+A) The referee stopped the match because of rain.
+B) The referee let play continue though a player had broken her wrist.
+C) The referee stopped the match when a player complained about a call.
+D) The referee stopped the match because a player was tired.
+E) The referee stopped the match when a player who had hit her head seemed dizzy.
+* E
+> A possible head injury risks further harm.
+- A: Not an injury.
+- B: Violates it.
+- C: Not an injury.
+- D: Not an injury.
+
+=== pa-022 | PA | 4
+Principle: A town should preserve a historic building unless the cost of preserving it would exceed the building's value to the community.
+? Which one of the following judgments most closely conforms to the principle?
+A) The town demolished the old mill because restoring it would cost far more than the mill was worth to residents.
+B) The town demolished the old mill for parking, though restoring it would have been cheap.
+C) The town preserved, at great cost, a building residents did not value.
+D) The town sold the mill to a developer.
+E) The town preserved the mill because its owner asked it to.
+* A
+> The exception applies.
+- B: Violates it.
+- C: Violates it.
+- D: Doesn't apply the test.
+- E: Not the principle's reason.

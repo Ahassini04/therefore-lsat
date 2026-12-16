@@ -1,0 +1,106 @@
+### rc19 | Science | The hygiene hypothesis and its revision
+In 1989 an epidemiologist studying thousands of British children noticed that those with many older siblings were less likely to develop hay fever. He proposed that infections passed among siblings in early childhood might protect against allergies, and the idea, soon called the hygiene hypothesis, offered a tidy explanation for a puzzling trend: allergies and asthma had become far more common in wealthy countries during the twentieth century, just as sanitation, smaller families, and antibiotics reduced children's exposure to infection. The immune system, the hypothesis suggested, needs early challenges to develop properly; deprived of them, it overreacts to harmless substances such as pollen.
+
+The hypothesis spread quickly beyond science, and in popular form it was often taken to mean that cleanliness itself is harmful and that children should be exposed to as many germs as possible. Researchers soon found difficulties with this version. Some common childhood infections, such as certain respiratory viruses, seem to increase rather than reduce the risk of asthma. And measures of household cleanliness, such as how often floors are washed, show little connection with allergy rates.
+
+A revised account has since gained support. Its proponents argue that what matters is not infection as such but exposure to the microbes with which human beings evolved: those found in soil, in animals, and in the human gut, many of which cause no illness at all. Children raised on traditional farms, where they are exposed early to livestock and the microbes associated with them, have strikingly low rates of allergy and asthma, even compared with rural children who do not live on farms. Children born by cesarean section, who miss certain microbes acquired during vaginal birth, and children given many courses of antibiotics in infancy show somewhat higher allergy rates. On this view, modern life has deprived the immune system not of disease but of old companions.
+
+The revision changes the practical advice. If the old hypothesis seemed to counsel tolerating infections, the new one suggests that the goal is not to make children sick but to restore contact with a diverse world of harmless microbes, through time outdoors, contact with animals, and care in the use of antibiotics.
+
+=== rc19-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Cleanliness causes allergies.
+B) The original hygiene hypothesis was correct in every detail.
+C) Children should be exposed to as many infections as possible.
+D) Allergies are caused mainly by antibiotics.
+E) The hygiene hypothesis has been revised to hold that exposure to harmless microbes, rather than infection, protects against allergies, which changes its practical implications.
+* E
+> Original idea, problems, revision, new advice.
+- A: The passage rejects this popular version.
+- B: The passage describes its revision.
+- C: The popular version the passage rejects.
+- D: One factor among several.
+
+=== rc19-2 | RD | 2
+? According to the passage, the original observation behind the hygiene hypothesis was that
+A) children on farms rarely have allergies
+B) children born by cesarean section have more allergies
+C) children with many older siblings were less likely to develop hay fever
+D) antibiotics cause asthma
+E) clean homes cause allergies
+* C
+> The 1989 observation.
+- A: Later evidence.
+- B: Later evidence.
+- D: Not the original observation.
+- E: Not supported.
+
+=== rc19-3 | RF | 4
+? The author mentions that some respiratory viruses increase the risk of asthma primarily in order to
+A) explain why the popular version of the hypothesis is inadequate
+B) argue that viruses are harmless
+C) show that siblings spread disease
+D) support the claim that cleanliness is harmful
+E) describe the original study
+* A
+> If some infections raise risk, "more infection" can't be the answer.
+- B: The opposite.
+- C: Not the point.
+- D: The passage rejects that claim.
+- E: Not its purpose.
+
+=== rc19-4 | RI | 4
+? The author would most likely agree with which one of the following?
+A) Washing floors less often reduces allergies.
+B) Parents should seek out illnesses for their children.
+C) Antibiotics should never be used.
+D) Taking young children to spend time around farm animals might lower their risk of developing allergies.
+E) All rural children have low allergy rates.
+* D
+> Fits the revised account's advice.
+- A: The passage says cleanliness shows little connection.
+- B: The new view rejects this.
+- C: The passage counsels care, not refusal.
+- E: Farm children differ from other rural children.
+
+=== rc19-5 | RS | 4
+? Which one of the following, if true, would most strengthen the revised account?
+A) Allergies are more common in cities.
+B) Some farm children have asthma.
+C) Hay fever is seasonal.
+D) Antibiotics are widely prescribed.
+E) In an experiment, mice raised with a diverse set of harmless gut microbes developed far fewer allergic reactions than genetically identical mice raised without them.
+* E
+> Directly shows harmless microbes protect.
+- A: Fits both versions.
+- B: Exceptions don't help.
+- C: Irrelevant.
+- D: Background.
+
+=== rc19-6 | RN | 4
+? The relationship that the revised account describes between the immune system and harmless microbes is most analogous to which one of the following?
+A) A thermostat that keeps a room at a set temperature
+B) A language learner whose ear for a language develops only through early, regular exposure to native speakers
+C) A vaccine that prevents a specific disease
+D) A wall that keeps out invaders
+E) A fire that must be put out quickly
+* B
+> Proper development depends on early exposure to the right inputs.
+- A: Regulation, not development.
+- C: About specific illness, which the revised view moves away from.
+- D: Defense, not development.
+- E: Unrelated.
+
+=== rc19-7 | RO | 3
+? Which one of the following best describes the organization of the passage?
+A) Two unrelated theories are compared.
+B) A hypothesis is introduced, problems with a popular version of it are identified, a revised version is presented with supporting evidence, and its practical implications are drawn out.
+C) A single study is described in detail.
+D) A history of allergy treatment is traced.
+E) A controversy is described and left unresolved.
+* B
+> Matches the four paragraphs.
+- A: The theories are related.
+- C: Many studies.
+- D: Not treatment history.
+- E: The passage favors the revision.

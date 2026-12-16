@@ -1,0 +1,106 @@
+### rc14 | Science | How migrating birds sense direction
+That many migrating birds use the Earth's magnetic field to find their way has been accepted for decades. In the 1960s, researchers placed European robins in cages during the migration season and found that the birds hopped consistently toward the direction they would have flown; when the magnetic field around the cages was rotated with coils, the birds' preferred direction rotated with it. What remained unclear was how a bird detects a field so weak that a compass needle barely responds to it.
+
+Two explanations have dominated. The first holds that birds carry tiny particles of magnetite, an iron mineral, in cells connected to the nervous system, which would twist in a magnetic field much as a compass needle does. Magnetite-based sensing is known in certain bacteria, and deposits of iron-rich material were reported in the beaks of pigeons. But later studies found that most of these deposits sit in immune cells that have no connection to nerves, and the case for a magnetite compass in birds has weakened considerably.
+
+The second explanation is stranger. It proposes that light striking certain proteins in the bird's eye, called cryptochromes, produces pairs of molecules whose chemical behavior depends on their orientation relative to the magnetic field. If so, the bird may literally see the field, perhaps as a pattern of light and shade laid over its normal vision. The hypothesis makes several predictions that have been confirmed. The robins' compass works only in the presence of light of certain colors. It responds to the angle of the field lines but not to whether they point north or south, just as the chemistry predicts. And it is disrupted by weak radio-frequency noise, of a kind far too feeble to affect magnetite but capable, in theory, of interfering with the delicate chemical reactions the hypothesis describes.
+
+None of this amounts to proof. The chemical reactions have been demonstrated in purified proteins in the laboratory but not yet observed inside a living bird's eye, and some researchers suspect that birds use more than one sense, relying on the eye for direction and on some other mechanism to judge position. Still, the light-dependent hypothesis has passed tests that might have refuted it, which is more than can be said of most explanations proposed for this long-standing puzzle.
+
+=== rc14-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Birds navigate mainly by the position of the sun.
+B) The magnetite hypothesis has been proven correct.
+C) Robins cannot migrate without magnetite.
+D) Radio-frequency noise is harmful to birds.
+E) Although not proven, the hypothesis that birds sense magnetic fields through light-dependent reactions in the eye is better supported than its main rival.
+* E
+> The passage weighs two explanations and favors the light-dependent one, with caveats.
+- A: The sun isn't discussed.
+- B: The passage says the magnetite case has weakened.
+- C: Not claimed.
+- D: Noise is discussed only as a test.
+
+=== rc14-2 | RD | 2
+? According to the passage, when the magnetic field around the robins' cages was rotated,
+A) the birds stopped moving
+B) the birds' preferred direction rotated with it
+C) the birds flew south
+D) the birds' magnetite deposits shifted
+E) the birds' vision changed
+* B
+> Stated in the first paragraph.
+- A: Not stated.
+- C: Not stated.
+- D: Not tested.
+- E: Not stated.
+
+=== rc14-3 | RF | 3
+? The author mentions that iron-rich deposits in pigeons' beaks were found mostly in immune cells primarily in order to
+A) explain why pigeons are good navigators
+B) show that pigeons and robins differ
+C) suggest that birds have strong immune systems
+D) explain why the evidence for the magnetite hypothesis has weakened
+E) support the light-dependent hypothesis directly
+* D
+> Cells unconnected to nerves can't serve as a sensor.
+- A: Not its purpose.
+- B: No comparison is drawn.
+- C: Irrelevant.
+- E: It undermines the rival, rather than directly supporting this one.
+
+=== rc14-4 | RS | 4
+? Which one of the following, if true, would most strengthen the light-dependent hypothesis?
+A) Robins kept in total darkness orient as well as robins kept in light.
+B) Magnetite is found in many animals.
+C) Researchers detect, in the eyes of living robins, the orientation-dependent chemical reactions that the hypothesis describes.
+D) Pigeons navigate using smell.
+E) Radio-frequency noise has no effect on robins.
+* C
+> The missing evidence the last paragraph names.
+- A: Would weaken it.
+- B: Irrelevant.
+- D: Irrelevant.
+- E: Would weaken it.
+
+=== rc14-5 | RI | 4
+? It can be inferred from the passage that a magnetite-based compass, unlike the light-dependent compass described, would most likely
+A) be unaffected by weak radio-frequency noise
+B) work only in light
+C) be located in the eye
+D) respond only to the angle of field lines
+E) be found only in robins
+* A
+> The passage says the noise is "far too feeble to affect magnetite."
+- B: That's the light-dependent compass.
+- C: Same.
+- D: Same; a compass needle distinguishes north from south.
+- E: Not suggested.
+
+=== rc14-6 | RA | 3
+? The author's attitude toward the light-dependent hypothesis is best described as
+A) dismissive
+B) enthusiastic and certain
+C) neutral and uninterested
+D) hostile
+E) cautiously favorable
+* E
+> "None of this amounts to proof," but it has "passed tests."
+- A: The author favors it.
+- B: The author says it isn't proven.
+- C: The author takes a position.
+- D: Not hostile.
+
+=== rc14-7 | RO | 3
+? Which one of the following best describes the organization of the passage?
+A) A puzzle is introduced, two explanations are evaluated, and the author judges one better supported while noting what remains unproven.
+B) A theory is stated and then proven.
+C) Two theories are described as equally likely.
+D) A history of migration research is given in chronological order.
+E) An experiment is described in detail and its flaws listed.
+* A
+> Puzzle, two explanations, a guarded verdict.
+- B: Not proven.
+- C: Not equal.
+- D: Not mainly a history.
+- E: Several experiments, not one.

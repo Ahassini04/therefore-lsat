@@ -1,0 +1,106 @@
+### rc17 | Social science | Heat, trees, and neighborhoods
+On a hot summer afternoon, temperatures in a single city can differ by several degrees from one neighborhood to the next. The pattern is not random. Neighborhoods with extensive pavement, dark roofs, and few trees absorb sunlight during the day and release it slowly at night, while neighborhoods with large parks and tree-lined streets stay cooler. Studies in many cities have found that the hottest neighborhoods are disproportionately those with lower incomes, and in several American cities the hottest areas correspond closely to neighborhoods that were marked as poor credit risks on government maps in the 1930s, a practice that steered investment, including street trees and parks, away from them for decades.
+
+The consequences are serious. Extreme heat kills more people in many countries than any other weather event, and its victims are concentrated among the elderly, the sick, and those without air conditioning, groups overrepresented in the hottest neighborhoods. Heat also raises electricity bills for those who can afford air conditioning, adding a further burden on households that can least afford it.
+
+Planting trees is the remedy most often proposed, and it has real merits. A mature tree shades pavement and cools the air around it through evaporation from its leaves. But tree planting programs have often fallen short of their goals in precisely the neighborhoods that need them most. Young trees need regular watering for several years, and in neighborhoods where residents work long hours or rent rather than own their homes, that care is often lacking; many newly planted trees die within a few years. Some residents, moreover, have opposed new trees, fearing that roots will damage sidewalks or that greening will raise rents and push them out.
+
+Programs that have succeeded share a common feature: they have treated residents as partners rather than recipients. Cities that hired local residents to plant and water trees, consulted neighborhoods about where trees should go, and paired planting with protections against displacement have seen far higher survival rates than cities that simply planted trees along streets and moved on. Cooling a neighborhood, it appears, depends as much on the arrangements around a tree as on the tree itself.
+
+=== rc17-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Air conditioning is the best response to urban heat.
+B) Trees are useless for cooling cities.
+C) Heat is the deadliest weather event.
+D) Urban heat falls hardest on poorer neighborhoods, and tree planting succeeds there mainly when residents are involved as partners.
+E) Government maps from the 1930s caused all urban heat.
+* D
+> Problem, remedy, and what makes the remedy work.
+- A: Not argued.
+- B: The passage says trees help.
+- C: A supporting detail.
+- E: Overstated.
+
+=== rc17-2 | RD | 2
+? According to the passage, one reason many newly planted trees die is that
+A) young trees need regular watering for several years, which they often don't get
+B) the trees are planted in winter
+C) pavement poisons trees
+D) the trees are the wrong species
+E) residents cut them down for firewood
+* A
+> Stated in the third paragraph.
+- B: Not stated.
+- C: Not stated.
+- D: Not stated.
+- E: Not stated.
+
+=== rc17-3 | RF | 4
+? The author mentions government maps from the 1930s primarily in order to
+A) praise past city planners
+B) explain how historical decisions about investment may help account for current differences in heat between neighborhoods
+C) show that maps are unreliable
+D) argue that credit should be easier to get
+E) describe the origin of street trees
+* B
+> Disinvestment meant fewer trees and parks.
+- A: Not praise.
+- C: Not the point.
+- D: Not argued.
+- E: Not their origin.
+
+=== rc17-4 | RI | 4
+? The passage suggests that residents' opposition to new trees in some neighborhoods is based partly on
+A) a dislike of shade
+B) allergies to pollen
+C) concern that greening could make the neighborhood more expensive to live in
+D) a preference for parks
+E) the cost of watering
+* C
+> They fear rents will rise and push them out.
+- A: Not stated.
+- B: Not stated.
+- D: Not stated.
+- E: Not stated as a reason for opposition.
+
+=== rc17-5 | RS | 5
+? Which one of the following, if true, would most strengthen the author's conclusion in the last paragraph?
+A) Trees grow faster in warm climates.
+B) Many cities have tree-planting programs.
+C) Air conditioning use is rising.
+D) Parks are expensive.
+E) In a city that ran two planting programs in similar neighborhoods, trees in the program that hired and consulted residents survived at twice the rate of trees in the program that did not.
+* E
+> A controlled-like comparison favoring partnership.
+- A: Irrelevant.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+
+=== rc17-6 | RO | 3
+? Which one of the following best describes the organization of the passage?
+A) A theory is proposed and rejected.
+B) A history of tree planting is traced.
+C) Two opposing views are compared without resolution.
+D) A problem and its unequal effects are described, a common remedy is evaluated, and the conditions for the remedy's success are identified.
+E) A series of statistics is presented without interpretation.
+* D
+> Problem, consequences, remedy and its pitfalls, conditions for success.
+- A: No theory is rejected.
+- B: Not a history.
+- C: The author reaches a conclusion.
+- E: Interpreted throughout.
+
+=== rc17-7 | RA | 3
+? The author's attitude toward tree planting as a remedy for urban heat is best described as
+A) supportive, with the qualification that how programs are carried out matters greatly
+B) dismissive
+C) uncertain whether trees cool the air at all
+D) opposed because of displacement
+E) neutral
+* A
+> "Real merits," but success depends on arrangements.
+- B: Not dismissive.
+- C: The author says trees cool.
+- D: Not opposed.
+- E: Takes a position.

@@ -1,0 +1,452 @@
+=== fl-037 | FL | 2 | SRC
+Councilor Byrne argues that the city's water rates should be raised to pay for pipe repairs. But Byrne voted against the last rate increase, so his argument should be rejected.
+? The reasoning above is flawed because it
+A) assumes that pipe repairs are unnecessary
+B) relies on a claim about water rates that is not supported
+C) rejects an argument on the grounds that the person making it has acted inconsistently with it
+D) treats a past vote as a promise about future votes
+E) assumes that all councilors vote the same way
+* C
+> Whether Byrne was consistent says nothing about whether his current argument is sound.
+- A: The argument says nothing about the need for repairs.
+- B: No claim about rates is offered as support.
+- D: The argument doesn't predict Byrne's votes.
+- E: Other councilors aren't mentioned.
+
+=== fl-038 | FL | 3 | NUM
+Hospital administrator: Last year, 60 percent of the patients treated in our emergency room arrived by ambulance, compared with 40 percent the year before. So more patients arrived by ambulance last year than the year before.
+? The administrator's reasoning is flawed because it
+A) fails to consider that the total number of emergency patients may have fallen
+B) assumes that ambulances are the safest way to reach the hospital
+C) relies on figures from too short a period
+D) confuses the number of ambulances with the number of trips
+E) presumes that every patient needed emergency care
+* A
+> A larger share of a smaller total could be fewer people. Percentages alone can't show a rise in number.
+- B: Safety isn't discussed.
+- C: Two years is enough for this comparison; the flaw is elsewhere.
+- D: Trips aren't mentioned.
+- E: Need isn't at issue.
+
+=== fl-039 | FL | 3
+Inventor: No one has ever proved that my engine design cannot work. Therefore it will work.
+? The inventor's reasoning is most vulnerable to criticism on the grounds that it
+A) appeals to the inventor's own authority
+B) uses a key term in two different senses
+C) generalizes from too few cases
+D) presupposes the truth of what it sets out to prove
+E) treats the lack of proof that a claim is false as proof that it is true
+* E
+> An absence of disproof isn't proof.
+- A: The inventor doesn't cite his expertise.
+- B: No term shifts.
+- C: No cases are cited.
+- D: Close, but the argument does offer a (bad) reason, not a restatement.
+
+=== fl-040 | FL | 3 | CON
+To qualify for the scholarship, an applicant must have a grade average above 3.5. Lucia has a grade average of 3.8, so she will receive the scholarship.
+? Which one of the following most accurately describes the flaw in the argument?
+A) It assumes that Lucia applied for the scholarship.
+B) It treats a requirement for receiving the scholarship as if it guaranteed receiving it.
+C) It fails to consider that grade averages can change.
+D) It overlooks the possibility that the scholarship has other names.
+E) It presumes that the scholarship committee is fair.
+* B
+> A high grade average is necessary, not sufficient. Other requirements may apply, and others may compete.
+- A: Even if she applied, the conclusion still wouldn't follow; the deeper flaw is B.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Fairness isn't the issue.
+
+=== fl-041 | FL | 2 | SRC
+Ads for the Restwell mattress feature Olympic swimmer Kai Moreno, who says it is the most comfortable mattress made. So the Restwell must be the most comfortable mattress available.
+? The reasoning above is flawed because it
+A) assumes that swimmers sleep more than other people
+B) presumes that a mattress's price reflects its quality
+C) relies on a claim that contradicts itself
+D) treats the endorsement of someone with no special expertise about mattresses as strong evidence
+E) fails to say how many mattresses Moreno has tried
+* D
+> Athletic fame gives no special authority on mattresses, and a paid endorser has reason to praise.
+- A: Not assumed.
+- B: Price isn't mentioned.
+- C: No contradiction.
+- E: A detail; the core flaw is the inappropriate authority.
+
+=== fl-042 | FL | 4 | CAU
+Sociologist: Neighborhoods with more coffee shops have higher average incomes. So the city could raise incomes in poor neighborhoods by encouraging coffee shops to open there.
+? The sociologist's reasoning is flawed because it
+A) fails to consider that coffee shops may open where incomes are already high, rather than causing incomes to rise
+B) assumes that all residents of a neighborhood earn the same income
+C) relies on information about too few neighborhoods
+D) treats a recommendation as if it were a fact
+E) overlooks the possibility that coffee shops sell other products
+* A
+> Coffee shops may follow money rather than create it: the causation may run the other way.
+- B: Averages don't require equal incomes.
+- C: No sample size is given.
+- D: The recommendation is the conclusion, properly labeled.
+- E: Irrelevant.
+
+=== fl-043 | FL | 3
+Each brick in this wall weighs less than two kilograms. So the wall itself must be light enough for one person to lift.
+? Which one of the following most accurately describes the flaw in the reasoning above?
+A) It infers that a whole has a property because each of its parts has that property.
+B) It assumes that every wall is made of bricks.
+C) It confuses weight with size.
+D) It fails to say how many people would lift the wall.
+E) It relies on an inaccurate measurement.
+* A
+> Light parts can add up to a very heavy whole.
+- B: Only this wall is discussed.
+- C: Size isn't mentioned.
+- D: Irrelevant.
+- E: The measurement is not questioned.
+
+=== fl-044 | FL | 4 | TERM
+Philosopher: A theory is scientific only if it could be shown false by observation. Economic theory is often shown false by observation, since economists' forecasts are frequently wrong. Therefore economic theory is highly scientific.
+? The philosopher's argument is flawed because it
+A) relies on a definition of "scientific" that most scientists reject
+B) generalizes from a few economists to all economists
+C) treats a condition that a theory could be shown false as though actually being shown false made a theory more scientific
+D) attacks economists rather than their theories
+E) assumes that economists' forecasts are always wrong
+* C
+> "Could be shown false" is a minimum condition. Being shown false repeatedly doesn't make a theory more scientific; it suggests the theory is wrong.
+- A: The definition isn't challenged in the argument.
+- B: The argument talks about economic theory generally.
+- D: No personal attack.
+- E: "Frequently" isn't "always."
+
+=== fl-045 | FL | 3 | SAM
+A survey of people at a public library found that 82 percent read at least one book a month. So the town's residents are avid readers.
+? The reasoning above is flawed because it
+A) fails to define "avid"
+B) does not say how many books the respondents read
+C) treats a library as a public institution
+D) confuses reading with buying books
+E) draws a conclusion about a whole town from a group especially likely to read
+* E
+> People surveyed at a library are not typical of the town; they're there because they read.
+- A: A minor vagueness, not the main flaw.
+- B: "At least one a month" is given.
+- C: It is a public institution.
+- D: Buying isn't mentioned.
+
+=== fl-046 | FL | 4
+Coach: Either we hire a new defensive coordinator or our team will keep losing. Since the owner refuses to hire a new coordinator, the team will keep losing.
+? The coach's reasoning is most vulnerable to criticism on the grounds that it
+A) relies on the owner's refusal, which may change
+B) presumes without justification that only two options exist
+C) blames the team's losses on the players
+D) fails to say what the defensive coordinator does
+E) assumes the conclusion it is trying to prove
+* B
+> Other changes, such as new players or a new offense, could also stop the losing.
+- A: The argument takes the refusal as given; that's not the flaw.
+- C: Players aren't blamed.
+- D: Irrelevant.
+- E: The argument isn't circular.
+
+=== fl-047 | FL | 3 | VAL
+Some people say we should not eat meat because animals suffer in factory farms. But humans suffer in many ways too, and no one says we should stop eating to end human suffering. So the argument against eating meat fails.
+? The reasoning is flawed in that it
+A) relies on a statistic that is unsupported
+B) concedes the point it is trying to refute
+C) appeals to emotion rather than reason
+D) assumes that animals do not suffer
+E) responds to a position by attacking a claim the position does not make
+* E
+> The vegetarian argument is that eating meat causes suffering; it isn't that eating causes all suffering. The reply addresses a distorted version.
+- A: No statistic is given.
+- B: The concession about suffering doesn't concede the conclusion.
+- C: No emotional appeal is made.
+- D: Not assumed.
+
+=== fl-048 | FL | 3 | NUM
+Investor: Shares of Calder Corp. have risen in price every year for the past eight years. So buying Calder shares now is a safe way to make money.
+? The investor's reasoning is flawed because it
+A) assumes that a past trend will continue without giving reason to think so
+B) confuses a company's size with its profitability
+C) relies on information about other companies
+D) fails to consider that some investors sold Calder shares
+E) presupposes that the investor owns Calder shares
+* A
+> Past rises guarantee nothing about the future.
+- B: Size isn't mentioned.
+- C: Only Calder is discussed.
+- D: Sales by others don't affect the flaw.
+- E: Ownership isn't relevant.
+
+=== fl-049 | FL | 4 | CAU
+Medical columnist: Patients who take the newer blood-pressure drug Vaxolin have more heart problems than patients who take older drugs. So doctors should stop prescribing Vaxolin.
+? The columnist's reasoning is flawed because it
+A) fails to consider that Vaxolin may be more expensive
+B) presumes that all blood-pressure drugs work the same way
+C) overlooks the possibility that doctors prescribe Vaxolin mainly to patients whose heart problems are already more severe
+D) assumes that older drugs have no side effects
+E) relies on the testimony of doctors who prefer older drugs
+* C
+> If sicker patients get Vaxolin, the difference reflects who takes it, not what it does.
+- A: Cost isn't the argument's concern.
+- B: Not assumed.
+- D: Not assumed.
+- E: No testimony is cited.
+
+=== fl-050 | FL | 2
+Vegetables are healthy. Potato chips are made from potatoes, a vegetable. So potato chips are healthy.
+? The reasoning above is flawed because it
+A) relies on a definition of "vegetable" that is too narrow
+B) presumes that what is true of a source material remains true after it has been processed
+C) generalizes from one vegetable to all vegetables
+D) assumes that healthy food tastes good
+E) confuses potatoes with other vegetables
+* B
+> Frying and salting change what the potato is like; the healthiness of the source doesn't carry over.
+- A: The definition isn't the problem.
+- C: No such generalization.
+- D: Taste isn't mentioned.
+- E: No confusion of vegetables.
+
+=== fl-051 | FL | 4 | TERM
+Editorial: The governor promised that the new budget would not raise taxes. Yet the budget raises the fee for driver's licenses. So the governor broke his promise.
+? The editorial's reasoning is most vulnerable to criticism on the grounds that it
+A) assumes that the governor wrote the budget himself
+B) ignores the possibility that the governor did not mean what he said
+C) takes for granted, without argument, that a license fee counts as a tax
+D) fails to consider whether the fee increase is justified
+E) generalizes from one budget to all budgets
+* C
+> Whether a fee is a "tax" is exactly what's disputable; the editorial treats it as settled.
+- A: Authorship isn't the issue.
+- B: The editorial takes the promise at face value, which is fair.
+- D: Justification isn't the question.
+- E: Only one budget is discussed.
+
+=== fl-052 | FL | 3
+Every student in the advanced class passed the state exam. Therefore the advanced class must have excellent teaching.
+? The argument is flawed because it
+A) assumes that the state exam is difficult
+B) relies on a small sample
+C) confuses passing with excelling
+D) overlooks the possibility that the students were placed in the class because they were already strong
+E) presumes that all teachers in the school are excellent
+* D
+> Advanced students would likely pass with or without excellent teaching.
+- A: Difficulty matters less than who was tested.
+- B: Size isn't the key issue.
+- C: The conclusion is about teaching, not grades.
+- E: Other teachers aren't mentioned.
+
+=== fl-053 | FL | 5 | CON
+Some members of the hiking club are also members of the photography club. All members of the photography club own cameras. So some people who own cameras are not members of the hiking club.
+? The reasoning is flawed because the conclusion
+A) does not follow even if every premise is true, since it is possible that every camera owner is in the hiking club
+B) contradicts the first premise
+C) relies on the assumption that hiking requires a camera
+D) is merely a restatement of the second premise
+E) fails to consider people who belong to neither club
+* A
+> The premises show some hikers own cameras; they say nothing that rules out every camera owner being a hiker.
+- B: The conclusion doesn't contradict it.
+- C: Not assumed.
+- D: It isn't a restatement.
+- E: Considering them wouldn't fix the gap.
+
+=== fl-054 | FL | 3 | ANA
+Critic: Music lessons should be required in every school. After all, physical education is required, and music, like exercise, is something people enjoy.
+? The critic's argument is most vulnerable to criticism on the grounds that it
+A) ignores the cost of music lessons
+B) assumes that all students enjoy music
+C) relies on a similarity between music and physical education that is not the reason physical education is required
+D) confuses requirements with recommendations
+E) fails to explain what music lessons involve
+* C
+> Physical education is required for health, not because people enjoy it. Shared enjoyment doesn't carry the requirement over.
+- A: Cost is a practical point, not the reasoning flaw.
+- B: Even granting it, the analogy fails.
+- D: Not confused.
+- E: Not needed.
+
+=== fl-055 | FL | 4
+Lawyer: My client could not have stolen the painting. He was seen at a restaurant across town at nine o'clock, and the theft happened sometime that evening.
+? The lawyer's reasoning is flawed because it
+A) relies on a witness who may be biased
+B) fails to establish that the theft occurred at or near nine o'clock
+C) presumes that the client could not have hired someone else
+D) assumes that the restaurant is far from the museum
+E) attacks the prosecution rather than presenting evidence
+* B
+> An alibi for nine o'clock doesn't cover the rest of the evening.
+- A: No witness credibility issue is raised.
+- C: The claim is that he couldn't have stolen it himself; hiring is a different charge.
+- D: "Across town" is given.
+- E: Evidence is presented.
+
+=== fl-056 | FL | 3 | VAL
+Columnist: People who oppose the new stadium say it will cost taxpayers too much. But these same people happily pay to see movies, which are far more expensive per hour than a stadium seat. So their objection is insincere.
+? The columnist's reasoning is flawed because it
+A) fails to compare the stadium's cost with its benefits
+B) relies on an analogy with movies that is accurate
+C) assumes that most taxpayers oppose the stadium
+D) confuses people's spending on themselves by choice with an expense imposed on all taxpayers
+E) assumes the stadium will be built
+* D
+> Choosing to buy a ticket is different from being taxed for something one may never use.
+- A: The objection is about the opponents' sincerity, not about cost-benefit.
+- B: The analogy is the flaw, not a strength.
+- C: Not assumed.
+- E: Not relevant.
+
+=== fl-057 | FL | 4 | SAM
+The five funniest comedians I know all grew up with older siblings. So growing up with older siblings makes people funny.
+? Which one of the following most accurately describes the flaw?
+A) It confuses humor with intelligence.
+B) It relies on the speaker's personal judgment about who is funny.
+C) It assumes that older siblings are funny.
+D) It fails to consider that most people have siblings.
+E) It draws a general causal conclusion from a handful of cases without considering whether unfunny people also have older siblings
+* E
+> Five cases, with no comparison group, can't establish a cause.
+- A: Intelligence isn't mentioned.
+- B: A weakness, but not the central flaw.
+- C: Not assumed.
+- D: Part of the issue, but E describes it fully.
+
+=== fl-058 | FL | 3 | CAU
+Since the factory opened near Lake Carver, the lake's fish population has declined. The factory therefore must be polluting the lake.
+? The argument is flawed because it
+A) assumes the factory produces waste
+B) fails to consider other possible causes of the decline, such as overfishing
+C) relies on a premise that cannot be verified
+D) presupposes that fish are the lake's only wildlife
+E) confuses a factory's size with its output
+* B
+> Sequence alone doesn't establish cause.
+- A: Even if it does, the flaw is ignoring alternatives.
+- C: Fish counts can be verified.
+- D: Not assumed.
+- E: Not relevant.
+
+=== fl-059 | FL | 5 | NUM
+Report: Drivers aged 16 to 20 were involved in 12 percent of all accidents in the state last year, though they make up only 8 percent of licensed drivers. Drivers aged 21 to 25 were involved in 15 percent of all accidents. So drivers aged 21 to 25 are more accident-prone than drivers aged 16 to 20.
+? The report's reasoning is flawed because it
+A) relies on accident data from only one year
+B) assumes that young drivers drive more than older drivers
+C) fails to consider what share of licensed drivers are aged 21 to 25
+D) confuses accidents with injuries
+E) assumes that every accident involves one driver
+* C
+> Without the 21-25 group's share of drivers, its share of accidents can't show a higher rate.
+- A: One year is a limit, but not the key flaw.
+- B: Not assumed.
+- D: Injuries aren't discussed.
+- E: Irrelevant.
+
+=== fl-060 | FL | 3
+Kara: The new manager is bound to be good. She was hired by the board, and the board always hires competent people.
+Leo: How do you know the board always hires competent people?
+Kara: Because every manager they've hired has been good.
+? Kara's reasoning is flawed in that it
+A) relies on the opinion of the board
+B) fails to say what makes a manager good
+C) assumes that past managers are similar to the new one
+D) uses as evidence a claim that depends on what is being concluded
+E) ignores the possibility that the board will change
+* D
+> "Every manager they've hired has been good" includes the new manager, so it assumes what it sets out to show.
+- A: She cites the board's record, not its opinion.
+- B: Vagueness is not the main flaw.
+- C: A weakness, but the circularity is the problem.
+- E: Not relevant.
+
+=== fl-061 | FL | 4 | VAL
+Activist: The proposal to build a dam must be rejected. Its supporters admit that it would flood some farmland, and anything that harms farmers is wrong.
+? The activist's reasoning is flawed because it
+A) relies on a principle so broad that it would condemn almost any public project
+B) assumes that the dam's supporters are farmers
+C) fails to say how much farmland would be flooded
+D) attacks the supporters rather than the dam
+E) confuses farmland with forest
+* A
+> Nearly every project harms someone; a principle that forbids any harm to farmers proves too much.
+- B: Not assumed.
+- C: Amount doesn't fix the principle.
+- D: The supporters aren't attacked.
+- E: Forest isn't mentioned.
+
+=== fl-062 | FL | 3 | TERM
+Ad: Our juice is "all natural." Arsenic and hemlock are also natural, so "natural" doesn't mean safe. But since our juice is all natural, you can trust it's good for you.
+? Which one of the following describes a flaw in the ad's reasoning?
+A) It relies on a definition of "juice" that is unclear.
+B) It concludes that the juice is good for you on grounds the ad itself has shown to be insufficient.
+C) It assumes that customers prefer natural products.
+D) It compares juice to poisons.
+E) It fails to list the juice's ingredients.
+* B
+> The ad admits "natural" doesn't mean safe, then uses "natural" as its reason for safety.
+- A: "Juice" isn't the problem.
+- C: Not assumed.
+- D: That comparison is the ad's own concession, not the flaw itself.
+- E: Omission isn't a reasoning flaw.
+
+=== fl-063 | FL | 4
+Biologist: We have found no fossils of the giant beetle in rocks older than ten million years. So the giant beetle first appeared about ten million years ago.
+? The biologist's reasoning is most vulnerable to criticism on the grounds that it
+A) relies on dating methods that may be inaccurate
+B) assumes that all beetles leave fossils
+C) assumes that the beetle has not changed since it appeared
+D) fails to consider that the beetle may have existed earlier in places or conditions where fossils did not form or have not been found
+E) uses the term "giant" vaguely
+* D
+> An empty fossil record may reflect what was preserved or searched, not what existed.
+- A: Questioning premises isn't the reasoning flaw.
+- B: Close, but D captures the gap more precisely.
+- C: Not relevant.
+- E: Not relevant.
+
+=== fl-064 | FL | 3
+Restaurant critic: The Willow serves the best food in town. Its chef trained in Paris, and Paris has the finest cooking schools in the world.
+? The critic's reasoning is flawed because it
+A) assumes that training at a fine school guarantees excellent cooking
+B) relies on the opinions of Parisians
+C) fails to describe the Willow's menu
+D) assumes that Paris is a city
+E) confuses the chef with the owner
+* A
+> Good training doesn't guarantee the best food; others may cook better.
+- B: Not cited.
+- C: Omission isn't the flaw.
+- D: Trivial.
+- E: Not relevant.
+
+=== fl-065 | FL | 4 | CAU
+Most people who win the lottery report being happier a year later than before they won. So becoming rich makes people happier.
+? The reasoning is flawed because it
+A) relies on self-reports, which are always unreliable
+B) assumes that lottery winners were unhappy before
+C) generalizes from lottery winners, who receive sudden windfalls, to everyone who becomes rich by any means
+D) fails to say how much the winners won
+E) assumes that happiness can be measured
+* C
+> A sudden windfall may differ from gradually earned wealth in its effects.
+- A: "Always" is too strong; and this isn't the main flaw.
+- B: Not assumed.
+- D: Amount doesn't fix the flaw.
+- E: The argument relies on reports, which is reasonable.
+
+=== fl-066 | FL | 3 | SRC
+Ming: The study showing that the new drug works was funded by the company that makes it.
+Ortiz: So the study's results are false.
+? Ortiz's reasoning is flawed because it
+A) assumes that drug companies never fund honest research
+B) concludes that a claim is false merely because its source has a possible motive for making it
+C) relies on a study that has not been published
+D) fails to say how much the study cost
+E) confuses the drug with the company
+* B
+> A conflict of interest is a reason to scrutinize results, not proof they are false.
+- A: Close, but Ortiz's leap is from motive to falsity, which B states.
+- C: Publication isn't mentioned.
+- D: Irrelevant.
+- E: No such confusion.

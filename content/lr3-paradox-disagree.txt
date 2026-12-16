@@ -1,0 +1,719 @@
+=== pi-013 | PI | 3
+Umbrella sales in Dalton rose sharply last year, even though Dalton had less rain than usual.
+? Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A) Umbrellas are inexpensive.
+B) Dalton has many shops that sell umbrellas.
+C) Most umbrellas sold in Dalton are made overseas.
+D) Umbrella sales fell in the year before.
+E) Last summer was unusually hot in Dalton, and a widely advertised compact umbrella was marketed as a sun shade.
+* E
+> People bought umbrellas for sun, not rain.
+- A: Doesn't explain the rise.
+- B: Doesn't explain a change.
+- C: Irrelevant.
+- D: A weak rebound story at best.
+
+=== pi-014 | PI | 4 | CAU
+Patients who have surgery at Elm Hospital on weekends have lower complication rates than patients who have surgery there on weekdays, even though the hospital has fewer staff on weekends.
+? Which one of the following, if true, most helps to explain this?
+A) Weekend staff work longer shifts.
+B) Weekend patients pay higher fees.
+C) Surgeons prefer to work on weekdays.
+D) Elm schedules only simple, routine operations on weekends; complex operations are done on weekdays.
+E) Complications are often reported late.
+* D
+> Easier cases on weekends naturally have fewer complications.
+- A: Would make weekends worse.
+- B: Irrelevant.
+- C: Irrelevant.
+- E: Applies to both.
+
+=== pi-015 | PI | 3
+The price of coffee beans rose 20 percent last year, but the Bean Street café did not raise the price of its coffee, and its profits rose.
+? Which one of the following, if true, most helps to explain how both could be true?
+A) Other cafés also kept their prices the same.
+B) Bean Street's customers are loyal.
+C) Bean Street uses premium beans.
+D) Coffee is Bean Street's most popular item.
+E) Last year Bean Street began selling pastries, which earn a much higher profit per sale than coffee, and pastry sales were strong.
+* E
+> A new, profitable product line raised profits despite higher bean costs.
+- A: Doesn't explain the profit rise.
+- B: Doesn't explain a rise.
+- C: Irrelevant.
+- D: Makes the puzzle harder.
+
+=== pi-016 | PI | 4 | NUM
+Reported shark attacks worldwide have risen over the past fifty years, yet shark populations have declined sharply over the same period.
+? Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A) Far more people swim, surf, and dive in the ocean now than fifty years ago.
+B) Many shark species are now protected.
+C) Most shark attacks are not fatal.
+D) Sharks live longer than once believed.
+E) Shark attacks are more common in warm waters.
+* A
+> More people in the water means more encounters even with fewer sharks.
+- B: Explains neither trend.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== pi-017 | PI | 3
+Restaurant critics have given Tavola poor reviews, yet Tavola is full almost every night.
+? Which one of the following, if true, most helps to explain this?
+A) Critics are harsh on most restaurants.
+B) Tavola is the only restaurant near the city's busy convention center that stays open late.
+C) Tavola's prices are high.
+D) The reviews appeared last year.
+E) Tavola's menu rarely changes.
+* B
+> Location and hours bring diners regardless of reviews.
+- A: Doesn't explain why Tavola is full.
+- C: Makes it harder.
+- D: Doesn't explain it.
+- E: Irrelevant.
+
+=== pi-018 | PI | 5
+In a study, people given a sugar pill described as a "powerful stimulant" said they felt more alert, but tests showed their reaction times did not improve. People given real caffeine without being told reported feeling no more alert, yet their reaction times improved.
+? Which one of the following, if true, most helps to explain the results?
+A) Caffeine is a weak stimulant.
+B) Sugar pills sometimes improve health.
+C) The reaction-time tests were unreliable.
+D) How alert people say they feel depends largely on what they expect, while reaction time reflects actual physical effects.
+E) Many people dislike swallowing pills.
+* D
+> Feelings followed expectations; performance followed the drug.
+- A: Caffeine did have an effect.
+- B: Irrelevant.
+- C: Would undercut, not explain.
+- E: Irrelevant.
+
+=== pi-019 | PI | 3 | PLAN
+After the town of Linden doubled its downtown parking fines, the number of parking tickets issued downtown rose.
+? Which one of the following, if true, most helps to explain this?
+A) Drivers complained about the higher fines.
+B) The fines had been low before.
+C) Downtown is busy.
+D) The town's revenue from fines rose.
+E) When it doubled the fines, the town also hired more parking officers and began enforcing the rules in the evenings.
+* E
+> More enforcement catches more violations, even if fewer people park illegally.
+- A: Irrelevant.
+- B: Doesn't explain more tickets.
+- C: Doesn't explain a change.
+- D: A consequence, not an explanation.
+
+=== pi-020 | PI | 4
+Mountain villages in Tessaly have colder winters than its lowland villages, yet mountain households spend less on heating.
+? Which one of the following, if true, most helps to explain this?
+A) Mountain houses are built of thick stone and set partly into hillsides, which hold heat far better than the wooden houses of the lowlands.
+B) Mountain villages are smaller.
+C) Lowland winters are rainy.
+D) Heating fuel costs the same everywhere in Tessaly.
+E) Mountain residents are older on average.
+* A
+> Better-insulated houses need less heating.
+- B: Village size doesn't affect household spending.
+- C: Irrelevant.
+- D: Removes one explanation but adds none.
+- E: Older people often need more heat.
+
+=== pi-021 | PI | 3 | CAU
+Children at Arden School who stay at school for lunch are healthier on average than those who go home for lunch, even though nutritionists rate the school's lunches as less healthy than typical home lunches.
+? Which one of the following, if true, most helps to explain this?
+A) School lunches are inexpensive.
+B) Parents prefer home lunches.
+C) Children who stay at school for lunch take part in a daily lunchtime sports program, which children who go home miss.
+D) Nutritionists disagree about lunches.
+E) The school's menu changes weekly.
+* C
+> Daily exercise could outweigh a less healthy lunch.
+- A: Irrelevant.
+- B: Irrelevant.
+- D: Doesn't explain the health gap.
+- E: Irrelevant.
+
+=== pi-022 | PI | 4
+The city's bike-share program has more members than ever, but the number of bike-share trips has fallen.
+? Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A) The bikes are well maintained.
+B) Bike-share fares are lower than bus fares.
+C) Bikes are inexpensive to replace.
+D) Many members joined during a free-membership promotion and rarely use the bikes, while some frequent riders bought bikes of their own.
+E) The city added new stations.
+* D
+> Membership grew with infrequent users while heavy users left.
+- A: Would increase trips.
+- B: Would increase trips.
+- C: Irrelevant.
+- E: Would increase trips.
+
+=== pi-023 | PI | 3
+Fewer tourists have visited the coastal town of Gerra each year for five years, yet the occupancy rate of Gerra's hotels has risen.
+? Which one of the following, if true, most helps to explain this?
+A) Hotel prices in Gerra have risen.
+B) Several of Gerra's hotels have closed or become apartment buildings during the period.
+C) Gerra's beach is popular.
+D) Tourists increasingly prefer cities.
+E) Most tourists come in summer.
+* B
+> Fewer rooms means a higher share are full.
+- A: Would lower occupancy.
+- C: Doesn't explain the change.
+- D: Explains fewer tourists, not higher occupancy.
+- E: Irrelevant.
+
+=== pi-024 | PI | 5 | NUM
+Over the past decade, the average score on Norland's driving test has risen, but the share of test takers who pass has fallen.
+? Which one of the following, if true, most helps to explain this?
+A) More people took the test.
+B) The test got longer.
+C) Practice tests became widely available.
+D) Younger people took the test.
+E) The score needed to pass was raised substantially during the decade.
+* E
+> Scores can rise while fewer clear a much higher bar.
+- A: Doesn't explain the gap.
+- B: Doesn't explain it.
+- C: Explains higher scores, not lower passing.
+- D: Doesn't explain it.
+
+=== pi-025 | PI | 3 | CAU
+A new drug lowers cholesterol in nearly every patient who takes it. Yet in a large trial, patients taking the drug had no fewer heart attacks than patients taking a placebo.
+? Which one of the following, if true, most helps to resolve the apparent discrepancy?
+A) The drug also raises blood pressure, which increases the risk of heart attack.
+B) The drug is expensive.
+C) Most patients in the trial were older.
+D) Cholesterol is measured with a blood test.
+E) The trial lasted five years.
+* A
+> A harmful side effect could cancel out the benefit.
+- B: Irrelevant.
+- C: Applies to both groups.
+- D: Irrelevant.
+- E: Long enough to see effects.
+
+=== pi-026 | PI | 4
+After the Kelso factory installed equipment that cut its air pollution in half, complaints from nearby residents about smells from the factory increased.
+? Which one of the following, if true, most helps to explain this?
+A) Nearby residents are wealthy.
+B) The factory expanded its workforce.
+C) The new equipment releases small amounts of a harmless gas that has a strong odor.
+D) Residents are worried about their health.
+E) The factory is old.
+* C
+> Less pollution overall, but a new smell.
+- A: Irrelevant.
+- B: Irrelevant.
+- D: Doesn't explain more smell complaints.
+- E: Irrelevant.
+
+=== pi-027 | PI | 3
+Last year the number of people in Port Vale with library cards fell, but the number of books checked out of the library rose.
+? Which one of the following, if true, most helps to explain this?
+A) The library opened a café.
+B) Library cards are free.
+C) Port Vale's population fell.
+D) The library raised the number of books each cardholder may borrow at once from 5 to 20, and many frequent readers took advantage.
+E) E-books became more popular.
+* D
+> Fewer cardholders, each borrowing more.
+- A: Doesn't explain more checkouts.
+- B: Irrelevant.
+- C: Explains fewer cards only.
+- E: Would reduce checkouts.
+
+=== pi-028 | PI | 4 | SAM
+Surveys show that most residents of Corin consider their city unsafe, yet Corin's crime rate is among the lowest in the country.
+? Which one of the following, if true, most helps to explain this?
+A) Many Corin residents travel often.
+B) Corin's local news outlets devote far more coverage to crime than outlets in other cities do.
+C) Corin's police force is small.
+D) Corin's population is growing.
+E) Crime surveys are common.
+* B
+> Heavy coverage can make crime seem common.
+- A: Irrelevant.
+- C: Doesn't explain the perception.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== pi-029 | PI | 2
+The Halden museum cut its admission price in half, yet its total revenue from admissions rose.
+? Which one of the following, if true, most helps to explain this?
+A) The museum added new exhibits.
+B) Prices at other museums rose.
+C) The museum is old.
+D) Members get in free.
+E) Attendance more than doubled after the price cut.
+* E
+> More than twice as many visitors at half the price means more revenue.
+- A: Might raise attendance, but doesn't settle the arithmetic.
+- B: Doesn't explain the rise.
+- C: Irrelevant.
+- D: Irrelevant.
+
+=== pi-030 | PI | 4 | CAU
+Studies show that people who use sunscreen regularly have higher rates of skin cancer than people who rarely use it.
+? Which one of the following, if true, most helps to explain this?
+A) People who use sunscreen regularly tend to spend far more time in strong sun than people who rarely use it.
+B) Sunscreen is expensive.
+C) Some sunscreens are scented.
+D) Skin cancer is common.
+E) Dermatologists recommend sunscreen.
+* A
+> Heavy sun exposure explains both sunscreen use and cancer.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Irrelevant.
+- E: Irrelevant.
+
+=== px-018 | PX | 3
+Dana: The library should stay open later. Many students study at night.
+Eli: Many students do study at night, but they do it at home, where they have their own computers. Few of them would come to the library.
+? Dana and Eli disagree over whether
+A) many students study at night
+B) students have computers at home
+C) the library needs more computers
+D) staying open later would serve many students
+E) the library is too small
+* D
+> Dana's argument assumes later hours would be used; Eli denies it.
+- A: Both agree.
+- B: Dana doesn't address it.
+- C: Neither addresses it.
+- E: Neither addresses it.
+
+=== px-019 | PX | 4 | VAL
+Ruth: Zoos should be closed. Animals suffer in captivity.
+Paul: Some animals do suffer in captivity, but modern zoos with large natural enclosures give animals good lives while protecting endangered species.
+? Ruth and Paul disagree over whether
+A) some animals suffer in captivity
+B) modern zoos protect endangered species
+C) animals have feelings
+D) zoo enclosures are large
+E) zoos should be closed
+* E
+> Ruth says close them; Paul defends them.
+- A: Both agree.
+- B: Ruth doesn't address it.
+- C: Neither addresses it.
+- D: Ruth doesn't address it.
+
+=== px-020 | PX | 3 | CAU
+Kim: We lost because the referee made bad calls.
+Ola: The referee made a few bad calls, but they hurt both teams. We lost because we missed too many shots.
+? Kim and Ola disagree over whether
+A) the referee's calls caused the loss
+B) the referee made bad calls
+C) the team missed many shots
+D) referees should be replaced
+E) the other team played well
+* A
+> Kim blames the calls; Ola doesn't.
+- B: Both agree.
+- C: Kim doesn't address it.
+- D: Neither addresses it.
+- E: Neither addresses it.
+
+=== px-021 | PX | 4 | CAU
+Lin: The decline in teen smoking is due to higher cigarette taxes.
+Mars: Higher taxes helped a little, but the main cause was school programs teaching the dangers of smoking.
+? Lin and Mars disagree about
+A) whether teen smoking has declined
+B) whether higher taxes reduced teen smoking at all
+C) what was mainly responsible for the decline in teen smoking
+D) whether school programs exist
+E) whether taxes should rise further
+* C
+> Both credit taxes to some degree, but they disagree about the main cause.
+- A: Both agree.
+- B: Mars says taxes helped a little.
+- D: Lin doesn't address it.
+- E: Neither addresses it.
+
+=== px-022 | PX | 5 | VAL
+Ines: A museum should display any work of real artistic merit, however many people it offends.
+Raul: A museum funded by taxpayers has a duty to all of them. It may display work that offends a few, but it should not display work that most of them would find offensive.
+? Ines and Raul disagree over whether
+A) museums should display challenging art
+B) a taxpayer-funded museum should display a work of real artistic merit that most taxpayers would find offensive
+C) museums are funded by taxpayers
+D) art can offend people
+E) a museum may display work that offends a few people
+* B
+> Ines says yes, however many are offended; Raul says no if most would be.
+- A: Both seem to allow it.
+- C: Ines doesn't address it.
+- D: Both accept it.
+- E: Both agree.
+
+=== px-023 | PX | 3
+Theo: Electric cars are better for the environment than gasoline cars.
+Ana: Not where electricity comes mainly from coal. In those regions, an electric car can cause more emissions over its life than a gasoline car.
+? Theo and Ana disagree about whether
+A) some electricity comes from coal
+B) electric cars cost more
+C) coal power produces emissions
+D) gasoline cars produce emissions
+E) electric cars are better for the environment than gasoline cars in every region
+* E
+> Theo's claim is general; Ana denies it holds everywhere.
+- A: Theo doesn't address it.
+- B: Neither addresses it.
+- C: Theo doesn't address it.
+- D: Neither disputes it.
+
+=== px-024 | PX | 4
+Marta: Homework in elementary school does little to improve learning, so it should be eliminated.
+Joel: It's true that homework does little for test scores at that age. But it teaches children to manage their time, which is worth a great deal.
+? Marta and Joel disagree over whether
+A) homework improves test scores in elementary school
+B) time management is valuable
+C) children dislike homework
+D) elementary school homework should be eliminated
+E) teachers assign too much homework
+* D
+> Joel implies it's worth keeping.
+- A: Both agree it does little.
+- B: Marta doesn't address it.
+- C: Neither addresses it.
+- E: Neither addresses it.
+
+=== px-025 | PX | 3
+Yuki: The new phone is the best on the market. It has the best camera.
+Ravi: Its camera is the best, but its battery barely lasts a day, so it isn't the best phone overall.
+? Yuki and Ravi disagree over whether
+A) the phone has the best camera
+B) the new phone is the best on the market
+C) battery life matters
+D) phones should last longer
+E) the phone is expensive
+* B
+> They agree on the camera but not the overall verdict.
+- A: Both agree.
+- C: Yuki doesn't address it.
+- D: Neither addresses it.
+- E: Neither addresses it.
+
+=== px-026 | PX | 4 | NUM
+Pell: Our town's population grew by 10 percent, so we need a new school.
+Gray: Nearly all of the growth came from retirees moving in. The number of school-age children hasn't changed.
+? The dialogue most strongly supports the claim that Pell and Gray disagree about whether
+A) the town's population growth creates a need for a new school
+B) the town's population grew by 10 percent
+C) retirees moved to the town
+D) the school is old
+E) retirees vote in local elections
+* A
+> Gray's point undercuts Pell's inference to a new school.
+- B: Gray accepts the growth.
+- C: Pell doesn't address it.
+- D: Neither addresses it.
+- E: Neither addresses it.
+
+=== px-027 | PX | 3 | SRC
+Ari: We can trust the report. It was written by experts.
+Bea: Those experts were paid by the company whose product they evaluated, so we should be cautious about it.
+? Ari and Bea disagree over whether
+A) experts wrote the report
+B) the company paid the experts
+C) the report can be trusted without further scrutiny
+D) the product is good
+E) experts are always biased
+* C
+> Ari says trust it; Bea says be cautious.
+- A: Bea doesn't dispute it.
+- B: Ari doesn't address it.
+- D: Neither addresses it.
+- E: Bea doesn't go that far.
+
+=== px-028 | PX | 4
+Nora: Remote workers are less productive, because they are distracted at home.
+Sam: Some are distracted, but studies show remote workers complete more tasks on average than office workers.
+? Nora and Sam disagree about whether
+A) some remote workers are distracted at home
+B) the studies are reliable
+C) offices are distracting
+D) remote work should be allowed
+E) remote workers are less productive than office workers
+* E
+> Nora says less productive; Sam says more.
+- A: Both agree.
+- B: Nora doesn't address it.
+- C: Neither addresses it.
+- D: Neither addresses it.
+
+=== px-029 | PX | 5
+Hana: Learning a dead language like Latin is a waste of time for most students. Their time would be better spent on a living language they might actually use.
+Oscar: Latin's value isn't in speaking it. Studying its grammar sharpens reasoning skills that help in every subject.
+? Hana and Oscar disagree over whether
+A) students rarely speak Latin
+B) living languages are useful
+C) Latin grammar is difficult
+D) studying Latin is a waste of time for most students
+E) reasoning skills help in every subject
+* D
+> Oscar's reply denies that Latin is a waste.
+- A: Oscar seems to agree.
+- B: Oscar doesn't address it.
+- C: Neither addresses it.
+- E: Hana doesn't address it.
+
+=== px-030 | PX | 3
+Cole: We should hire Patel. She has the most experience.
+Dee: Experience matters, but Lee's interview showed far better judgment, and judgment matters more for this job.
+? Cole and Dee disagree over whether
+A) experience matters
+B) Patel should be hired
+C) Patel has the most experience
+D) Lee interviewed well
+E) judgment can be learned
+* B
+> Dee argues that Lee, not Patel, is the better hire.
+- A: Both agree.
+- C: Dee doesn't dispute it.
+- D: Cole doesn't address it.
+- E: Neither addresses it.
+
+=== px-031 | PX | 4
+Vera: The festival was a success. Attendance doubled.
+Max: Attendance doubled, but the festival lost money for the first time, so it failed at what matters most.
+? Vera and Max disagree over whether
+A) the festival was a success
+B) attendance doubled
+C) the festival lost money
+D) attendance matters
+E) the festival should continue
+* A
+> Same facts, opposite verdicts.
+- B: Both agree.
+- C: Vera doesn't address it.
+- D: Neither denies it.
+- E: Neither addresses it.
+
+=== px-032 | PX | 3 | CAU
+Jo: The drought caused the crop failure.
+Lu: The drought played a part, but farms with irrigation did fine. The failure was mostly due to the lack of irrigation.
+? Jo and Lu disagree about
+A) whether there was a drought
+B) whether the drought played any part
+C) what was mainly responsible for the crop failure
+D) whether irrigated farms did well
+E) whether farms should irrigate
+* C
+> Jo blames the drought; Lu blames the lack of irrigation.
+- A: Both agree.
+- B: Lu grants it.
+- D: Jo doesn't address it.
+- E: Neither addresses it.
+
+=== mc-014 | MC | 3
+Some people call city gardens a luxury. But in neighborhoods without grocery stores, gardens are often the only source of fresh vegetables. And gardens give children a place to learn where food comes from. City gardens, then, are far from a luxury.
+? Which one of the following most accurately expresses the argument's main conclusion?
+A) Gardens supply fresh vegetables in some neighborhoods.
+B) Some people call city gardens a luxury.
+C) Gardens teach children where food comes from.
+D) Every neighborhood should have a garden.
+E) City gardens are not a luxury.
+* E
+> "Then" signals the conclusion; the other claims support it.
+- A: Premise.
+- B: The opposing view.
+- C: Premise.
+- D: Not argued.
+
+=== mc-015 | MC | 4
+The museum's plan to start charging admission is shortsighted. True, fees would raise revenue this year. But free admission is what draws the school groups and families who later become the museum's members and donors, and losing them would cost far more over time than the fees would bring in.
+? The main conclusion of the argument is that
+A) admission fees would raise revenue this year
+B) free admission draws school groups and families
+C) losing future members would cost more than fees bring in
+D) the museum's plan to charge admission is shortsighted
+E) the museum should seek more donors
+* D
+> The first sentence is supported by everything after it.
+- A: A concession.
+- B: Premise.
+- C: Premise.
+- E: Not argued.
+
+=== mc-016 | MC | 3
+Remote learning cannot fully replace classrooms. Students learn not only from lessons but from discussion with classmates, and online discussion rarely matches face-to-face exchange. Moreover, many students lack a quiet place to work at home.
+? Which one of the following most accurately expresses the main conclusion?
+A) Remote learning cannot fully replace classrooms.
+B) Students learn from discussion with classmates.
+C) Online discussion rarely matches face-to-face exchange.
+D) Many students lack a quiet place to work at home.
+E) Schools should invest more in classrooms.
+* A
+> The first sentence; the rest supports it.
+- B: Premise.
+- C: Premise.
+- D: Premise.
+- E: Not argued.
+
+=== mc-017 | MC | 4
+Critics say the new tax will hurt small businesses. But the tax applies only to firms with revenue above $10 million, and nearly every small business in the state earns far less. Larger firms may indeed pay more. But the critics' fear about small businesses is unfounded.
+? The argument's main conclusion is that
+A) the tax applies only to firms with revenue above $10 million
+B) nearly every small business earns less than $10 million
+C) the fear that the new tax will hurt small businesses is unfounded
+D) larger firms may pay more
+E) critics oppose all new taxes
+* C
+> The last sentence, supported by the revenue facts.
+- A: Premise.
+- B: Premise.
+- D: A concession.
+- E: Not stated.
+
+=== mc-018 | MC | 5
+Historians often credit the printing press with spreading literacy. Yet literacy rose only slowly for two centuries after printing appeared, and rose sharply only when governments began funding schools. Printing made books cheap, which mass literacy required. But it was public schooling, not printing, that made mass literacy happen.
+? Which one of the following most accurately expresses the main conclusion of the argument?
+A) Printing made books cheap.
+B) Literacy rose slowly after printing appeared.
+C) Historians credit the printing press with spreading literacy.
+D) Cheap books were necessary for mass literacy.
+E) Public schooling, rather than printing, brought about mass literacy.
+* E
+> The final sentence; the rest supports or qualifies it.
+- A: Premise.
+- B: Premise.
+- C: The view challenged.
+- D: A concession.
+
+=== mc-019 | MC | 3
+Bans on plastic bags are worth the inconvenience. Plastic bags last for centuries in landfills, clog storm drains, and kill marine animals. And reusable bags are cheap and quickly become a habit.
+? The main conclusion is that
+A) plastic bags last for centuries
+B) bans on plastic bags are worth the inconvenience
+C) reusable bags are cheap
+D) plastic bags kill marine animals
+E) reusable bags quickly become a habit
+* B
+> The first sentence; everything else supports it.
+- A: Premise.
+- C: Premise.
+- D: Premise.
+- E: Premise.
+
+=== mc-020 | MC | 4
+It is often assumed that dogs wag their tails only when they are happy. But researchers have found that dogs wag more to the right when they see their owners and more to the left when they see an unfamiliar, dominant dog. So tail wagging conveys a range of emotions, not happiness alone.
+? Which one of the following most accurately expresses the main conclusion?
+A) Tail wagging conveys a range of emotions, not happiness alone.
+B) Dogs wag their tails only when happy.
+C) Dogs wag to the right when they see their owners.
+D) Dogs wag to the left when they see unfamiliar dogs.
+E) Researchers study dogs' tails.
+* A
+> "So" introduces the conclusion; the research supports it.
+- B: The view rejected.
+- C: Evidence.
+- D: Evidence.
+- E: Background.
+
+=== mc-021 | MC | 3 | PLAN
+The city should not widen Route 4. Widening would take years and cost millions, and studies of similar roads show that traffic returns to its old levels within a few years as more people choose to drive.
+? The main conclusion of the argument is that
+A) widening Route 4 would take years
+B) widening would cost millions
+C) traffic on widened roads returns to old levels
+D) the city should not widen Route 4
+E) more people would choose to drive
+* D
+> The first sentence; the rest gives reasons.
+- A: Premise.
+- B: Premise.
+- C: Premise.
+- E: Part of a premise.
+
+=== mc-022 | MC | 4
+Some argue that standardized tests are unfair because wealthier students can pay for tutoring. But grades are just as affected by wealth: wealthy students have tutors for their coursework too, and they attend schools that grade generously. So the unfairness critics find in tests is no reason to prefer grades.
+? Which one of the following most accurately expresses the main conclusion?
+A) Standardized tests are unfair.
+B) Wealthy students have tutors for coursework.
+C) The unfairness critics find in tests is no reason to prefer grades.
+D) Grades are just as affected by wealth as tests are.
+E) Standardized tests should be required.
+* C
+> "So" introduces it; D supports it.
+- A: The critics' claim.
+- B: Premise.
+- D: An intermediate claim.
+- E: Not argued.
+
+=== mc-023 | MC | 3
+Many people think saving money requires a high income. But savings depend more on habits than on income: many high earners save little, while many modest earners save a steady share of what they make. Anyone, therefore, can build savings by building the right habits.
+? The main conclusion is that
+A) many people think saving requires a high income
+B) many high earners save little
+C) many modest earners save steadily
+D) savings depend more on habits than income
+E) anyone can build savings by building the right habits
+* E
+> "Therefore" introduces it; D is the intermediate step.
+- A: The view challenged.
+- B: Evidence.
+- C: Evidence.
+- D: Intermediate claim.
+
+=== mc-024 | MC | 5
+Ecologists have warned that the spread of the gray squirrel will doom the native red squirrel. Yet in forests where pine martens have returned, red squirrels are recovering, because martens catch the slower gray squirrels far more often. The red squirrel's decline is therefore not inevitable, even where grays are established.
+? Which one of the following most accurately expresses the main conclusion?
+A) Ecologists have warned about gray squirrels.
+B) The red squirrel's decline is not inevitable where gray squirrels are established.
+C) Pine martens have returned to some forests.
+D) Martens catch gray squirrels more often than red ones.
+E) Gray squirrels are slower than red squirrels.
+* B
+> "Therefore" introduces it.
+- A: Background.
+- C: Premise.
+- D: Premise.
+- E: Implied premise.
+
+=== mc-025 | MC | 3
+Students should read difficult texts on paper rather than on screens. On screens, readers tend to skim and jump between links, while paper encourages slow, linear reading, which is what difficult texts demand.
+? The main conclusion is that
+A) readers skim on screens
+B) paper encourages slow reading
+C) difficult texts demand slow reading
+D) students should read difficult texts on paper rather than on screens
+E) screens have links
+* D
+> The first sentence; the rest supports it.
+- A: Premise.
+- B: Premise.
+- C: Premise.
+- E: Detail.
+
+=== mc-026 | MC | 4
+Restaurants that post calorie counts on menus see customers order lighter meals, and some say this proves calorie labels work. But the shift lasts only a few weeks; after that, customers return to their old choices. Calorie labels, then, do little to change eating habits in the long run.
+? Which one of the following most accurately expresses the main conclusion?
+A) Calorie labels do little to change eating habits in the long run.
+B) Customers order lighter meals when calories are posted.
+C) Some say calorie labels work.
+D) The shift lasts only a few weeks.
+E) Restaurants should stop posting calorie counts.
+* A
+> "Then" introduces it.
+- B: Concession.
+- C: The view challenged.
+- D: Premise.
+- E: Not argued.
+
+=== mc-027 | MC | 3 | PLAN
+The town should hire a full-time grant writer. Last year it missed three state grants because staff had no time to apply, and a full-time writer would likely bring in several times her salary.
+? The main conclusion is that
+A) the town missed three grants last year
+B) staff had no time to apply for grants
+C) the town should hire a full-time grant writer
+D) a grant writer would bring in several times her salary
+E) state grants are valuable
+* C
+> The first sentence; the rest supports it.
+- A: Premise.
+- B: Premise.
+- D: Premise.
+- E: Implied.

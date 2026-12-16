@@ -1,0 +1,106 @@
+### rc16 | Humanities | Marginalia in early printed books
+For much of the twentieth century, librarians and collectors regarded handwriting in the margins of early printed books as damage. Copies with clean margins fetched higher prices, and some owners had annotations washed or trimmed away to improve a book's appearance. Scholars, for their part, studied the printed text and treated marginal notes, when they noticed them at all, as the idle scribbles of readers who had nothing to contribute to the history of ideas.
+
+That attitude has changed. Historians of reading now treat marginalia as among the best evidence we have of how books were actually used. Printed texts tell us what authors and printers intended; marginal notes tell us what readers did with those intentions. A sixteenth-century lawyer's copy of a classical history, crowded with cross-references to legal cases, reveals that he read the work not as literature but as a store of precedents. A student's textbook in which every definition is underlined but no argument is marked suggests a reader preparing for recitation rather than debate. Taken together, thousands of such copies allow historians to describe reading habits that no author's preface or printer's catalog could reveal.
+
+The new approach has its own difficulties. Annotated copies survive unevenly: books owned by scholars and institutions were more likely to be preserved than those owned by merchants or women, whose reading may therefore be underrepresented. Many notes are undated and unsigned, so that a single margin may contain the work of several readers across centuries, and distinguishing them requires careful study of ink and handwriting. And it is tempting to treat the most interesting annotations as typical, when the ordinary reader may have left no mark at all.
+
+Still, the shift in attitude has had practical consequences. Libraries now catalog annotations and digitize annotated copies, and collectors, following scholars, increasingly pay more, not less, for copies that bear the marks of their readers. The margins that were once cleaned away are now preserved as part of the record they were thought to spoil.
+
+=== rc16-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Annotated books are worth less than clean copies.
+B) Marginalia, once regarded as damage, are now valued as evidence of how books were used, though they pose interpretive difficulties.
+C) Scholars should ignore marginalia.
+D) Most early readers wrote in their books.
+E) Libraries should stop digitizing books.
+* B
+> The passage traces the shift and notes its challenges.
+- A: The old view.
+- C: The opposite.
+- D: The passage warns many left no marks.
+- E: Not argued.
+
+=== rc16-2 | RD | 2
+? According to the passage, some owners in the past
+A) paid more for annotated books
+B) cataloged marginal notes
+C) had annotations washed or trimmed away
+D) wrote in books to raise their value
+E) refused to buy printed books
+* C
+> Stated in the first paragraph.
+- A: The modern trend.
+- B: Modern libraries do.
+- D: Not stated.
+- E: Not stated.
+
+=== rc16-3 | RF | 3
+? The author mentions the lawyer's copy of a classical history primarily in order to
+A) show that lawyers read more than other people
+B) criticize the lawyer's misreading
+C) argue that classical histories are about law
+D) illustrate how marginalia can reveal the purposes for which a reader used a book
+E) explain why annotated copies cost more
+* D
+> His cross-references show he read for precedents.
+- A: Not claimed.
+- B: Not a criticism.
+- C: Not claimed.
+- E: Not its purpose.
+
+=== rc16-4 | RI | 4
+? It can be inferred that the author believes the surviving body of annotated books
+A) may give a distorted picture of who read and how
+B) accurately represents all readers
+C) contains mainly women's notes
+D) is too small to study
+E) consists mostly of dated, signed notes
+* A
+> Uneven survival underrepresents some readers, and striking notes may not be typical.
+- B: The opposite.
+- C: The opposite.
+- D: "Thousands of copies" are available.
+- E: Many are undated and unsigned.
+
+=== rc16-5 | RS | 4
+? Which one of the following, if true, would most strengthen the author's concern about treating interesting annotations as typical?
+A) Most annotated books are in large libraries.
+B) Ink can be dated.
+C) Collectors prefer annotated books.
+D) Some readers wrote long notes.
+E) A survey of all surviving copies of several popular early books found that most copies contain no annotations at all.
+* E
+> Most readers left no marks, so the annotated minority may not be typical.
+- A: Bears on survival, not typicality of notes.
+- B: Irrelevant.
+- C: Irrelevant.
+- D: Doesn't show they're unrepresentative.
+
+=== rc16-6 | RA | 3
+? The author's attitude toward the modern scholarly approach to marginalia is best described as
+A) generally appreciative while aware of its limits
+B) wholly critical
+C) indifferent
+D) uncritically enthusiastic
+E) nostalgic for the old view
+* A
+> Praises the evidence, then lists difficulties.
+- B: Not critical overall.
+- C: Engaged.
+- D: Notes problems.
+- E: Not nostalgic.
+
+=== rc16-7 | RN | 4
+? Which one of the following is most analogous to the change in attitude described in the passage?
+A) A museum that raises its admission price
+B) Archaeologists who once discarded ancient trash heaps as worthless but now study them as evidence of everyday life
+C) A collector who sells his stamps
+D) A writer who revises a novel
+E) A library that closes on weekends
+* B
+> Material once discarded becomes valued evidence of ordinary use.
+- A: Unrelated.
+- C: Unrelated.
+- D: Unrelated.
+- E: Unrelated.
