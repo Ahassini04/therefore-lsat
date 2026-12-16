@@ -1,0 +1,454 @@
+=== pj-010 | PJ | 3 | VAL
+A city should not spend public money on a project unless most of the residents who would pay for it would also benefit from it. So the city should not build the proposed marina, since only boat owners would benefit from it and fewer than one in ten residents owns a boat, yet the marina would be paid for out of general taxes.
+? Which one of the following principles, if valid, most helps to justify the reasoning above?
+A) Public projects should be funded only by those who use them.
+B) The city should fund only projects that most residents have voted for.
+C) Boat owners should pay higher taxes than other residents.
+D) The city should spend public money on a project only if most of the residents who pay for it would benefit from it.
+E) A project that benefits a minority should never be built.
+* D
+> The argument says the marina is paid for by everyone but benefits fewer than one in ten. D turns those facts into "don't build it."
+- A: Stronger than the argument and not what it relies on.
+- B: Voting isn't mentioned.
+- C: Doesn't address whether to build.
+- E: Too broad. The argument cares about who pays, not just who benefits.
+
+=== pj-011 | PJ | 4 | VAL
+Editor: We should not publish the leaked memo. Although the public would find it interesting, it reveals nothing about wrongdoing by any public official, and publishing it would embarrass several private citizens named in it.
+? Which one of the following principles, if valid, most helps to justify the editor's reasoning?
+A) A newspaper should publish anything the public would find interesting.
+B) A newspaper should not publish material that embarrasses private citizens unless it reveals wrongdoing by a public official.
+C) A newspaper should never publish leaked documents.
+D) A newspaper should publish material that reveals wrongdoing by public officials, whatever the consequences.
+E) Private citizens should not be named in newspapers without their consent.
+* B
+> The memo embarrasses private citizens and shows no official wrongdoing. B rules out publishing in exactly that case.
+- A: This would support publishing.
+- C: Too broad. The editor cites specific reasons, not the leak itself.
+- D: This says when to publish, not when not to.
+- E: Consent isn't the editor's reason.
+
+=== pj-012 | PJ | 3
+Mia lent her bicycle to her neighbor Joel, who left it unlocked outside a shop, and it was stolen. Joel offered to pay for half of a replacement, saying it was partly Mia's fault for lending a bike without a lock. But Joel should pay for the whole replacement.
+? Which one of the following principles most helps to justify the conclusion above?
+A) Someone who borrows an item should return it in the condition in which it was lent.
+B) People who lend items should expect that they may be damaged.
+C) Anyone who borrows an item and loses it through his or her own carelessness should bear the full cost of replacing it.
+D) The cost of a lost item should be shared equally between the lender and the borrower.
+E) People should not lend valuable items to neighbors.
+* C
+> Joel lost the bike by leaving it unlocked. C puts the whole cost on a careless borrower.
+- A: Close, but it doesn't say who pays or how much.
+- B: This supports Joel.
+- D: This supports Joel's offer.
+- E: This criticizes Mia.
+
+=== pj-013 | PJ | 4 | VAL
+Researcher: The clinic should stop the drug trial now. Early results show that patients receiving the drug are recovering much faster than those receiving a placebo. It is wrong to keep giving patients a placebo once there is strong evidence that a better treatment is available.
+? Which one of the following principles, if valid, most helps to justify the researcher's argument?
+A) A trial should continue until its planned end date so that its results are reliable.
+B) Patients should be told whether they are receiving a placebo.
+C) Drug trials should always include a placebo group.
+D) Researchers should publish early results as soon as they are available.
+E) Early results showing a large benefit count as strong evidence that a better treatment is available.
+* E
+> The researcher's rule needs "strong evidence." E says that early results showing a large benefit qualify.
+- A: This supports continuing the trial.
+- B: Telling patients doesn't settle whether to stop.
+- C: This supports continuing the trial.
+- D: Publishing isn't stopping.
+
+=== pj-014 | PJ | 3 | VAL
+Critic: The festival jury was right to disqualify Lena Ortiz's film. The rules require every entry to be completed within the past year, and although Ortiz's film premiered this spring, she finished editing it two years ago.
+? The critic's reasoning conforms most closely to which one of the following principles?
+A) A film is completed when its editing is finished, not when it is first shown.
+B) Festival juries should apply their rules strictly.
+C) A film should be judged only on its artistic merit.
+D) Directors should be allowed to submit films they have recently revised.
+E) Festival rules should be published in advance.
+* A
+> The critic counts the film as completed two years ago because that's when editing finished. A supplies that definition.
+- B: Strictness doesn't settle the dates.
+- C: This argues against disqualifying for timing.
+- D: This would support Ortiz.
+- E: Publication of the rules isn't at issue.
+
+=== pa-008 | PA | 3
+Principle: A company should replace a piece of equipment when the cost of repairing it over the next year will exceed the cost of replacing it.
+? Which one of the following judgments most closely conforms to the principle above?
+A) A bakery should replace its oven, since the oven is twenty years old and newer ovens are more efficient.
+B) A taxi company should keep its oldest car, since drivers prefer it.
+C) A printing shop should repair its press, since repairs this year will cost less than buying a new press.
+D) A laundromat should replace a washing machine, since repairs expected over the next year would cost more than a new machine.
+E) A dentist should replace an X-ray machine, since patients complain that it is slow.
+* D
+> Expected repairs over a year exceed replacement cost. That's the exact condition.
+- A: Age and efficiency aren't the principle's test.
+- B: Preference isn't the test.
+- C: Consistent with the principle, but the principle says only when to replace, not when to repair.
+- E: Complaints aren't the test.
+
+=== pa-009 | PA | 4 | VAL
+Principle: People who receive credit for a group's work should share that credit with everyone who made a significant contribution, unless doing so would reveal information a contributor asked to keep private.
+? Which one of the following judgments most closely conforms to the principle above?
+A) Rosa was wrong to thank her research assistant by name in her book, since the assistant made only minor contributions.
+B) Han was right to accept the award alone, since he led the team that designed the bridge.
+C) Ivana was right not to name her coauthor when accepting a prize, since the coauthor, who wrote half of the book, had asked to remain anonymous.
+D) Theo was wrong to mention his editor in his acceptance speech, since the editor did not ask to be mentioned.
+E) Priya was right to name every member of her team, since all of them had asked to be named.
+* C
+> The coauthor made a significant contribution but asked for privacy, so the exception applies.
+- A: The principle doesn't forbid thanking minor contributors.
+- B: Leading the team doesn't remove the duty to share credit.
+- D: The principle doesn't require being asked.
+- E: The right result, but the reason given (they asked) isn't the principle's reason (significant contribution).
+
+=== pa-010 | PA | 3
+Principle: A library should remove a book from its collection only if the book has not been borrowed in five years and another copy is available elsewhere in the library system.
+? Which one of the following actions conforms to the principle above?
+A) The library removed a reference book that had not been borrowed in seven years, the only copy in the system.
+B) The library kept a novel that had not been borrowed in six years, although two other branches have copies.
+C) The library removed a cookbook that had been borrowed twice last year, since three other branches had copies.
+D) The library removed a history book because it contained outdated information.
+E) The library removed a children's book that had been damaged beyond repair.
+* B
+> The principle gives conditions under which removal is allowed, not required. Keeping a book never violates it.
+- A: No other copy, so removal violates the principle.
+- C: Borrowed recently, so removal violates it.
+- D: Outdated content isn't a permitted ground.
+- E: Damage isn't one of the conditions, so this removal isn't sanctioned either.
+
+=== pr-009 | PR | 3 | CON
+If the factory installs new filters, the river will be cleaner. If the river is cleaner, the trout will return. So if the factory installs new filters, the trout will return.
+? Which one of the following arguments is most similar in its reasoning to the argument above?
+A) If the road is repaved, traffic will move faster. Traffic is moving faster, so the road was repaved.
+B) If Ana studies, she will pass. Ana did not study, so she will not pass.
+C) If the price drops, sales will rise. If sales rise, the store will hire more staff. So if the price drops, the store will hire more staff.
+D) If it rains, the game will be canceled. The game was not canceled, so it did not rain.
+E) Either the train is late or the clock is wrong. The clock is right, so the train is late.
+* C
+> A → B, B → C, so A → C. C has the same chain.
+- A: Affirms the consequent.
+- B: Denies the antecedent.
+- D: A valid contrapositive, but not a chain.
+- E: A disjunctive syllogism.
+
+=== pr-010 | PR | 4 | CON
+No one who has seen the new exhibit thinks the museum is boring. Everyone who visits the museum on a weekday sees the new exhibit. So no weekday visitor thinks the museum is boring.
+? Which one of the following is most similar in its pattern of reasoning to the argument above?
+A) Everyone who eats at Rosa's orders the soup. No one who orders the soup leaves hungry. So no one who eats at Rosa's leaves hungry.
+B) No one who reads the manual makes the error. Some new employees make the error. So some new employees have not read the manual.
+C) Everyone who plays chess enjoys puzzles. Some people who enjoy puzzles play cards. So some chess players play cards.
+D) No hiker who carries a map gets lost. Some hikers carry a map. So some hikers do not get lost.
+E) Everyone who works at the clinic is a nurse. Some nurses work on Sundays. So some people who work at the clinic work on Sundays.
+* A
+> All X are Y; no Y are Z; so no X are Z. A matches exactly, just in a different order of premises.
+- B: Concludes "some ... not," a different form.
+- C: Invalid, and uses "some."
+- D: Uses "some."
+- E: Uses "some" and is invalid; the Sunday nurses may not work at the clinic.
+
+=== pr-011 | PR | 3
+The orchard's apples are larger this year than last year. Since the orchard's soil and weather were the same both years, and the only change was a new pruning method, the new pruning method must have produced the larger apples.
+? Which one of the following is most similar in its reasoning to the argument above?
+A) Sales at the shop rose this month. Since many shops raised prices, the rise must be due to inflation.
+B) Most students who took the course passed. So the course must be easy.
+C) Lena's cough went away after she started drinking tea. So tea cures coughs.
+D) The team won more games this season than last. Since the players and schedule were the same both seasons, and the only change was a new coach, the new coach must have produced the extra wins.
+E) The bridge was painted this year. Since the paint is new, the bridge must be safer.
+* D
+> Both rule out other differences and credit the one remaining change.
+- A: Attributes a cause by a general trend, not by elimination.
+- B: Goes from results to a trait.
+- C: Simple "after, therefore because," without ruling anything out.
+- E: No elimination of alternatives.
+
+=== pf-010 | PF | 3 | CON
+Every good chef keeps a clean kitchen. Marco keeps a clean kitchen. So Marco must be a good chef.
+? Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+A) Every good chef keeps a clean kitchen. Marco is a good chef. So Marco keeps a clean kitchen.
+B) No good chef keeps a dirty kitchen. Marco keeps a dirty kitchen. So Marco is not a good chef.
+C) Every successful lawyer prepares carefully. Dana prepares carefully. So Dana must be a successful lawyer.
+D) Some chefs keep clean kitchens. Marco is a chef. So Marco keeps a clean kitchen.
+E) Every good chef keeps a clean kitchen. Marco is not a good chef. So Marco does not keep a clean kitchen.
+* C
+> All A are B; X is B; so X is A. C matches, confusing a necessary condition for a sufficient one.
+- A: Valid.
+- B: Valid.
+- D: Flawed, but a different flaw (from "some").
+- E: Denies the antecedent, a different flaw.
+
+=== pf-011 | PF | 4 | SAM
+The three students I talked to at the job fair all said they wanted to work in finance. So most students at the university want to work in finance.
+? Which one of the following contains flawed reasoning most similar to that in the argument above?
+A) Every customer who returned a survey praised the new menu. So the new menu is popular with most customers who returned surveys.
+B) The town has voted for the same party for forty years. So it will probably vote for that party again.
+C) Most doctors recommend exercise. So exercise must be good for everyone.
+D) The two diners I asked at the steakhouse said they prefer meat to vegetables. So most residents of the city prefer meat to vegetables.
+E) Some birds cannot fly. So some animals cannot fly.
+* D
+> A tiny sample from a place that attracts a certain kind of person is used to generalize about everyone. D matches both features.
+- A: The conclusion is limited to the surveyed group.
+- B: A trend projection, not a sample generalization.
+- C: An appeal to authority plus an overgeneralization, but not a sample flaw.
+- E: Valid.
+
+=== pf-012 | PF | 4 | CAU
+Since the bakery started playing music, it has sold more pastries. So playing music causes customers to buy more pastries.
+? Which one of the following arguments contains flawed reasoning most similar to that in the argument above?
+A) Since the gym installed new mirrors, more members have renewed their memberships. So the mirrors caused the increase in renewals.
+B) Most people who play music also enjoy art. So playing music causes people to enjoy art.
+C) The bakery sells more pastries on weekends. So customers prefer to shop on weekends.
+D) The bakery's music is loud. So customers dislike it.
+E) Pastries are popular. So the bakery should sell more of them.
+* A
+> Both infer causation from one change followed by another, with nothing ruling out other causes.
+- B: A correlation between traits, not a before-and-after sequence.
+- C: Not a causal claim about a change.
+- D: An unsupported inference, not about sequence.
+- E: A recommendation.
+
+=== mr-009 | MR | 3
+Mayor: Our town should build a new library because the current one is too small for the growing population.
+Councilor: The mayor says the library is too small, but in the past year only a third of its seats were ever full at once.
+? The councilor responds to the mayor by
+A) attacking the mayor's motives
+B) offering evidence that calls into question a claim on which the mayor's argument relies
+C) proposing an alternative to building a new library
+D) agreeing with the mayor's conclusion but for different reasons
+E) pointing out that the mayor's argument is circular
+* B
+> The mayor relies on "too small." The councilor's seat data challenges that premise.
+- A: Motives aren't mentioned.
+- C: No alternative is offered.
+- D: The councilor disagrees.
+- E: The mayor's argument isn't circular.
+
+=== mr-010 | MR | 4 | ANA
+Some critics argue that video games cannot be art because players change the outcome, while art is fixed by its creator. But jazz musicians change a piece every time they play it, and no one denies that jazz is art.
+? The argument proceeds by
+A) showing that a criterion the critics rely on would exclude something widely accepted as art
+B) arguing that video games are more like jazz than like painting
+C) questioning the critics' expertise
+D) showing that the critics' conclusion contradicts itself
+E) defining art in terms of audience participation
+* A
+> The critics' test is that art is fixed by its creator. Jazz fails that test yet is art, so the test is undermined.
+- B: The argument doesn't claim games resemble jazz overall.
+- C: Expertise isn't questioned.
+- D: The critics' view isn't shown to be self-contradictory.
+- E: No definition is offered.
+
+=== mr-011 | MR | 4
+Columnist: Some say that cities should ban cars from downtown to reduce pollution. Yet the same people would object if the city banned their bicycles from parks to reduce wear on the paths. Their position on cars is therefore unprincipled.
+? The columnist's argument proceeds by
+A) claiming that a proposal would have unintended effects
+B) offering statistical evidence against a policy
+C) charging people with inconsistency for supporting one restriction while opposing a similar one
+D) showing that a policy would fail to achieve its goal
+E) appealing to the authority of experts
+* C
+> The columnist says the same people would reject a parallel restriction, so their stance lacks principle.
+- A: No effects are predicted.
+- B: No statistics are offered.
+- D: The policy's effectiveness isn't discussed.
+- E: No experts are cited.
+
+=== mr-012 | MR | 3
+Rosen: Our school should require students to learn a second language. Studies show that learning a second language improves memory.
+Fujita: But many activities, such as learning music, improve memory. That fact alone doesn't show we should require a language rather than any of them.
+? Fujita responds to Rosen by
+A) denying that learning a language improves memory
+B) arguing that music should be required instead
+C) showing that Rosen's evidence is inaccurate
+D) claiming that students would not want to learn a language
+E) pointing out that Rosen's reason would equally support requiring other activities
+* E
+> Fujita accepts the evidence but says it doesn't single out languages.
+- A: Fujita accepts the claim.
+- B: Fujita doesn't argue for music.
+- C: The evidence isn't disputed.
+- D: Student wishes aren't mentioned.
+
+=== rl-011 | RL | 3
+Gardener: Most houseplants die from too much water, not too little. New owners tend to water their plants daily out of care for them. So the best advice for new plant owners is to water less often than they think they should.
+? The claim that new owners tend to water their plants daily plays which one of the following roles in the gardener's argument?
+A) It is the main conclusion.
+B) It is a premise that, together with another premise, supports the conclusion.
+C) It is a conclusion supported by the first statement.
+D) It is an objection the argument rejects.
+E) It is a qualification that limits the scope of the conclusion.
+* B
+> Overwatering kills most plants, and new owners overwater. Together these support the advice.
+- A: The conclusion is the advice.
+- C: It isn't derived from the first statement.
+- D: The argument accepts it.
+- E: It doesn't limit the conclusion.
+
+=== rl-012 | RL | 4
+Historian: It is often said that the printing press caused the Reformation. Yet reform movements had spread across Europe before printing was widespread. The press made reform easier to spread, but it was not the cause of the Reformation.
+? The claim that reform movements had spread across Europe before printing was widespread serves in the historian's argument as
+A) the main conclusion
+B) a claim that the historian argues is false
+C) evidence offered against a view the historian rejects
+D) a concession that weakens the historian's position
+E) a summary of the view the historian accepts
+* C
+> If reform spread before printing, printing didn't cause it. The bold line is evidence against the common view.
+- A: The conclusion is the last sentence.
+- B: The historian accepts it.
+- D: It supports the historian's position.
+- E: It is evidence, not a summary.
+
+=== rl-013 | RL | 4
+Some economists argue that raising taxes on gasoline would hurt low-income families. It is true that such families spend a larger share of their income on gasoline. But if the tax revenue were returned as equal rebates to every household, most low-income families would come out ahead, since they buy less gasoline in total than wealthier families. So a rebated gas tax need not hurt the poor.
+? The claim that low-income families spend a larger share of their income on gasoline plays which one of the following roles in the argument?
+A) It is a concession to a consideration that might seem to support the economists' view.
+B) It is the main conclusion of the argument.
+C) It is evidence that the economists' view is correct.
+D) It is a claim the argument shows to be false.
+E) It is an intermediate conclusion supporting the main conclusion.
+* A
+> "It is true that..." concedes a point favoring the economists before the argument turns to rebates.
+- B: The conclusion is the last sentence.
+- C: The argument concedes it without endorsing their view.
+- D: The argument accepts it as true.
+- E: It doesn't support the main conclusion.
+
+=== mc-011 | MC | 2
+Exercise does more than strengthen muscles; it also improves mood. People who exercise regularly report less anxiety, and studies show that exercise raises levels of brain chemicals linked to well-being. Anyone who wants to feel better should therefore consider exercising regularly.
+? Which one of the following most accurately expresses the main conclusion of the argument?
+A) Exercise strengthens muscles.
+B) People who exercise regularly report less anxiety.
+C) Exercise raises levels of certain brain chemicals.
+D) Exercise improves only mood, not muscles.
+E) People who want to feel better should consider exercising regularly.
+* E
+> "Therefore" flags the recommendation, which the other claims support.
+- A: Background.
+- B: A premise.
+- C: A premise.
+- D: Distorts the first sentence.
+
+=== mc-012 | MC | 4
+Critic: The new concert hall has been praised for its acoustics. But a hall's acoustics matter little if audiences cannot get there. The hall sits at the edge of the city, far from public transit, and parking costs more than many tickets. The hall's design, however admirable, is a failure of planning.
+? Which one of the following most accurately expresses the critic's main conclusion?
+A) The concert hall's acoustics are excellent.
+B) A hall's acoustics matter little if audiences cannot reach it.
+C) Parking at the concert hall is too expensive.
+D) The concert hall's location and access make it a failure of planning, despite its design.
+E) The concert hall should be moved closer to the city center.
+* D
+> The last sentence concludes, and everything else supports it.
+- A: A concession.
+- B: A general premise.
+- C: Evidence.
+- E: Not argued.
+
+=== mc-013 | MC | 3
+Some people claim that typing notes is better than writing them by hand because typists record more of what they hear. But recording more is not the point of taking notes. Students who write by hand must summarize as they go, and summarizing helps them understand. So handwritten notes are better for learning.
+? The argument's main conclusion is that
+A) typists record more of what they hear
+B) handwritten notes are better for learning than typed notes
+C) recording more is not the point of taking notes
+D) summarizing helps understanding
+E) students should never type their notes
+* B
+> "So" introduces the conclusion. Everything before it supports it or answers the other side.
+- A: The opposing view's premise.
+- C: An intermediate claim.
+- D: A premise.
+- E: Too strong.
+
+=== pi-010 | PI | 3 | CAU
+Pediatric dentists in Lowell report fewer cavities among children this year than in any previous year. Yet sales of candy in Lowell rose this year.
+? Which one of the following, if true, most helps to resolve the apparent discrepancy described above?
+A) Candy prices in Lowell rose this year.
+B) Most children in Lowell visit a dentist at least once a year.
+C) Earlier this year Lowell began adding fluoride to its water supply, which substantially reduces tooth decay.
+D) Candy is more popular among adults than among children.
+E) Many candy makers now use less sugar.
+* C
+> A new protection against cavities explains why cavities fell even as candy sales rose.
+- A: Prices don't explain fewer cavities.
+- B: Visit rates don't resolve the conflict.
+- D: Partly helpful, but it doesn't explain the drop.
+- E: Less sugar per candy could help, but "many" is vague, and C is a direct cause.
+
+=== pi-011 | PI | 4 | NUM
+Over the past decade, the number of crimes reported to police in Varga has risen by 30 percent. Yet surveys asking residents whether they have been victims of crime show that the actual crime rate has fallen.
+? Which one of the following, if true, most helps to resolve the apparent conflict?
+A) Varga's population grew during the decade.
+B) Over the decade, Varga made it much easier to report crimes, including online, and residents became more willing to report.
+C) Most crimes in Varga are property crimes.
+D) Varga hired more police officers.
+E) Survey respondents sometimes misremember when crimes occurred.
+* B
+> Reports can rise while crime falls if more crimes are being reported.
+- A: Population growth could raise reports but wouldn't explain a falling rate.
+- C: The type of crime doesn't help.
+- D: More officers don't explain the gap.
+- E: Small memory errors don't explain a large trend.
+
+=== pi-012 | PI | 3
+Despite having fewer hospital beds per person than the national average, Corlin has lower death rates from heart attacks than the nation as a whole.
+? Which one of the following, if true, most helps to explain this?
+A) Corlin's hospitals are older than most hospitals in the nation.
+B) Corlin's residents visit doctors less often than the average person.
+C) Heart attacks are the leading cause of death nationally.
+D) Corlin's ambulances reach heart-attack patients much faster than the national average.
+E) Corlin has more hospital beds than it did ten years ago.
+* D
+> Speed of treatment matters greatly in heart attacks. Fast ambulances could outweigh having fewer beds.
+- A: This makes the result more surprising.
+- B: This makes it more surprising.
+- C: Irrelevant.
+- E: Corlin still has fewer beds than average.
+
+=== px-015 | PX | 3
+Zhou: The new law requiring bicycle helmets will reduce head injuries, since helmets protect the head in crashes.
+Abbott: Helmets do protect the head in a crash. But studies show that cyclists who wear helmets ride faster and take more risks, so they crash more often. The law will not reduce head injuries.
+? Zhou and Abbott disagree over whether
+A) helmets protect the head in crashes
+B) cyclists should be required to wear helmets
+C) the helmet law will reduce head injuries
+D) cyclists who wear helmets ride faster
+E) bicycle crashes are becoming more common
+* C
+> Zhou says the law will reduce head injuries; Abbott says it will not. That's the direct clash.
+- A: Both agree.
+- B: Neither states a view on the requirement itself apart from its effects.
+- D: Only Abbott addresses this.
+- E: Neither addresses overall trends.
+
+=== px-016 | PX | 4 | VAL
+Okafor: Zoos are justified because they help protect endangered species through breeding programs.
+Lindqvist: Breeding programs are valuable, but most zoo animals belong to species that are not endangered. Keeping those animals captive serves only entertainment, and that is not a good enough reason.
+? The dialogue provides the most support for the claim that Okafor and Lindqvist disagree over whether
+A) breeding programs help endangered species
+B) all zoo animals should be released
+C) zoos should breed endangered species
+D) zoos, as they currently operate, are justified
+E) entertainment is a legitimate goal of zoos
+* D
+> Okafor says zoos are justified; Lindqvist says most of what zoos do isn't.
+- A: Both agree.
+- B: Lindqvist doesn't go that far.
+- C: Both seem to agree.
+- E: Okafor says nothing about entertainment.
+
+=== px-017 | PX | 3
+Ruiz: The company's new four-day workweek has raised productivity. Output per employee is up 8 percent since it began.
+Kemper: Output per employee is up, but only because the company also cut its least productive positions at the same time.
+? Ruiz and Kemper disagree about whether
+A) output per employee has risen
+B) the four-day workweek is responsible for the rise in output per employee
+C) the company cut some positions
+D) a four-day week is popular with employees
+E) the company should keep the four-day week
+* B
+> Both accept the 8 percent rise. They differ on its cause.
+- A: Both agree.
+- C: Ruiz doesn't address cuts.
+- D: Not mentioned.
+- E: Neither directly addresses whether to keep it.

@@ -1,0 +1,554 @@
+=== st-017 | ST | 3 | CAU
+Marine biologist: Along the northern coast, kelp forests have shrunk by half over the past decade, while the number of sea urchins there has tripled. Since sea urchins feed on kelp, the rise in urchins is probably responsible for the kelp's decline.
+? Which one of the following, if true, most strengthens the biologist's argument?
+A) Sea urchins also eat algae other than kelp.
+B) Water temperatures along the northern coast rose during the decade, and kelp grows poorly in warm water.
+C) In stretches of the northern coast where divers removed most of the urchins, the kelp grew back within two years.
+D) Kelp forests along the southern coast also shrank during the decade.
+E) The rise in urchins followed a decline in sea otters, which eat urchins.
+* C
+> Removing the suspected cause brought the kelp back. That's strong evidence the urchins were doing the damage.
+- A: If anything, this suggests urchins have other food.
+- B: This offers a rival cause and weakens the argument.
+- D: We don't know what happened to urchins in the south, so this cuts neither way.
+- E: This explains why urchins increased, not whether they caused the kelp loss.
+
+=== st-018 | ST | 4 | CAU
+Principal: Students who attended the optional evening study sessions this year scored higher on the final exam than students who did not. The sessions should therefore be expanded, since they evidently improve exam performance.
+? Which one of the following, if true, most strengthens the principal's argument?
+A) The students who attended the sessions had, on average, lower midterm scores than the students who did not attend.
+B) The sessions were held in the school library.
+C) Most students who attended the sessions also had private tutors.
+D) Attendance at the sessions was highest in the week before the final exam.
+E) Students who skipped the sessions reported having heavier workloads at home.
+* A
+> The worry is that strong students self-selected into the sessions. If attendees started out behind and still finished ahead, the sessions likely helped.
+- B: The location tells us nothing about effectiveness.
+- C: Tutoring is a rival explanation, so this weakens.
+- D: The timing of attendance doesn't show an effect.
+- E: This offers another reason the non-attendees scored lower, so it weakens.
+
+=== st-019 | ST | 4 | ANA
+Archaeologist: Pottery found at the Saran site closely resembles pottery made at Tovar, 300 kilometers to the east. This suggests that the people of Saran traded with the people of Tovar.
+? Which one of the following, if true, most strengthens the archaeologist's argument?
+A) The people of Saran made pottery in many different styles.
+B) The Tovar style of pottery was widely imitated throughout the region.
+C) A mountain range lay between Saran and Tovar.
+D) Chemical analysis shows that the clay in the Saran pottery comes from deposits found only near Tovar.
+E) Pottery was among the most valuable trade goods in the region.
+* D
+> A similar style could be imitation. Clay that exists only near Tovar shows the pots themselves traveled.
+- A: Variety at Saran doesn't link it to Tovar.
+- B: Imitation is the main rival explanation, so this weakens.
+- C: A barrier makes trade less likely.
+- E: This says pottery could be traded, not that these pots were.
+
+=== st-020 | ST | 3 | PLAN
+Town manager: To reduce the number of households that miss trash pickup, the town will text a reminder the night before pickup to every resident who signs up. This will substantially reduce missed pickups.
+? Which one of the following, if true, most supports the town manager's prediction?
+A) Text messages cost the town very little to send.
+B) Most residents who miss pickups say they simply forgot which day it was.
+C) Some residents do not own mobile phones.
+D) Residents who miss pickups are disproportionately those least likely to sign up for town services.
+E) Several neighboring towns are considering similar reminders.
+* B
+> A reminder fixes forgetting. If forgetting is the main cause, the plan targets the real problem.
+- A: Cost doesn't show the plan works.
+- C: This weakens slightly.
+- D: The people who miss pickups wouldn't get the texts, so this weakens.
+- E: Other towns' plans aren't evidence of success.
+
+=== st-021 | ST | 5
+Linguist: Speakers of Toma have only two color words, one for light shades and one for dark. Yet in experiments, Toma speakers sort colored chips into groups as finely as speakers of languages that have many color words. So the number of color words a language has does not limit its speakers' ability to tell colors apart.
+? Which one of the following, if true, most strengthens the linguist's argument?
+A) Toma speakers often describe colors by comparing them with familiar objects.
+B) Languages with many color words tend to be spoken in industrialized societies.
+C) The experiments used chips of only a few clearly distinct colors.
+D) Children who speak Toma learn the two color words later than other children learn their languages' color words.
+E) None of the Toma speakers in the experiments spoke any other language with more color words.
+* E
+> If the Toma speakers also knew a color-rich language, their fine sorting could come from that. E rules this out.
+- A: This hints that Toma speakers have other linguistic tools, which complicates the argument.
+- B: Where languages are spoken doesn't matter.
+- C: An easy test would undercut the finding.
+- D: Learning age doesn't bear on the ability to distinguish colors.
+
+=== st-022 | ST | 3 | CAU
+Over the past five years, the share of Varden's commuters who take the bus has risen steadily, and over the same period the city's air quality has improved. City officials conclude that the rise in bus ridership has helped improve air quality.
+? Which one of the following, if true, most strengthens the officials' conclusion?
+A) Most of the new bus riders previously drove to work alone.
+B) Varden's buses run on diesel fuel.
+C) A large factory upwind of Varden closed four years ago.
+D) Bus fares in Varden have risen over the past five years.
+E) Air quality improved in most cities nationwide over the same period.
+* A
+> If new riders left their cars behind, fewer cars are on the road. That's the mechanism the officials need.
+- B: Diesel buses, if anything, make the link weaker.
+- C: This is a rival explanation, so it weakens.
+- D: Fares don't connect ridership to air quality.
+- E: A national trend suggests a broader cause, so it weakens.
+
+=== st-023 | ST | 4 | VAL
+Columnist: Requiring restaurants to post calorie counts on their menus is worthwhile. Diners who see calorie counts order lower-calorie meals, and eating fewer calories improves health.
+? Which one of the following, if true, most strengthens the columnist's argument?
+A) Many restaurants already post calorie counts voluntarily.
+B) Calculating calorie counts is expensive for small restaurants.
+C) Diners who order lower-calorie restaurant meals do not tend to make up for it by eating more later in the day.
+D) Most diners say they enjoy eating at restaurants.
+E) Some diners ignore calorie counts.
+* C
+> The argument assumes that a lighter restaurant meal means fewer calories overall. C closes that gap.
+- A: This suggests a requirement adds little.
+- B: A cost weakens the case.
+- D: Enjoyment doesn't matter.
+- E: This weakens slightly.
+
+=== st-024 | ST | 4
+Editorial: The state's new reading program should be continued. In the two years since it began, the percentage of third graders reading at grade level has risen from 54 to 63 percent.
+? Which one of the following, if true, most strengthens the editorial's argument?
+A) The program costs more than the one it replaced.
+B) The test used to measure reading level was made easier two years ago.
+C) Many teachers say they like the new program.
+D) In neighboring states with similar students and no such program, the percentage of third graders reading at grade level did not change over the same two years.
+E) Reading scores also rose among fifth graders, who were not in the program.
+* D
+> A comparison group without the program shows no change. That points to the program as the cause of the rise.
+- A: Cost weakens the case.
+- B: An easier test explains the rise away.
+- C: Opinions aren't evidence of results.
+- E: A rise without the program suggests something else is going on.
+
+=== wk-020 | WK | 3 | CAU
+Researchers found that adults who play a musical instrument perform better on memory tests than adults who do not. They concluded that learning to play an instrument improves memory.
+? Which one of the following, if true, most seriously weakens the researchers' conclusion?
+A) Many adults who play instruments learned as children.
+B) Playing an instrument requires memorizing music.
+C) The memory tests included both words and numbers.
+D) Adults who sing also scored well on the memory tests.
+E) People with strong memories are more likely than others to stick with learning an instrument rather than give up.
+* E
+> Reverse causation: good memory may be why people keep playing, not the result of playing.
+- A: When they learned doesn't undermine the link.
+- B: This offers a mechanism, so it strengthens slightly.
+- C: The test content isn't a problem.
+- D: This fits a music-memory link.
+
+=== wk-021 | WK | 4 | PLAN
+To cut its heating costs, a school district plans to replace all of its windows with double-paned windows, which lose much less heat than single-paned windows. The district expects the savings on heating to pay for the new windows within ten years.
+? Which one of the following, if true, most seriously calls the district's expectation into question?
+A) Double-paned windows also reduce outside noise.
+B) Most of the heat lost from the district's buildings escapes through poorly insulated roofs rather than through windows.
+C) Heating fuel prices are expected to rise over the next decade.
+D) Several nearby districts installed double-paned windows last year.
+E) The new windows will be installed during summer vacation.
+* B
+> If windows account for little of the heat loss, better windows save little, and the payback could take far longer.
+- A: A side benefit, not a cost problem.
+- C: Higher prices make savings larger, so this strengthens.
+- D: Other districts' choices don't show results.
+- E: Timing doesn't affect savings.
+
+=== wk-022 | WK | 4 | SAM
+Survey results show that 80 percent of people who own electric cars are very satisfied with them. So most drivers who switch to electric cars in the coming years will also be very satisfied with them.
+? Which one of the following, if true, most seriously weakens the argument?
+A) Electric cars cost more to buy than gasoline cars.
+B) Satisfaction with gasoline cars is also high.
+C) Electric cars need less maintenance than gasoline cars.
+D) Current owners mostly chose electric cars because their daily driving suits them especially well, which is not true of many drivers expected to switch.
+E) The survey was conducted by an independent research firm.
+* D
+> Early buyers are a self-selected group whose needs fit electric cars. Later switchers may not be like them.
+- A: Price was already accepted by the satisfied owners.
+- B: Satisfaction with other cars is irrelevant.
+- C: This strengthens slightly.
+- E: This supports the survey's reliability.
+
+=== wk-023 | WK | 3 | CAU
+Hospital administrator: Since we hired additional night nurses last year, the number of patient falls during the night has dropped by 30 percent. The additional nurses are clearly responsible.
+? Which one of the following, if true, most seriously weakens the administrator's argument?
+A) Last year the hospital also installed bed alarms that alert staff whenever a patient at risk of falling gets out of bed at night.
+B) The additional nurses are paid more than daytime nurses.
+C) Falls are among the most common injuries in hospitals.
+D) Some of the additional nurses previously worked day shifts.
+E) Night nurses check on patients more often than day nurses do.
+* A
+> A second change at the same time could explain the drop just as well.
+- B: Pay is irrelevant.
+- C: General frequency doesn't bear on the cause.
+- D: Their past shifts don't matter.
+- E: This supports the nurses' role.
+
+=== wk-024 | WK | 5 | CAU
+Economist: Since the city raised its minimum wage two years ago, employment at the city's restaurants has risen by 4 percent. This shows that raising the minimum wage did not cost restaurant jobs.
+? Which one of the following, if true, most seriously weakens the economist's argument?
+A) Most restaurant workers in the city already earned more than the new minimum wage before the increase.
+B) Restaurant menu prices in the city rose after the increase.
+C) Over the same two years, restaurant employment in comparable nearby cities that did not raise their minimum wages rose by 11 percent.
+D) Many restaurant owners opposed the increase.
+E) Employment at the city's retail stores fell over the same period.
+* C
+> Growth of 4 percent looks good until you see that similar cities grew 11 percent. The raise may have cost jobs that would otherwise have been created.
+- A: This suggests the raise had little effect, which fits the conclusion.
+- B: Higher prices don't show lost jobs.
+- D: Opposition isn't evidence.
+- E: Retail isn't restaurants.
+
+=== wk-025 | WK | 3 | SRC
+Advertisement: Nine out of ten dentists surveyed recommend Gleam toothpaste. So Gleam is the best toothpaste for your teeth.
+? Which one of the following, if true, most seriously weakens the advertisement's argument?
+A) Gleam costs more than most other toothpastes.
+B) Some dentists recommend brushing without any toothpaste.
+C) Gleam has been sold for more than thirty years.
+D) The dentists surveyed practice in many different states.
+E) The dentists were asked only whether they would recommend Gleam, not whether they preferred it to any other brand.
+* E
+> Dentists who would recommend almost any toothpaste aren't saying Gleam is best.
+- A: Price doesn't bear on quality.
+- B: A few contrary dentists hardly matter.
+- C: Age is irrelevant.
+- D: A wide sample strengthens the survey.
+
+=== wk-026 | WK | 4 | NUM
+Meteorologist: Our new forecasting model correctly predicted rain on 90 percent of the days last year on which it rained. So the model is highly reliable, and residents can trust it when it forecasts rain.
+? Which one of the following, if true, most seriously weakens the meteorologist's argument?
+A) It rained on fewer days last year than in an average year.
+B) The model forecast rain on nearly every day last year, including most of the days on which it did not rain.
+C) The model was developed by a respected university.
+D) Other models correctly predicted rain on only 70 percent of rainy days.
+E) Few residents check forecasts before leaving home.
+* B
+> A model that always says "rain" will catch every rainy day but be wrong on dry ones. Catching rain isn't the same as being trustworthy when it predicts rain.
+- A: The number of rainy days doesn't affect the model's accuracy.
+- C: Reputation doesn't measure performance.
+- D: This strengthens.
+- E: Whether residents look is irrelevant to reliability.
+
+=== wk-027 | WK | 4 | ANA
+Educator: Finland's students score among the highest in the world on international tests, and all of Finland's teachers hold master's degrees. If our country required all teachers to hold master's degrees, our students' scores would rise.
+? Which one of the following, if true, most seriously weakens the educator's argument?
+A) Master's degrees are expensive to obtain.
+B) Our country's students score above the international average.
+C) Finland has a smaller population than our country.
+D) Finland's students were already scoring among the world's highest before Finland began requiring master's degrees for teachers.
+E) Teachers with master's degrees earn more than other teachers.
+* D
+> If Finland's scores were high before the requirement, the requirement isn't what made them high.
+- A: Cost doesn't affect whether scores would rise.
+- B: A starting point doesn't weaken the prediction.
+- C: Size alone doesn't show the analogy fails.
+- E: Pay is irrelevant to the causal claim.
+
+=== ev-007 | EV | 3 | CAU
+Last year the city installed speed cameras at ten intersections. At those intersections, accidents fell by 25 percent compared with the year before. The city's transportation office concluded that the cameras reduced accidents.
+? The answer to which one of the following questions would be most useful in evaluating the transportation office's conclusion?
+A) Did the number of accidents at intersections without cameras change over the same period?
+B) How much did the cameras cost to install?
+C) Were drivers who received tickets angry about the cameras?
+D) Do other cities use speed cameras?
+E) Were the cameras installed by a private company?
+* A
+> If accidents fell just as much at intersections without cameras, something else explains the drop. If they didn't, the cameras look responsible.
+- B: Cost doesn't bear on effect.
+- C: Drivers' feelings are irrelevant.
+- D: Other cities don't settle this case.
+- E: Who installed them doesn't matter.
+
+=== ev-008 | EV | 3 | PLAN
+Grocer: Customers often complain about long checkout lines. If we install four self-checkout machines, lines will be shorter and complaints will drop.
+? Which one of the following would it be most useful to know in order to evaluate the grocer's prediction?
+A) How long customers have been complaining about lines
+B) Whether competing stores have self-checkout machines
+C) Whether many of the store's customers would be willing to use self-checkout machines
+D) Whether customers complain about other aspects of the store
+E) Whether the machines would be placed near the entrance
+* C
+> Machines that nobody uses won't shorten lines. Willingness to use them decides the plan.
+- A: History doesn't affect whether the plan works.
+- B: Competitors are irrelevant.
+- D: Other complaints don't bear on lines.
+- E: Placement is a minor detail.
+
+=== ev-009 | EV | 4 | SRC
+Historian: The letters the poet wrote to her sister never mention her rival. So the poet must not have regarded the rival as a serious threat to her career.
+? The answer to which one of the following questions would be most helpful in evaluating the historian's argument?
+A) How many letters did the poet write to her sister?
+B) Was the rival more popular than the poet?
+C) Did the rival ever write letters to the poet?
+D) Did the poet's sister also write poetry?
+E) Did the poet discuss her professional worries in her letters to her sister?
+* E
+> Silence means something only if the letters were where she'd voice such worries. If she never discussed her career with her sister, the silence shows nothing.
+- A: The number alone doesn't tell us what the letters covered.
+- B: Popularity doesn't show what the poet felt.
+- C: The rival's letters are irrelevant.
+- D: The sister's hobbies don't matter.
+
+=== ev-010 | EV | 3 | CAU
+Since the town began charging for parking downtown, sales at downtown stores have fallen. So the parking fees have driven shoppers away.
+? Which one of the following would be most useful to know in evaluating the argument?
+A) How much the parking fees are
+B) Whether sales at stores outside downtown, where parking remained free, fell by a similar amount
+C) Whether the town council approved the fees by a large majority
+D) Whether downtown stores are larger than stores elsewhere
+E) When the town last held an election
+* B
+> If sales fell equally where parking stayed free, something besides the fees, such as a downturn, is at work.
+- A: The amount alone doesn't settle the cause.
+- C: Voting margins are irrelevant.
+- D: Store size is irrelevant.
+- E: Elections are irrelevant.
+
+=== ev-011 | EV | 4 | CAU
+Nutrition researcher: In a ten-year study, people who regularly took vitamin D supplements suffered fewer bone fractures than people who did not. So vitamin D supplements reduce the risk of fractures.
+? The answer to which one of the following questions would be most useful in evaluating the researcher's argument?
+A) Is vitamin D also found in some foods?
+B) Did the study include people from several countries?
+C) Are supplements more expensive than food sources of vitamin D?
+D) Were the people who took supplements more likely than the others to have other habits, such as regular exercise, that strengthen bones?
+E) How long does a typical fracture take to heal?
+* D
+> Supplement users may differ in other healthy habits. If they do, those habits could explain the fewer fractures.
+- A: Food sources don't bear on the comparison.
+- B: Geographic range doesn't settle causation.
+- C: Price is irrelevant.
+- E: Healing time is irrelevant.
+
+=== mbt-015 | MBT | 3 | CON
+Every member of the debate team is on the honor roll. No one on the honor roll has failed a course this year. Some members of the chess club have failed a course this year.
+? If the statements above are true, which one of the following must also be true?
+A) No member of the chess club is on the honor roll.
+B) Some members of the debate team are in the chess club.
+C) Some members of the chess club are not on the debate team.
+D) Everyone on the honor roll is on the debate team.
+E) No one who has failed a course is in the chess club.
+* C
+> The chess members who failed a course aren't on the honor roll, so they aren't on the debate team.
+- A: Only some chess members failed. Others could be on the honor roll.
+- B: Nothing establishes any overlap.
+- D: This reverses the first statement.
+- E: This contradicts the last statement.
+
+=== mbt-016 | MBT | 4 | NUM
+Last year the population of Corbin County grew by 2 percent, while the number of people in the county who own a car grew by 5 percent.
+? If the statements above are true, which one of the following must be true?
+A) Most people in Corbin County own a car.
+B) The number of cars in Corbin County grew by 5 percent.
+C) Some people in Corbin County own more than one car.
+D) More people moved into Corbin County than were born there.
+E) A larger proportion of Corbin County's population owned a car at the end of last year than at the beginning.
+* E
+> When car owners grow faster than the population, car owners make up a bigger share of it.
+- A: We know only growth rates, not the starting share.
+- B: People who own cars aren't the same as cars.
+- C: Nothing tells us about multiple cars.
+- D: Sources of growth aren't given.
+
+=== mbt-017 | MBT | 3 | CON
+The museum's ancient coin collection is displayed only on weekends. Every item displayed only on weekends is kept in the vault during the week. The vault is opened only by the head curator.
+? Which one of the following must be true if the statements above are true?
+A) During the week, the ancient coins are kept somewhere that is opened only by the head curator.
+B) The head curator chooses which items are displayed on weekends.
+C) Only coins are kept in the vault.
+D) The museum is closed during the week.
+E) Every item in the vault is displayed on weekends.
+* A
+> Weekend-only items stay in the vault during the week, and only the head curator opens the vault.
+- B: Not stated.
+- C: Other weekend-only items could be there too.
+- D: Only the coins' schedule is given.
+- E: This reverses the second statement.
+
+=== mbt-018 | MBT | 4 | NUM
+A bakery sells three kinds of bread: rye, sourdough, and whole wheat. On Monday it sold more loaves of rye than of sourdough, and more loaves of sourdough than of whole wheat. It sold 60 loaves in all.
+? If the statements above are true, which one of the following must be true?
+A) The bakery sold at least 20 loaves of sourdough on Monday.
+B) The bakery sold fewer than 10 loaves of whole wheat on Monday.
+C) Rye accounted for more than half of the loaves sold on Monday.
+D) The bakery sold more than 20 loaves of rye on Monday.
+E) The bakery sold twice as many loaves of rye as of whole wheat on Monday.
+* D
+> If rye were 20 or fewer, sourdough would be at most 19 and whole wheat at most 18, totaling at most 57. That's short of 60, so rye must exceed 20.
+- A: 40, 15 and 5 is possible.
+- B: 21, 20 and 19 is possible.
+- C: 21, 20 and 19 gives rye far less than half.
+- E: 21, 20 and 19 is again a counterexample.
+
+=== mbt-019 | MBT | 3 | CON
+Anyone who rents a kayak at Pine Lake must first watch a safety video. The video is shown only at the boathouse, which closes at 5 p.m.
+? If the statements above are true, which one of the following must also be true?
+A) No one rents a kayak at Pine Lake after 5 p.m.
+B) No one who has never been to the boathouse can rent a kayak at Pine Lake.
+C) Everyone who watches the safety video rents a kayak.
+D) The boathouse is the only place where kayaks are rented.
+E) Most people who rent kayaks watch the video more than once.
+* B
+> Renting requires the video, and the video is shown only at the boathouse. So renters must have been to the boathouse.
+- A: Someone could watch earlier and rent later somewhere else.
+- C: This reverses the requirement.
+- D: The rental location isn't stated.
+- E: Not supported.
+
+=== mbt-020 | MBT | 5 | NUM
+In the city council election, each voter could vote for at most one candidate, and only three candidates ran. Alvarez received more votes than Brandt, and Brandt received more votes than Chen. Chen received 30 percent of the votes cast.
+? If the statements above are true, which one of the following must be true?
+A) Alvarez received at least 40 percent of the votes cast.
+B) Brandt received fewer than 30 percent of the votes cast.
+C) No candidate received a majority of the votes cast.
+D) Alvarez received twice as many votes as Chen.
+E) Most voters did not vote for either Alvarez or Chen.
+* C
+> Alvarez and Brandt share 70 percent. Brandt has more than 30, so Alvarez has less than 40, and nobody has a majority.
+- A: Alvarez has less than 40 percent.
+- B: Brandt beats Chen's 30 percent.
+- D: Alvarez has under 40, not 60.
+- E: Alvarez and Chen together have over 65 percent.
+
+=== mbt-021 | MBT | 3
+Most of the paintings in the Ellery collection were bought by the Ellery family at auction. Every painting the Ellery family bought at auction was later appraised by the firm of Reyes & Holt.
+? Which one of the following must be true if the statements above are true?
+A) Reyes & Holt appraises only paintings bought at auction.
+B) Some paintings in the Ellery collection have never been appraised.
+C) The Ellery family has never sold a painting.
+D) Every painting Reyes & Holt has appraised is in the Ellery collection.
+E) Reyes & Holt has appraised most of the paintings in the Ellery collection.
+* E
+> Most of the collection was bought at auction by the family, and all of those were appraised by Reyes & Holt.
+- A: The firm may appraise other paintings too.
+- B: The rest may have been appraised by someone else.
+- C: Sales aren't mentioned.
+- D: This reverses the second statement.
+
+=== mbt-022 | MBT | 3 | CON
+A newspaper follows two rules without exception. A story may run on the front page only if at least two editors have approved it. And an editor approves a story only if its facts have been confirmed by a second source. Last Tuesday's front page carried a story about the harbor bridge.
+? If the statements above are true, which one of the following must also be true?
+A) At least two editors wrote the harbor bridge story.
+B) The facts in the harbor bridge story were confirmed by a second source.
+C) Every story whose facts are confirmed by a second source runs on the front page.
+D) Every editor approved the harbor bridge story.
+E) Stories that do not run on the front page are approved by only one editor.
+* B
+> It ran on the front page, so editors approved it. Editors approve only confirmed stories.
+- A: Approving isn't writing.
+- C: This reverses the rules.
+- D: Two editors is the minimum, not all of them.
+- E: Not supported.
+
+=== mss-013 | MSS | 3
+In a study of 2,000 hikers, those who carried a paper map as well as a phone were far less likely to need rescue than those who relied on a phone alone. Most rescues of phone-only hikers occurred in areas without cell service or after the hiker's phone battery had died.
+? The statements above most strongly support which one of the following?
+A) Some hikers who relied on a phone alone needed rescue because their phones could not show them the way.
+B) Carrying a paper map makes hikers more cautious.
+C) Hikers who carry paper maps never need rescue.
+D) Phones are less accurate than paper maps in areas with cell service.
+E) Most hikers carry a paper map.
+* A
+> Rescues clustered where phones stop working, so for some hikers a phone that couldn't guide them likely played a role.
+- B: Nothing addresses caution.
+- C: "Far less likely" isn't "never."
+- D: The problem was lost service, not accuracy.
+- E: The proportions aren't given.
+
+=== mss-014 | MSS | 4 | NUM
+When the city cut bus fares in half on several routes, ridership on those routes rose 15 percent. A year later, the city doubled how often buses ran on the same routes without changing fares, and ridership rose 40 percent.
+? Which one of the following is most strongly supported by the information above?
+A) Halving fares cost the city more than doubling service.
+B) Most riders were dissatisfied with the original fares.
+C) Ridership on the routes will rise further if fares are cut again.
+D) Within the ranges tried, how often buses ran mattered more to potential riders on these routes than the fare did.
+E) The fare cut had no effect on ridership.
+* D
+> The frequency change produced a much larger rise than the fare cut. That's the most direct reading.
+- A: Costs aren't given.
+- B: Satisfaction isn't measured.
+- C: A prediction beyond the data.
+- E: Ridership did rise 15 percent.
+
+=== mss-015 | MSS | 3
+Hollins Pharmacy's records show that in each of the past three winters, its sales of cold remedies peaked two to three weeks before local doctors reported a peak in patients with flu symptoms.
+? The information above most strongly supports which one of the following?
+A) Cold remedies help prevent the flu.
+B) Hollins Pharmacy's sales of cold remedies could help anticipate local peaks in flu cases.
+C) People who buy cold remedies never visit doctors.
+D) Local doctors underreport flu cases.
+E) Peaks in flu cases cause cold-remedy sales to rise.
+* B
+> A pattern that reliably comes first can work as an early warning.
+- A: Nothing supports prevention.
+- C: Far too strong.
+- D: Not addressed.
+- E: The timing runs the other way.
+
+=== mss-016 | MSS | 4
+Professor: Of the students in my seminar last year, every one who submitted a draft of the final paper earned an A or a B on it. Several students who did not submit drafts also earned A's.
+? The professor's statements most strongly support which one of the following?
+A) Submitting a draft guaranteed an A on the final paper.
+B) Most students in the seminar submitted drafts.
+C) Students who did not submit drafts earned lower grades on average.
+D) The professor gave more A's than B's on the final paper.
+E) Submitting a draft was not necessary for earning an A on the final paper.
+* E
+> Some students earned A's without drafts.
+- A: Drafts guaranteed an A or a B, not an A.
+- B: Numbers aren't given.
+- C: No averages are given.
+- D: Grade counts aren't given.
+
+=== mbf-006 | MBF | 3 | CON
+Every flight that departs from Gate 9 is bound for a city in Canada. No flight bound for Canada departs after 10 p.m. Flight 214 departs at 11 p.m.
+? If the statements above are true, which one of the following CANNOT be true?
+A) Flight 214 is bound for a city in the United States.
+B) Some flights from Gate 9 depart before 10 p.m.
+C) Flight 214 departs from Gate 9.
+D) Some flights bound for Canada depart from gates other than Gate 9.
+E) Flight 214 departs from Gate 8.
+* C
+> Flight 214 leaves after 10 p.m., so it isn't bound for Canada and can't leave from Gate 9.
+- A: Possible.
+- B: Possible, and in fact required if any Gate 9 flights exist.
+- D: Possible. The rule says Gate 9 flights go to Canada, not the reverse.
+- E: Possible.
+
+=== mbf-007 | MBF | 4 | NUM
+The Westbrook library lent out more books in March than in February, and more in February than in January. It lent out 900 books in total over those three months.
+? If the statements above are true, which one of the following CANNOT be true?
+A) The library lent out more than 300 books in January.
+B) The library lent out fewer than 300 books in February.
+C) The library lent out more than 450 books in March.
+D) The library lent out exactly 300 books in February.
+E) The library lent out fewer than 100 books in January.
+* A
+> If January were 301 or more, February would be at least 302 and March at least 303. That totals at least 906, over 900.
+- B: Possible, e.g. 100, 200, 600.
+- C: Possible, e.g. 100, 200, 600.
+- D: Possible, e.g. 299, 300, 301.
+- E: Possible, e.g. 50, 250, 600.
+
+=== mbf-008 | MBF | 4 | CON
+At Corrie's company, every manager attends the Monday meeting. No one who attends the Monday meeting works remotely on Mondays. Some engineers work remotely on Mondays.
+? If the statements above are true, each of the following could be true EXCEPT:
+A) Some managers are engineers.
+B) Some engineers attend the Monday meeting.
+C) Some people who work remotely on Mondays are not engineers.
+D) Every engineer is a manager.
+E) No manager works remotely on Mondays.
+* D
+> The remote engineers skip the meeting, so they aren't managers. Not every engineer can be a manager.
+- A: Possible, since other engineers could be managers.
+- B: Possible.
+- C: Possible.
+- E: Must be true, so certainly could be.
+
+=== mbf-009 | MBF | 5
+In a wine tasting, each of five judges ranked three wines, X, Y and Z, from first to third with no ties. Every judge ranked X above Y. Exactly two judges ranked Z first.
+? If the statements above are true, which one of the following CANNOT be true?
+A) X was ranked first by three judges.
+B) Z was ranked last by three judges.
+C) Y was ranked second by two judges.
+D) Every judge ranked Y last.
+E) Y was ranked first by at least one judge.
+* E
+> Y is always below X, so Y is never first.
+- A: Must be true. The three judges who didn't put Z first must have put X first.
+- B: Possible if those three judges ranked X, Y, Z.
+- C: Possible if two of them ranked X, Y, Z.
+- D: Possible: Z, X, Y and X, Z, Y both put Y last.

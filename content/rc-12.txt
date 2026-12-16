@@ -1,0 +1,96 @@
+### rc12 | Law | Risk scores in sentencing | comp
+Passage A
+
+Courts in several jurisdictions now consult statistical risk assessments when deciding whether to release defendants before trial or how long to sentence them. These tools estimate the likelihood that a person will commit another offense, based on factors such as age, prior convictions, and employment history. Their defenders point out that judges have always made predictions of this kind; the difference is that a judge's predictions are informal, inconsistent from one judge to the next, and shaped by impressions that the judge may not recognize or be able to state. A risk score, by contrast, applies the same factors in the same way to every defendant, and its accuracy can be measured.
+
+Studies comparing the two have found that well-designed tools predict reoffending at least as accurately as judges do, and in some settings more accurately. Where tools have been adopted for pretrial decisions, some jurisdictions have released more defendants without any increase in failures to appear or new arrests. A tool, unlike a judge, can be audited: if it treats some group unfairly, the unfairness can be found and corrected. To reject such tools in favor of unexamined judicial intuition is to prefer a bias we cannot see to one we can.
+
+Passage B
+
+The promise of risk assessment is consistency, but consistency is not the same as fairness. The factors these tools rely on are not neutral facts about individuals. Prior arrests, for example, reflect not only what a person has done but where police have chosen to look; in neighborhoods that are patrolled heavily, the same conduct produces more arrests. A tool that counts arrests will therefore assign higher scores to people from those neighborhoods, and will do so consistently.
+
+There is a further difficulty. A sentence is supposed to respond to what a person has done, not to what people who share his characteristics tend to do. When a judge lengthens a sentence because a defendant is young and unemployed, the judge is punishing the defendant for traits that are not crimes. Risk tools make this practice systematic and give it the authority of a number. Even a perfectly accurate tool would raise this objection, since its accuracy concerns groups, and the person before the court is not a group. Whatever role such tools might play in deciding whom to supervise or support, they have no place in deciding how much punishment a person deserves.
+
+=== rc12-1 | RX | 3
+? Which one of the following most accurately describes the relationship between the two passages?
+A) Passage A describes a practice, and Passage B describes its history.
+B) Passage A defends the use of risk assessment tools, and Passage B raises objections to their use, particularly in sentencing.
+C) Both passages argue that risk assessment tools should be abandoned.
+D) Passage B offers empirical evidence that supports Passage A's conclusion.
+E) Passage A criticizes judges, and Passage B defends them.
+* B
+> A argues the tools beat judicial intuition; B argues their factors and logic are unfair, at least for sentencing.
+- A: B doesn't give a history.
+- C: A supports the tools.
+- D: B opposes A's conclusion.
+- E: B doesn't defend judges' intuitions.
+
+=== rc12-2 | RD | 2
+? According to Passage A, one advantage of risk assessment tools over judges' predictions is that the tools
+A) take more factors into account
+B) are never biased
+C) consider the circumstances of each crime in detail
+D) can be audited so that unfair treatment can be found and corrected
+E) have eliminated failures to appear in court
+* D
+> Passage A says a tool "can be audited" and its unfairness "found and corrected."
+- A: Not claimed.
+- B: A says bias in tools can be seen, not that there is none.
+- C: Not claimed.
+- E: A says failures did not increase, not that they were eliminated.
+
+=== rc12-3 | RI | 4
+? The author of Passage B would most likely respond to Passage A's claim that a tool's bias can be detected and corrected by arguing that
+A) audits of risk tools are too expensive
+B) judges are more biased than tools
+C) consistent application of a factor shaped by unequal policing would make the tool unfair in a way that auditing for consistency alone would not reveal
+D) tools are less accurate than judges
+E) bias in sentencing is unavoidable
+* C
+> B stresses that tools treat arrest-heavy neighborhoods harshly "consistently." Consistency checks would miss that.
+- A: Cost isn't raised.
+- B: B doesn't make this comparison.
+- D: B grants that even a perfectly accurate tool would be objectionable.
+- E: B doesn't claim this.
+
+=== rc12-4 | RS | 4
+? Which one of the following, if true, would most weaken the argument in the first paragraph of Passage B?
+A) Risk tools are used in many countries.
+B) In the jurisdictions studied, people from heavily patrolled neighborhoods were no more likely to be arrested for a given offense than people from other neighborhoods.
+C) Judges consider prior arrests when making decisions.
+D) Some risk tools use employment history.
+E) Arrests have fallen nationwide over the past decade.
+* B
+> B's first paragraph depends on the claim that heavy patrolling yields more arrests for the same conduct. If it doesn't, the bias argument falls.
+- A: Irrelevant.
+- C: Judges using arrests too doesn't make the factor fairer.
+- D: Irrelevant to the arrest argument.
+- E: A national trend doesn't address neighborhood differences.
+
+=== rc12-5 | RF | 4
+? The author of Passage B mentions that "the person before the court is not a group" primarily in order to
+A) explain why even a perfectly accurate risk tool would be inappropriate for setting punishment
+B) suggest that risk tools are statistically flawed
+C) argue that judges should consider group data more often
+D) show that group data is always inaccurate
+E) defend the use of risk tools in pretrial release
+* A
+> Accuracy about groups doesn't justify punishing an individual for group traits.
+- B: B grants accuracy for the sake of argument.
+- C: The opposite.
+- D: Not claimed.
+- E: B leaves supervision open but doesn't defend pretrial use.
+
+=== rc12-6 | RX | 5
+? Both authors would most likely agree with which one of the following statements?
+A) Risk tools should be used in sentencing.
+B) Judges' informal predictions are unbiased.
+C) Prior arrests are a neutral measure of a person's conduct.
+D) Risk tools should never be used for any purpose in the justice system.
+E) Judges' decisions about defendants have long involved predictions about their future behavior.
+* E
+> A says so directly; B describes judges lengthening sentences for traits, which is a prediction. B objects to it but treats it as existing practice.
+- A: B rejects this.
+- B: A says intuition carries an unseen bias.
+- C: B rejects this.
+- D: B leaves room for supervision and support.

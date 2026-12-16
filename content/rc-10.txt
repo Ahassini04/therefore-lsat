@@ -1,0 +1,106 @@
+### rc10 | Science | Sleep and memory
+For most of the twentieth century, sleep was understood chiefly as a period of rest, valuable because it allowed the body and brain to recover from the demands of waking life. Memory, on this view, was something that happened during the day; at night the brain simply stopped taking in new information, and whatever had been learned was preserved because nothing new arrived to interfere with it. Researchers who found that people remembered word lists better after a night's sleep than after an equal period awake explained the result in just these terms: sleep helped memory only by shielding it.
+
+That account has been steadily displaced. Recordings from the brains of sleeping rats show that cells in the hippocampus, a region essential for forming new memories, fire during sleep in the same sequences in which they fired while the animals explored a maze earlier in the day. The replay is compressed, running many times faster than the original experience, and it coincides with brief bursts of electrical activity that are coordinated with slow waves spreading across the cortex. Many researchers now hold that this replay is the means by which memories are transferred from the hippocampus, which stores them only temporarily, to the cortex, where they can last for years.
+
+Experiments in humans point the same way. In one study, participants learned the locations of objects on a screen while a particular odor filled the room. When the same odor was released again during their deep sleep that night, they recalled the locations more accurately the next morning than participants who were exposed to the odor only while awake, or not at all. Presenting the cue during sleep appears to have triggered the replay of the associated memories and strengthened them. Such results are difficult to reconcile with the view that sleep merely protects memories from interference, since a passive shield would not be affected by a cue that arrives while the shield is in place.
+
+None of this means that the older view was entirely wrong. Interference does damage memories, and sleep does reduce it. But the newer findings suggest that sleep is not a pause in the work of memory so much as a different phase of it: the waking brain gathers experience, and the sleeping brain sorts it, keeping some and letting the rest fade. If that is right, then the common practice of trading sleep for additional hours of study may undermine the very learning it is meant to secure.
+
+=== rc10-1 | RMP | 2
+? Which one of the following most accurately expresses the main point of the passage?
+A) Rats and humans form memories in fundamentally different ways.
+B) Evidence now suggests that sleep actively strengthens memories rather than only protecting them from interference.
+C) Interference is the main cause of forgetting.
+D) Odors are the most effective cues for recalling memories.
+E) The hippocampus stores memories permanently.
+* B
+> The passage traces the shift from "sleep shields memory" to "sleep is an active phase of memory."
+- A: The passage stresses that rat and human findings agree.
+- C: The passage grants that interference matters but doesn't call it the main cause.
+- D: Odor is just the cue used in one study.
+- E: The passage says the hippocampus stores memories only temporarily.
+
+=== rc10-2 | RD | 2
+? According to the passage, the replay observed in sleeping rats
+A) occurred only in the cortex
+B) happened more slowly than the original experience
+C) ran faster than the original experience and coincided with bursts of activity coordinated with slow cortical waves
+D) was triggered by odors presented during sleep
+E) disrupted memories formed earlier in the day
+* C
+> The second paragraph says the replay is compressed and coincides with bursts coordinated with slow waves.
+- A: The replay was in the hippocampus.
+- B: The opposite.
+- D: Odors appear in the human study.
+- E: The replay is thought to strengthen memories.
+
+=== rc10-3 | RF | 3
+? The author mentions the participants who were exposed to the odor only while awake primarily in order to
+A) show that odors have no effect on memory
+B) suggest that the study's results were unreliable
+C) explain why the older view of sleep was popular
+D) rule out the possibility that the odor itself, rather than its presentation during sleep, improved recall
+E) show that people remember less when they are awake
+* D
+> This comparison group shows that the timing mattered: the odor helped only when presented during deep sleep.
+- A: The odor did have an effect during sleep.
+- B: The comparison strengthens the study.
+- C: Unrelated.
+- E: Not what the group shows.
+
+=== rc10-4 | RS | 4
+? Which one of the following, if true, would most strengthen the author's claim that sleep actively strengthens memories?
+A) People who sleep in noisy rooms remember less than those who sleep in quiet rooms.
+B) Rats that are prevented from sleeping after exploring a maze learn it more slowly.
+C) Many students study late at night before exams.
+D) In rats, blocking the bursts of activity during sleep, while leaving total sleep unchanged, impairs the animals' later memory of a maze.
+E) People remember word lists better after a night's sleep than after an equal period awake.
+* D
+> If disrupting the specific replay process harms memory even though sleep time is the same, then the process itself, not just protection, is doing the work.
+- A: Noise could act as interference, which fits the older view too.
+- B: Lost sleep could mean lost protection; it doesn't single out active strengthening.
+- C: Irrelevant.
+- E: The passage says this result was explained by the older view as well.
+
+=== rc10-5 | RN | 4
+? Which one of the following is most analogous to the role the passage attributes to the sleeping brain?
+A) A warehouse that locks its doors at night so that nothing is stolen
+B) A night editor who goes through the day's reporting, keeping the important stories and discarding the rest
+C) A student who rereads the same textbook chapter several times
+D) A camera that records everything in front of it
+E) A guard who prevents visitors from entering a building after hours
+* B
+> The passage says the waking brain gathers experience and the sleeping brain sorts it, keeping some and letting the rest fade.
+- A: This is the older "shield" view.
+- C: Repetition isn't sorting.
+- D: Recording everything is the opposite of sorting.
+- E: Again the protective view.
+
+=== rc10-6 | RI | 3
+? The author would be most likely to agree with which one of the following statements?
+A) Students preparing for an exam would generally learn more by sleeping a full night than by staying up to study.
+B) Sleep has no role in reducing interference.
+C) The older view of sleep was based on faulty experiments.
+D) Memories stored in the cortex fade within days.
+E) Odor cues should replace studying.
+* A
+> The final sentence warns that trading sleep for study may undermine learning.
+- B: The author grants that sleep reduces interference.
+- C: The author says the older view was not entirely wrong and doesn't fault the experiments.
+- D: The cortex is where memories can last for years.
+- E: Far beyond the passage.
+
+=== rc10-7 | RO | 3
+? Which one of the following most accurately describes the organization of the passage?
+A) A theory is described, evidence for it is presented, and it is then rejected.
+B) Two competing theories are described, and the author declines to choose between them.
+C) An older view is described, evidence that challenges it is presented, and the author then states what part of the older view survives and what follows from the newer one.
+D) A practical problem is described, and several solutions are evaluated.
+E) A historical development is traced, and its causes are analyzed.
+* C
+> Paragraph 1 states the older view; 2 and 3 give new evidence; 4 keeps part of the old view and draws a practical lesson.
+- A: The older view isn't wholly rejected.
+- B: The author clearly favors the newer view.
+- D: The passage isn't about solving a problem.
+- E: Not primarily historical.

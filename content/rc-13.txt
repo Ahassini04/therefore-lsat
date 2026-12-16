@@ -1,0 +1,106 @@
+### rc13 | Social science | Why tipping persists
+Economists have long found tipping puzzling. A tip is paid after a service has been delivered, when the customer could withhold it without penalty; and in many cases the customer will never see the server again, so the usual reasons for good behavior, such as protecting a reputation or keeping a relationship, do not apply. On a narrow view of self-interest, the rational diner should leave nothing. Yet in countries where tipping is customary, the great majority of diners tip, and tip at roughly the expected rate, even when traveling far from home.
+
+One explanation holds that tipping is a way of monitoring service. Because the customer observes the server's effort directly, while the restaurant owner does not, tying part of the server's pay to the customer's judgment should give servers a reason to work harder. The theory predicts that tips will rise sharply with the quality of service. Studies of actual tipping, however, find that the relation is weak. Customers' ratings of service explain only a small part of the variation in the tips they leave; the size of the bill, the customer's mood, and even the weather explain much more. If tipping is a monitoring device, it is a poor one.
+
+A second explanation looks not to incentives but to social norms. Diners tip, on this view, because failing to do so would make them feel guilty, or would make them look bad to companions, or would violate an expectation they have absorbed so thoroughly that they do not experience it as a choice. This account explains well why people tip when no future relationship is at stake: the norm does not depend on future dealings. It also explains why tipping rates vary so little with service. A norm specifies a customary amount, and most people pay it regardless of how the meal went, adjusting only at the extremes.
+
+Neither explanation, however, accounts for why the custom arose in some countries and not others, or why it has spread to some services, such as food delivery, while remaining rare in others, such as medical care. Here historians have more to offer than economists. In the United States, tipping spread in the late nineteenth century partly because it allowed employers to pay certain workers little or nothing in wages, shifting the cost of their labor directly to customers. Once established, the custom became self-sustaining: wages were set on the assumption that tips would be paid, so that a diner who refused to tip was no longer withholding a bonus but taking part of the server's pay.
+
+=== rc13-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Tipping is irrational and should be abolished.
+B) Tipping is best understood as a way for customers to monitor service.
+C) The persistence of tipping is better explained by social norms than by monitoring, though the custom's origins and spread call for a historical explanation.
+D) Diners tip mainly because of the weather and their mood.
+E) Tipping spread in the United States because of the food delivery industry.
+* C
+> The passage rejects monitoring, favors norms for why people tip, and turns to history for why the custom exists where it does.
+- A: Not argued.
+- B: The passage finds this theory weak.
+- D: These are mentioned as factors, not the main explanation.
+- E: Delivery is a modern example, not the origin.
+
+=== rc13-2 | RD | 2
+? According to the passage, studies of tipping have found that
+A) tips rise sharply with the quality of service
+B) the size of the bill explains more of the variation in tips than customers' ratings of service do
+C) most diners refuse to tip when traveling
+D) servers work harder when tips are larger
+E) tipping rates differ widely from diner to diner
+* B
+> The second paragraph says the bill, mood and weather explain more than service ratings.
+- A: The opposite of what was found.
+- C: The first paragraph says travelers tip too.
+- D: Not reported.
+- E: The third paragraph says rates vary little.
+
+=== rc13-3 | RS | 4
+? Which one of the following, if true, would most support the social-norm explanation over the monitoring explanation?
+A) Servers who smile receive larger tips.
+B) Customers who are regulars tip more than first-time customers.
+C) Restaurant owners rarely observe their servers directly.
+D) Diners who receive poor service usually leave close to the customary tip anyway, but feel uncomfortable leaving much less.
+E) Diners tip more on larger bills.
+* D
+> Paying the customary amount despite poor service, out of discomfort, is what a norm predicts and monitoring does not.
+- A: Could fit either view.
+- B: Points to relationships, which neither explanation relies on.
+- C: Supports the premise of the monitoring view.
+- E: Fits both views.
+
+=== rc13-4 | RF | 3
+? The author mentions food delivery and medical care primarily in order to
+A) illustrate a pattern in the spread of tipping that the economic explanations cannot account for
+B) argue that doctors should be tipped
+C) show that tipping is declining
+D) support the monitoring explanation
+E) compare the quality of service in different industries
+* A
+> The fourth paragraph uses them to show that neither economic account explains which services are tipped.
+- B: Not suggested.
+- C: The passage describes tipping spreading.
+- D: Unrelated.
+- E: Quality isn't compared.
+
+=== rc13-5 | RI | 4
+? It can be inferred from the passage that, once tipping became established in the United States, refusing to tip came to be seen as
+A) a legitimate response to poor service
+B) a way of encouraging better service
+C) a decision with no effect on the server
+D) more common among travelers
+E) depriving the server of part of their expected pay
+* E
+> Because wages assumed tips, refusing to tip meant "taking part of the server's pay."
+- A: The passage doesn't say this.
+- B: The monitoring view, not the historical point.
+- C: The opposite.
+- D: Not stated.
+
+=== rc13-6 | RO | 3
+? Which one of the following best describes the organization of the passage?
+A) A practice is described, and its benefits are listed.
+B) A puzzle is posed, one explanation is found wanting, a second is found more adequate, and a remaining question is addressed by a different discipline.
+C) A theory is proposed, and evidence is presented that confirms it.
+D) Two explanations are compared, and the author concludes that both are equally adequate.
+E) The history of a custom is traced from its origins to the present.
+* B
+> Paragraph 1 poses the puzzle, 2 rejects monitoring, 3 favors norms, and 4 turns to history.
+- A: Benefits aren't listed.
+- C: More than one theory is considered.
+- D: The author favors norms.
+- E: History appears only in the last paragraph.
+
+=== rc13-7 | RN | 4
+? The "self-sustaining" custom described in the last paragraph is most analogous to which one of the following?
+A) A store that raises prices because customers are willing to pay more
+B) A school that adds a course because students request it
+C) A town whose residents drive because there is no bus service, and which has no bus service because everyone drives
+D) A company that rewards its best employees with bonuses
+E) A club that charges dues to pay for its events
+* C
+> Each side's behavior assumes the other's, so the pattern holds itself in place: wages assume tips, and tips are needed because of the wages.
+- A: One-way cause.
+- B: One-way cause.
+- D: A reward system, not a self-reinforcing loop.
+- E: An ordinary exchange.

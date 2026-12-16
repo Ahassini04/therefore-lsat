@@ -1,0 +1,92 @@
+### rc11 | Humanities | Documentary photography and staging
+Documentary photography has long rested on an unspoken promise: that what the photograph shows was there in front of the camera, and that the photographer recorded it rather than arranged it. When that promise is found to have been broken, the reaction is often severe. Photographs once celebrated as witnesses to history have been dismissed as frauds upon the discovery that a body was moved, a prop added, or a scene repeated for a better angle.
+
+Yet the history of the form complicates this standard. Early documentary photographers worked with heavy cameras and long exposures that made candid capture nearly impossible; subjects had to hold still, and scenes had to be composed in advance. Even after equipment improved, many photographers whose work is now regarded as canonical asked subjects to move, repeated gestures, or chose among dozens of frames the one that best expressed what they had seen. To insist that only unarranged images count as documentary would strip the category of much of its foundational work.
+
+Some critics conclude from this history that the line between documentary and staged photography is illusory, and that every photograph is a construction. But this conclusion moves too fast. There is a difference between choosing which moment to record and fabricating the moment itself. A photographer who waits for a laborer to raise his head, or asks him to repeat a motion he performs every day, is still recording something true about that laborer's work. A photographer who dresses a stranger as a laborer and poses him in a field he has never worked has recorded nothing but the photographer's idea.
+
+The relevant question, then, is not whether a photographer intervened, since nearly all did, but whether the intervention preserved or replaced the reality the image claims to show. This standard is harder to apply than a simple ban on arrangement; it requires knowing the circumstances in which a photograph was made, and it will leave some cases in genuine doubt. But it has the advantage of matching the judgments we actually make. We do not feel deceived when we learn that a photographer asked a family to gather on their porch; we do feel deceived when we learn that the family was hired.
+
+=== rc11-1 | RMP | 3
+? Which one of the following most accurately expresses the main point of the passage?
+A) Documentary photographs should never be arranged by the photographer.
+B) Every photograph is a construction, so the category of documentary photography is meaningless.
+C) Early photographers were unable to capture candid images.
+D) Whether a documentary photograph is legitimate should depend on whether the photographer's intervention preserved or replaced the reality shown, not on whether there was any intervention.
+E) Viewers are usually deceived by documentary photographs.
+* D
+> The fourth paragraph states the author's standard, which the rest of the passage builds toward.
+- A: The view the author rejects.
+- B: The critics' view, which the author says "moves too fast."
+- C: A supporting historical detail.
+- E: The author says we don't feel deceived by many interventions.
+
+=== rc11-2 | RF | 3
+? The author discusses early photographers' heavy cameras and long exposures primarily in order to
+A) explain why documentary photography became popular
+B) show that a strict ban on arrangement would exclude much of the form's foundational work
+C) criticize early photographers for staging their images
+D) argue that modern equipment makes documentary photography more truthful
+E) support the critics' claim that every photograph is a construction
+* B
+> The second paragraph uses this history to show that the "no arrangement" standard would strip the category of its foundations.
+- A: Popularity isn't discussed.
+- C: The author doesn't criticize them.
+- D: Not argued.
+- E: The author goes on to reject that claim.
+
+=== rc11-3 | RA | 3
+? The author's attitude toward the critics described in the third paragraph is best described as
+A) partial agreement with their premise combined with rejection of their conclusion
+B) complete agreement
+C) indifference
+D) contempt for their motives
+E) uncertainty about whether they are right
+* A
+> The author accepts the historical point but says their conclusion "moves too fast."
+- B: The author rejects their conclusion.
+- C: The author engages directly.
+- D: Motives aren't questioned.
+- E: The author takes a clear position.
+
+=== rc11-4 | RN | 4
+? Which one of the following is most analogous to the distinction the author draws in the third paragraph?
+A) A journalist who quotes a source accurately versus one who quotes a source at length
+B) A painter who uses oils versus one who uses watercolors
+C) A historian who writes about wars versus one who writes about trade
+D) A biographer who reads a subject's letters versus one who interviews the subject's friends
+E) A reporter who chooses which of a politician's statements to quote versus one who invents a statement the politician never made
+* E
+> Selecting among real moments versus fabricating one: choosing real quotations versus inventing them.
+- A: Both are accurate; length isn't the point.
+- B: Different media, not truth versus fabrication.
+- C: Different subjects.
+- D: Different sources, both genuine.
+
+=== rc11-5 | RI | 4
+? Based on the passage, the author would most likely regard which one of the following as a legitimate documentary photograph?
+A) A photograph of a fisherman, taken after the photographer asked him to cast his net again so the light would be better
+B) A photograph of an actor dressed as a miner, presented as a miner
+C) A photograph of a street scene in which the photographer added a crying child from another image
+D) A photograph of a farm family who were paid to pose as refugees
+E) A photograph of a protest staged by the photographer's friends
+* A
+> Repeating a real, everyday action preserves the reality, just like the laborer example.
+- B: Replaces reality, like the hired "laborer."
+- C: Fabricates part of the scene.
+- D: Like the hired family.
+- E: A fabricated event.
+
+=== rc11-6 | RD | 2
+? According to the passage, the author's proposed standard
+A) is easy to apply in every case
+B) requires no knowledge of how a photograph was made
+C) requires knowing the circumstances of a photograph's making and may leave some cases uncertain
+D) has been adopted by most museums
+E) applies only to early photography
+* C
+> The fourth paragraph says the standard "requires knowing the circumstances" and will leave "some cases in genuine doubt."
+- A: The author says it is harder to apply.
+- B: The opposite.
+- D: Not mentioned.
+- E: Not limited to early work.

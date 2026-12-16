@@ -1,0 +1,450 @@
+=== fl-025 | FL | 3 | CAU
+Columnist: In the past twenty years, cities that built new sports stadiums saw employment rise in the neighborhoods around them. Our city council is therefore right to fund a new stadium: doing so will create jobs near the site.
+? The reasoning in the columnist's argument is most vulnerable to criticism on the grounds that it
+A) takes for granted that the rise in employment near other stadiums was brought about by the stadiums rather than by something else
+B) overlooks the possibility that some jobs near the stadium would be filled by people who live elsewhere
+C) assumes that what is true of stadiums as a group must be true of each stadium
+D) fails to establish that the city council has the authority to fund a stadium
+E) treats the council's decision to fund the stadium as evidence that the stadium will succeed
+* A
+> The evidence is only that stadiums and job growth went together. Cities may have built stadiums in neighborhoods that were already growing, so the argument assumes the stadiums caused the growth.
+- B: The conclusion is about jobs near the site, not about who fills them.
+- C: The argument reasons from many cities to one, but its real gap is causal, not part-to-whole.
+- D: Authority isn't at issue; the claim is about effects.
+- E: The council's decision is the thing being defended, not evidence offered for it.
+
+=== fl-026 | FL | 3 | SAM
+Editor: Our magazine invited readers to vote online for the best novel of the decade, and more than 40,000 responded. Nearly 70 percent chose Harbor Lights. Clearly, most people who read novels consider Harbor Lights the decade's best.
+? Which one of the following most accurately describes a flaw in the editor's reasoning?
+A) It assumes that a novel popular with readers must also be admired by critics.
+B) It draws a conclusion about all novel readers from a group whose members chose to respond and may not be typical of novel readers.
+C) It presumes that the novel's popularity will last.
+D) It confuses the number of people who voted with the number of votes cast.
+E) It takes for granted that a majority opinion is the correct one.
+* B
+> The voters were the magazine's own readers who chose to answer an online poll. However large, that group may not represent novel readers in general.
+- A: Critics aren't mentioned.
+- C: The conclusion is about current opinion, not the future.
+- D: Nothing suggests people voted more than once.
+- E: The conclusion is only about what people think is best, not about which novel actually is.
+
+=== fl-027 | FL | 2 | CON
+Manager: Every employee who completed the safety course this year received a raise. Since Dana received a raise this year, she must have completed the safety course.
+? The manager's reasoning is flawed because it
+A) presumes that every employee who received a raise deserved one
+B) relies on a premise that is inconsistent with its conclusion
+C) treats completing the course as if it were required for a raise, when the premise says only that it guarantees one
+D) generalizes from a single employee's case to every employee
+E) fails to consider that some employees who completed the course may not have received a raise
+* C
+> Course → raise. The manager reasons backward from the raise to the course. Others may have gotten raises for other reasons.
+- A: Whether raises were deserved doesn't matter.
+- B: The premise and conclusion don't conflict.
+- D: The argument goes from a general rule to Dana, not the other way.
+- E: The premise rules this out.
+
+=== fl-028 | FL | 3 | TERM
+Critic: The museum's new director promised to make the collection more accessible. Yet since she took over, the museum has extended its opening hours only once, and admission prices have gone up. So the director has broken her promise.
+? The critic's argument is most vulnerable to the objection that it
+A) attacks the director's character rather than her record
+B) fails to consider that the previous director also raised prices
+C) draws a conclusion about the future from evidence about the past
+D) overlooks the possibility that the director meant to make the collection more accessible in ways other than through hours and prices
+E) assumes that whatever is true of the museum as a whole is true of its director
+* D
+> "Accessible" could mean online access, wheelchair access, free days or loans. The critic counts only hours and prices.
+- A: The critic does cite her record.
+- B: The predecessor's actions don't bear on this promise.
+- C: The conclusion is about what has already happened.
+- E: No part-to-whole move is made.
+
+=== fl-029 | FL | 2 | SRC
+Ramos: The senator's proposal to tax sugary drinks would reduce obesity.
+Chu: That proposal can be dismissed. The senator owns shares in a bottled-water company, and bottled-water sales would rise if sugary drinks became more expensive.
+? Chu's response is flawed because it
+A) presupposes that taxes never change what people buy
+B) fails to show that bottled water is healthier than sugary drinks
+C) takes for granted that the senator knew the tax would help the bottled-water company
+D) relies on a claim about the senator that Ramos explicitly denied
+E) rejects a proposal because of the possible motives of the person who made it rather than on its merits
+* E
+> Whether the senator profits says nothing about whether the tax would reduce obesity. Chu attacks the source, not the claim.
+- A: Chu actually assumes taxes would change buying, since water sales would rise.
+- B: Chu needn't compare the drinks.
+- C: Even if the senator knew, that wouldn't make the proposal wrong. This doesn't describe the flaw.
+- D: Ramos says nothing about the senator.
+
+=== fl-030 | FL | 3 | NUM
+Analyst: Last year Brightway Airlines carried more passengers out of Port City than any other airline, and its share of the city's passengers has grown for three years running. Brightway must therefore be the most profitable airline operating in Port City.
+? The analyst's reasoning is flawed in that it
+A) infers a conclusion about profit from evidence that concerns only the number of passengers carried
+B) fails to consider that other airlines may carry more passengers out of other cities
+C) assumes that the trend of the past three years will continue
+D) treats a claim about the city as a whole as if it applied to each airline
+E) relies on figures that are inconsistent with one another
+* A
+> Carrying the most passengers says nothing about costs or fares. Brightway might win passengers with low fares and lose money.
+- B: Only Port City is at issue.
+- C: The conclusion is about now, not the future.
+- D: No such move is made.
+- E: The figures are consistent.
+
+=== fl-031 | FL | 2 | CAU
+Gardener: My tomato plants wilted last week. Overwatering causes tomato plants to wilt, and last week the plants were given far more water than they need. So overwatering must have caused the wilting.
+? Which one of the following identifies a flaw in the gardener's reasoning?
+A) It assumes that tomato plants given too much water always wilt.
+B) It fails to consider that the wilting may have had some other cause, such as heat or disease.
+C) It draws a general conclusion from a single case.
+D) It relies on the gardener's own observations, which may be mistaken.
+E) It confuses the amount of water given with how often the plants were watered.
+* B
+> Showing that a possible cause was present doesn't show that it was the actual cause, unless other causes are ruled out.
+- A: The argument needn't assume overwatering always causes wilting.
+- C: The conclusion is about this one case.
+- D: Doubting the premises isn't a flaw in the reasoning.
+- E: Frequency isn't discussed.
+
+=== fl-032 | FL | 3
+Commentator: Every player on the newly assembled national team was the best at her position in the professional league last season. It follows that the national team will be the best team in international competition this year.
+? The commentator's reasoning is flawed in that it
+A) fails to explain how the players were chosen for the national team
+B) presumes that international competition is more demanding than league play
+C) confuses a team's record with its reputation
+D) infers that a group will excel merely because each of its members excelled individually
+E) treats the absence of evidence against a claim as evidence for it
+* D
+> A team of individual stars may still play badly together. What's true of each member isn't automatically true of the group.
+- A: Selection isn't relevant to the flaw.
+- B: The argument assumes nothing about relative difficulty.
+- C: Reputation isn't mentioned.
+- E: The argument offers positive evidence.
+
+=== fl-033 | FL | 3 | TERM
+Columnist: The law declares that all people are equal. But people plainly are not equal: some are taller, some stronger, some better at mathematics. So the law rests on a false premise.
+? The columnist's argument is flawed because it
+A) generalizes from a few differences to all differences
+B) attacks a law by criticizing the people who wrote it
+C) uses "equal" in one sense when describing the law and in a different sense when describing people
+D) assumes that physical traits matter more than intellectual ones
+E) presumes that a law is mistaken if most people disobey it
+* C
+> The law means equal standing or equal rights. The columnist refutes a different claim, that people have equal abilities.
+- A: The listed differences are real; the problem is the shift in meaning.
+- B: The lawmakers aren't mentioned.
+- D: No ranking of traits is made.
+- E: Disobedience isn't discussed.
+
+=== fl-034 | FL | 3 | CON
+Biologist: A frog species can survive a cold winter only if it produces a natural antifreeze in its cells. The wood frog produces such an antifreeze. Thus the wood frog can survive cold winters.
+? The reasoning in the biologist's argument is flawed because the argument
+A) relies on a generalization about frog species to reach a conclusion about a species the generalization does not cover
+B) fails to consider that some frogs survive winter by moving to warmer places
+C) assumes that wood frogs live where winters are cold
+D) uses the term "antifreeze" ambiguously
+E) takes a condition that is required for surviving a cold winter to be enough to ensure survival
+* E
+> Antifreeze is necessary ("only if"), but the argument treats it as sufficient. A frog could have antifreeze and still die from other causes.
+- A: The wood frog is a frog species, so the generalization covers it.
+- B: The premise says survival requires antifreeze, which rules this out.
+- C: The conclusion is conditional on cold winters, so no such assumption is needed.
+- D: The term is used consistently.
+
+=== fl-035 | FL | 3 | ANA
+Student: Doctors may consult medical references while treating patients, and lawyers may consult law books while preparing cases. So students should be allowed to consult their textbooks while taking exams.
+? The student's reasoning is most vulnerable to criticism on the grounds that it
+A) assumes that every student owns the textbooks for their courses
+B) appeals to the authority of doctors and lawyers on a matter outside their expertise
+C) concludes that a practice is acceptable merely because it is common
+D) overlooks a relevant difference between the purpose of an exam and the purpose of professional work
+E) confuses what professionals are allowed to do with what they actually do
+* D
+> Doctors and lawyers are trying to get the right result by any means. An exam is meant to measure what the student knows, so the analogy breaks down at the key point.
+- A: Ownership isn't relevant.
+- B: The student cites their practices, not their opinions.
+- C: The argument rests on analogy, not popularity.
+- E: The argument concerns what is allowed, consistently.
+
+=== fl-036 | FL | 4 | NUM
+Report: Over the past five years, the share of the city's traffic accidents that involved cyclists fell from 12 percent to 8 percent. Clearly, cycling in the city has become safer.
+? The reasoning in the report is flawed because it
+A) draws a conclusion about the risk cyclists face from information only about the proportion of all accidents that involve cyclists
+B) assumes that accidents involving cyclists are usually caused by drivers
+C) relies on data covering too short a period
+D) overlooks the possibility that the city's roads have become safer for drivers
+E) presumes that the decline will continue
+* A
+> A falling share is consistent with more cyclist accidents if total accidents grew faster. It's also consistent with fewer accidents only because fewer people cycle. A share alone can't show risk per cyclist.
+- B: Fault isn't at issue.
+- C: Five years isn't obviously too short, and the real problem lies elsewhere.
+- D: If roads became safer for drivers, cyclists' share would tend to rise, not fall.
+- E: The conclusion is about the past five years.
+
+=== na-018 | NA | 3 | CAU
+Nutritionist: People who eat breakfast every day tend to weigh less than people who skip it. This is not because breakfast speeds up metabolism; studies show that breakfast eaters' metabolic rates are no higher than those of people who skip breakfast. So breakfast eaters' lower weight must be due to their eating less later in the day.
+? The nutritionist's argument depends on assuming which one of the following?
+A) Most people who skip breakfast do so in order to lose weight.
+B) People who skip breakfast eat more at lunch than at dinner.
+C) Breakfast eaters do not, as a group, get substantially more exercise than people who skip breakfast.
+D) Metabolic rate is the most important factor in determining weight.
+E) Every breakfast eater eats less later in the day than every person who skips breakfast.
+* C
+> The argument rules out metabolism and concludes the cause must be eating less. It assumes no other explanation, such as exercise. Negate C and the weight difference could come from exercise instead.
+- A: Motives for skipping don't matter.
+- B: How meals are split doesn't matter.
+- D: The argument needs nothing about metabolism's rank.
+- E: Far too strong. A tendency is enough.
+
+=== na-019 | NA | 4
+The number of bird species recorded in Millbrook's annual bird count has fallen by a third over the past decade. Since the count is conducted each year by the same volunteers using the same methods, the drop must reflect a real decline in the variety of birds living in the area.
+? Which one of the following is an assumption on which the argument depends?
+A) The number of volunteers has increased over the decade.
+B) Bird populations elsewhere in the region have also declined.
+C) No new bird species have moved into the Millbrook area.
+D) The volunteers' ability to spot and identify birds has not significantly declined over the decade.
+E) The methods used in the count are the most accurate methods available.
+* D
+> Same people, ten years older. If their eyesight or hearing has faded, fewer species might be recorded even though the birds are still there.
+- A: The stimulus says the volunteers are the same.
+- B: Other places don't matter.
+- C: New arrivals would make the decline in counted species even more striking.
+- E: The methods need only be consistent, not the best.
+
+=== na-020 | NA | 2 | PLAN
+City planner: Converting the old rail line into a bicycle path will reduce car traffic downtown. Many people who now drive downtown will bike there instead once a safe route exists.
+? The planner's argument requires the assumption that
+A) bicycling is healthier than driving
+B) the path will be used more on weekends than on weekdays
+C) most downtown businesses support the conversion
+D) no one who currently bikes downtown will stop doing so
+E) some people who now drive downtown live close enough to the rail line to use the path to get there
+* E
+> If none of the current drivers can reach the path, nobody switches and traffic doesn't fall.
+- A: Health isn't part of the argument.
+- B: Timing of use isn't needed.
+- C: Support doesn't affect whether traffic falls.
+- D: Current cyclists aren't driving now, so they don't affect car traffic.
+
+=== na-021 | NA | 4 | SRC
+Historian: The diary attributed to the ship's captain describes a violent storm on 14 March 1791. Port records show that the captain's ship was docked in Lisbon on that date, and no storm struck Lisbon then. So the diary was not written by the captain.
+? Which one of the following is an assumption required by the historian's argument?
+A) The port records for 1791 list every ship that docked in Lisbon.
+B) No other ship's captain kept a diary during 1791.
+C) The captain, if he wrote the diary, would not have recorded the storm under a date other than the one on which it occurred.
+D) Storms rarely struck Lisbon in March.
+E) The diary was written by someone who had sailed with the captain.
+* C
+> If the captain might have misdated an entry, a mismatch with the port records wouldn't show he didn't write it.
+- A: Too strong. The records need only be right about this one ship.
+- B: Other diaries are irrelevant.
+- D: Only whether a storm struck on that date matters.
+- E: The argument says only who didn't write it.
+
+=== na-022 | NA | 3 | VAL
+Some people argue that the city should not renovate the central library because most residents now find information online. But the library is the only place in the city where residents without home internet can use computers for free. So the city should renovate the library.
+? The argument relies on the assumption that
+A) most residents who use the library's computers have no other way to find information
+B) without the renovation, the library would be less able to provide free computer access
+C) the renovation would cost less than building a new library
+D) residents who find information online rarely visit the library
+E) the city has no other building that could house free public computers
+* B
+> The free computers support renovating only if the renovation helps keep them available. Negate B and the reason has nothing to do with renovating.
+- A: Too strong. Free access matters even if some users have alternatives.
+- C: Cost comparisons are never raised.
+- D: Not needed.
+- E: Tempting, but the argument says the library is the only place now. It needn't deny that some other building could be used.
+
+=== na-023 | NA | 4 | SAM
+Researcher: In our survey of regular marathon runners, 85 percent reported having had knee pain in the past year, compared with 40 percent of adults in general. So running marathons increases the risk of knee pain.
+? The researcher's argument depends on which one of the following assumptions?
+A) Most marathon runners also do other kinds of exercise.
+B) Knee pain is the most common injury among marathon runners.
+C) Adults in general rarely run long distances.
+D) Marathon runners are no more likely than other adults to report minor aches that other adults would not bother to mention.
+E) Every runner surveyed had run a marathon in the past year.
+* D
+> If runners simply notice and report small aches more readily, the gap in reports wouldn't show a gap in actual knee pain.
+- A: Other exercise doesn't affect the comparison.
+- B: Ranking injuries isn't needed.
+- C: Not needed. The comparison group is adults in general.
+- E: "Regular marathon runners" is enough; this exact condition isn't required.
+
+=== na-024 | NA | 3
+Economist: When a country's currency weakens, its exports become cheaper for foreign buyers. Kestria's currency has weakened sharply this year, so Kestria's exporters should expect their foreign sales to rise.
+? Which one of the following is an assumption the economist's argument requires?
+A) Kestria's exporters sell mainly to a single foreign country.
+B) Kestria's currency will continue to weaken next year.
+C) Kestria imports more than it exports.
+D) Foreign buyers prefer Kestria's goods to those of other countries.
+E) Kestria's exports have not become more expensive to foreign buyers for some other reason, such as new tariffs, that outweighs the effect of the weaker currency.
+* E
+> The argument goes from a weaker currency to cheaper exports to more sales. If tariffs or other costs raised the price anyway, the first step fails.
+- A: The customer base doesn't matter.
+- B: This year's weakening is enough.
+- C: The trade balance isn't relevant.
+- D: Lower prices could raise sales even without a preference.
+
+=== na-025 | NA | 3 | VAL
+Ethicist: A promise made under pressure is not binding. Last year Orrin promised his employer that he would not go to work for a competitor, but he made the promise only because he would otherwise have lost his job. So Orrin's promise is not binding.
+? The ethicist's argument depends on the assumption that
+A) Orrin's employer knew that Orrin did not want to make the promise
+B) promises made to employers are generally less binding than other promises
+C) a promise made to avoid losing one's job counts as a promise made under pressure
+D) Orrin would have kept the promise if it were binding
+E) no promise made under pressure has ever been kept
+* C
+> The principle covers promises made under pressure. The facts describe a promise made to keep a job. The argument needs the second to count as the first.
+- A: What the employer knew doesn't matter.
+- B: No comparison is needed.
+- D: Whether he'd have kept it is irrelevant.
+- E: Far too strong and irrelevant.
+
+=== na-026 | NA | 3 | CAU
+A software company found that teams using its project-tracking program completed projects 20 percent faster than teams that did not use it. The company concluded that the program speeds up project completion and began requiring every team to use it.
+? The company's conclusion depends on which one of the following assumptions?
+A) The teams that chose to use the program were not already faster at completing projects before they began using it.
+B) The program is easy to learn.
+C) Every size of project was completed faster with the program.
+D) No other program speeds up projects more.
+E) Faster completion did not come at the cost of lower-quality work.
+* A
+> If quick teams were the ones who adopted the program, the speed gap reflects who chose it, not what it does.
+- B: Ease of learning isn't needed.
+- C: Too strong.
+- D: Comparisons with other programs aren't needed.
+- E: The conclusion is about speed only, so quality isn't required.
+
+=== na-027 | NA | 5 | SRC
+Art dealer: This painting is signed "V. Marell," and Marell's paintings sell for high prices. But Marell never signed a painting with an initial; she always signed her full name. Therefore, this painting is not by Marell.
+? Which one of the following is an assumption on which the dealer's argument depends?
+A) Marell's paintings are often forged.
+B) If the painting were by Marell, the signature on it would have been put there by Marell herself.
+C) No other painter has signed works with the initial V.
+D) Marell signed every painting she completed.
+E) The price of a painting depends mainly on its signature.
+* B
+> The premise is about how Marell signed. If a later owner added the signature to a genuine Marell, the odd signature wouldn't show the painting isn't hers.
+- A: Forgery rates don't matter.
+- C: Other painters aren't relevant.
+- D: Tempting, but not needed. Even if some works were unsigned, this one is signed in a way she never used.
+- E: Price is beside the point.
+
+=== sa-013 | SA | 2 | CON
+Any restaurant that earns a top rating from the city's food critics sees its reservations double. The Linden has just earned a top rating from the city's food critics. So the Linden will have to hire more staff.
+? The conclusion follows logically if which one of the following is assumed?
+A) Restaurants that hire more staff earn higher ratings.
+B) The Linden's reservations will double.
+C) Most restaurants with top ratings hire more staff.
+D) Any restaurant whose reservations double will have to hire more staff.
+E) The Linden was understaffed before the rating.
+* D
+> Top rating → reservations double, given. Add D (reservations double → hire staff), and the conclusion follows.
+- A: This runs the wrong direction.
+- B: This already follows from the premises and doesn't reach hiring.
+- C: "Most" doesn't guarantee the Linden.
+- E: Being understaffed before doesn't force hiring.
+
+=== sa-014 | SA | 3 | SRC
+Only people who have read the original contract can judge whether the settlement was fair. None of the commentators on the evening news has read the original contract. So the commentators' opinions about the settlement should be disregarded.
+? Which one of the following, if assumed, enables the conclusion to be properly drawn?
+A) Commentators on the evening news rarely read legal documents.
+B) The opinions of people who cannot judge whether the settlement was fair should be disregarded.
+C) Anyone who has read the original contract can judge whether the settlement was fair.
+D) The settlement was unfair.
+E) Opinions about legal settlements should be based on the original documents.
+* B
+> The premises show the commentators can't judge the settlement. B links "can't judge" to "disregard."
+- A: Doesn't reach "disregard."
+- C: This reverses the premise.
+- D: Irrelevant.
+- E: Says what opinions should be based on, but not that others should be disregarded.
+
+=== sa-015 | SA | 4 | CON
+Every bird species that nests on Orrin Island also nests on the mainland. Since the gray plover does not nest on the mainland, the gray plover is not threatened by the development planned for Orrin Island.
+? The conclusion follows logically if which one of the following is assumed?
+A) The planned development will threaten every species that nests on Orrin Island.
+B) Species that nest on the mainland are not threatened by development.
+C) Only species that nest on Orrin Island are threatened by the planned development.
+D) The gray plover nests somewhere other than the mainland.
+E) Most species threatened by the development nest on the mainland.
+* C
+> By the contrapositive of the premise, the plover doesn't nest on Orrin Island. C says only Orrin Island nesters are threatened, so the plover isn't.
+- A: This runs the wrong direction. It says who is threatened, not who isn't.
+- B: The plover doesn't nest on the mainland, so this doesn't apply to it.
+- D: Doesn't connect to the threat.
+- E: "Most" guarantees nothing about the plover.
+
+=== sa-016 | SA | 3 | NUM
+Hendricks Farm sold more pounds of apples this year than last year. Therefore, Hendricks Farm's revenue from apple sales was higher this year than last year.
+? The conclusion above follows logically if which one of the following is assumed?
+A) Hendricks Farm grew more apples this year than last year.
+B) Apple prices across the region rose this year.
+C) Hendricks Farm sold apples to more customers this year.
+D) Hendricks Farm's costs did not rise this year.
+E) The average price per pound that Hendricks Farm received for its apples was no lower this year than last year.
+* E
+> Revenue is pounds × price. More pounds at a price no lower means more revenue.
+- A: Growing isn't selling.
+- B: Regional prices don't fix Hendricks's price.
+- C: Customer count doesn't settle revenue.
+- D: Costs affect profit, not revenue.
+
+=== sa-017 | SA | 4 | VAL
+Ethicist: It is wrong to deceive someone unless the deception prevents serious harm to that person. When Teresa told her friend that critics had admired his failed restaurant, she did not prevent any harm to him. So Teresa acted wrongly.
+? Which one of the following, if assumed, allows the ethicist's conclusion to be properly drawn?
+A) Teresa's friend would have been seriously harmed by learning the truth.
+B) Teresa knew that critics had not admired the restaurant when she told her friend that they had.
+C) Deceiving a friend is worse than deceiving a stranger.
+D) Teresa's friend believed what she told him.
+E) It is wrong to deceive someone whenever the deception benefits the deceiver.
+* B
+> The principle applies only to deception. Nothing yet says Teresa's statement was false or that she knew it. B makes it a deception, and then the principle condemns it.
+- A: This contradicts the premise and would block the conclusion.
+- C: Comparisons aren't needed.
+- D: Belief alone doesn't make the statement a deception.
+- E: Nothing says Teresa benefited.
+
+=== sa-018 | SA | 3 | CON
+Some of the paintings in the Harlow exhibit are watercolors. All of the watercolors in the exhibit were lent by private collectors. Therefore, some of the paintings in the Harlow exhibit are insured by the gallery.
+? The conclusion follows logically if which one of the following is assumed?
+A) Every painting lent by a private collector is insured by the gallery.
+B) Some paintings insured by the gallery are watercolors.
+C) Only watercolors are lent by private collectors.
+D) Most paintings in the exhibit were lent by private collectors.
+E) The gallery insures every painting it owns.
+* A
+> Some paintings are watercolors, which are lent, and with A they're insured. So some paintings are insured.
+- B: Reverses what's needed.
+- C: Doesn't reach insurance.
+- D: Doesn't reach insurance.
+- E: Lent paintings aren't owned by the gallery, so this doesn't apply.
+
+=== sa-019 | SA | 4 | PLAN
+Councilor: The city should approve the new apartment tower only if it will not overload the neighborhood's sewer system. According to the engineers' report, the tower would add more waste than the system can handle unless the system is upgraded, and the developer has refused to pay for an upgrade. So the city should not approve the tower.
+? The councilor's conclusion follows logically if which one of the following is assumed?
+A) The neighborhood's sewer system is already near capacity.
+B) The city should approve any building that would not overload the sewer system.
+C) The engineers' report is accurate.
+D) If the developer does not pay for an upgrade, the sewer system will not be upgraded.
+E) The developer could afford to pay for an upgrade.
+* D
+> Overload happens unless the system is upgraded. D guarantees there will be no upgrade, so the tower would overload the system and fail the "only if" condition.
+- A: Doesn't rule out an upgrade paid for by someone else.
+- B: This is the reverse of the principle and doesn't yield "should not."
+- C: The argument already treats the report as true. The gap is whether anyone else would pay.
+- E: Ability to pay is irrelevant once the developer refuses.
+
+=== sa-020 | SA | 2 | CON
+No one who has served on the club's board may enter the design competition. Priya is entering the design competition. So Priya has never been an officer of the club.
+? Which one of the following, if assumed, enables the conclusion to be properly inferred?
+A) Everyone who has served on the board has been an officer of the club.
+B) Priya has never served on the board.
+C) Everyone who has been an officer of the club has served on the board.
+D) Some officers of the club have served on the board.
+E) Most people entering the competition have never been officers of the club.
+* C
+> Priya is entering, so she hasn't served on the board. C says every officer has served on the board, so she was never an officer.
+- A: This runs the wrong direction.
+- B: Already follows, and doesn't reach "officer."
+- D: "Some" doesn't cover Priya.
+- E: "Most" guarantees nothing.
