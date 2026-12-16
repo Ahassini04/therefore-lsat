@@ -600,3 +600,9 @@ th{font:11px var(--mono);text-transform:lowercase;letter-spacing:.02em}
 .fixbar .meter{background:var(--line)}
 @media(max-width:560px){.wrow{grid-template-columns:minmax(0,1fr) auto;row-gap:6px}.wrow .track{grid-column:1/-1;grid-row:2}}
 .brand,.streak{white-space:nowrap}
+
+/* old-address notice */
+.moved{display:grid;gap:18px;align-content:start;padding-top:56px;padding-bottom:72px;max-width:620px}
+.moved .brand{display:flex;gap:10px;align-items:center;font:italic 400 28px/1 var(--display)}
+.moved .lede{font-size:18px;line-height:1.55;color:var(--ink2)}
+.moved .lede b{color:var(--ink)}

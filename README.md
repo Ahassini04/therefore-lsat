@@ -62,8 +62,8 @@ follows them between devices. Answers made before signing in are uploaded on fir
    If asked, set up the consent screen first: External, app name *Lock In*, your email.
 4. **Turn on Google in Supabase.** Authentication → Sign In / Providers → Google: enable it and paste the client ID and secret.
 5. **Allow your site's address.** Authentication → URL Configuration: set *Site URL* to your Cloudflare address
-   (for example `https://therefore.pages.dev`) and add these *Redirect URLs*:
-   `https://therefore.pages.dev/**` and `http://localhost:5173/**`.
+   (for example `https://lock-in-lsat.pages.dev`) and add these *Redirect URLs*:
+   `https://lock-in-lsat.pages.dev/**` and `http://localhost:5173/**`.
 6. **Give the site the keys.** Project Settings → API keys: copy the project URL and the anon (publishable) key.
    - Locally: copy `.env.example` to `.env.local` and fill both in, then restart `npm run dev`.
    - On Cloudflare Pages: Settings → Variables and secrets → add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`
