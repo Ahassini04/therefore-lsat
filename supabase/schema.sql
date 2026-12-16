@@ -11,6 +11,9 @@ create table if not exists public.progress_docs (
 
 alter table public.progress_docs enable row level security;
 
+-- Signed-in users reach the table through the Data API; the policies below limit them to their own rows.
+grant select, insert, update, delete on public.progress_docs to authenticated;
+
 -- Every signed-in user can read and write only their own rows.
 create policy "read own progress" on public.progress_docs
   for select to authenticated using ((select auth.uid()) = user_id);
