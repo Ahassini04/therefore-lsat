@@ -1,4 +1,4 @@
--- Therefore: cloud copy of each signed-in user's progress.
+-- Lock In: cloud copy of each signed-in user's progress.
 -- Run once in the Supabase SQL editor (Database → SQL editor → New query).
 
 create table if not exists public.progress_docs (

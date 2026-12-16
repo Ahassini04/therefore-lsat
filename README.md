@@ -1,4 +1,4 @@
-# Therefore
+# Lock In
 
 Daily LSAT practice in the browser:
 
@@ -59,7 +59,7 @@ follows them between devices. Answers made before signing in are uploaded on fir
 3. **Make a Google sign-in client.** In [Google Cloud Console](https://console.cloud.google.com/apis/credentials):
    Create credentials → OAuth client ID → Web application. Under *Authorized redirect URIs* add
    `https://<your-project-ref>.supabase.co/auth/v1/callback` (Supabase shows this exact URL on the Google provider page).
-   If asked, set up the consent screen first: External, app name *Therefore*, your email.
+   If asked, set up the consent screen first: External, app name *Lock In*, your email.
 4. **Turn on Google in Supabase.** Authentication → Sign In / Providers → Google: enable it and paste the client ID and secret.
 5. **Allow your site's address.** Authentication → URL Configuration: set *Site URL* to your Cloudflare address
    (for example `https://therefore.pages.dev`) and add these *Redirect URLs*:

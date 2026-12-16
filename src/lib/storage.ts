@@ -8,6 +8,7 @@
  * A backup code is the JSON of every document; restoring merges it in (see mergeDoc).
  */
 
+// The app was first called Therefore; these ids stay so saved progress and old backup codes keep working.
 const NS = 'therefore.v1:'
 export type Doc = Record<string, unknown>
 
@@ -159,7 +160,7 @@ class ProgressStore {
   /** Merge a backup code into the current progress. Returns how many documents it held. */
   restore(code: string): number {
     const o = JSON.parse(code) as { app?: string; docs?: Record<string, unknown> }
-    if (!o || o.app !== 'therefore' || typeof o.docs !== 'object' || !o.docs) throw new Error('That isn’t a Therefore backup.')
+    if (!o || o.app !== 'therefore' || typeof o.docs !== 'object' || !o.docs) throw new Error('That isn’t a Lock In backup.')
     let n = 0
     for (const [name, d] of Object.entries(o.docs)) {
       if (!/^[A-Za-z0-9_.:@+-]+$/.test(name) || !d || typeof d !== 'object') continue

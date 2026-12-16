@@ -70,7 +70,7 @@ export function App() {
           <footer className="foot">
             <div className="wrap">
               <p>
-                <b>Therefore</b> — original practice questions written in the style of the LSAT. Not affiliated with or endorsed by the Law School Admission
+                <b>Lock In</b> — original practice questions written in the style of the LSAT. Not affiliated with or endorsed by the Law School Admission
                 Council. Official PrepTests are on <a href="https://www.lsac.org/lawhub">LawHub</a>. <Link to="/privacy">Privacy</Link>
               </p>
             </div>
@@ -120,7 +120,7 @@ function Header({ ready }: { ready: boolean }) {
       <div className="wrap bar">
         <Link className="brand" to="/">
           <Logo />
-          therefore
+          lock in
         </Link>
         <div className="meta">
           {streak > 0 && (
@@ -176,7 +176,7 @@ function Pages() {
   const [day, setDay] = useState(dayKey)
 
   useEffect(() => {
-    document.title = `${TITLES[pathname] ?? 'Today'} · Therefore`
+    document.title = `${TITLES[pathname] ?? 'Today'} · Lock In`
     // a #section link scrolls itself (see Stats)
     if (!location.hash) window.scrollTo(0, 0)
   }, [pathname])
