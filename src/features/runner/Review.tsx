@@ -75,7 +75,7 @@ export function Review({ id, items, title, start = 0 }: { id: number; items: Rev
           <div className="stem">{q.q}</div>
           <Choices q={q} sel={ch < 0 ? null : ch} reveal />
           <Explanation q={q} sel={ch} />
-          {ch !== q.a && <WhyMissed qid={q.id} />}
+          {ch >= 0 && ch !== q.a && <WhyMissed qid={q.id} />}
         </section>
       </div>
     </div>

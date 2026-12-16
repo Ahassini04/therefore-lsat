@@ -49,7 +49,7 @@ export function Sprint({ id, day, ids, start, a }: Props) {
       if (rec) Daily.put(day, { ...rec, a: list, sc, at, done: true, e: Date.now() })
     }
     const res = list.map((x) => ({ id: ids[x[0]], ch: x[1], ok: !!x[2], sec: x[3] }))
-    Overlays.replace(id, { kind: 'sprintResult', day, score: sprintScore(list, ids.length), res, prevBest })
+    Overlays.replace(id, { kind: 'sprintResult', day, score: sprintScore(list, ids.length, (ends - Date.now()) / 1000), res, prevBest })
   }
 
   // time up, or every question answered (also covers reopening a finished sprint)
@@ -83,7 +83,10 @@ export function Sprint({ id, day, ids, start, a }: Props) {
   }
   const strike = (k: number) => setOut((o) => (o.includes(k) ? o.filter((x) => x !== k) : [...o, k]))
   const leave = async () => {
-    if (await ask('Leave the sprint?', 'The clock keeps running while you are away. You can come back to it from the Today page until time is up.', 'Leave', 'Stay')) {
+    const ok = day
+      ? await ask('Leave the sprint?', 'The clock keeps running while you are away. You can come back to it from the Today page until time is up.', 'Leave', 'Stay')
+      : await ask('Leave the speed round?', 'Speed rounds aren’t saved, so this one ends here. Your answers so far still count toward your stats.', 'Leave', 'Stay')
+    if (ok) {
       done.current = true
       Overlays.close(id)
     }

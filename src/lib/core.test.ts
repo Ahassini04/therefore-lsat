@@ -124,4 +124,9 @@ describe('sprint score', () => {
     expect(sprintScore(run('r'.repeat(10), 16)).bonus).toBe(0)
     expect(sprintScore(run('rsssssssssssssss'.slice(0, 15), 1)).bonus).toBeLessThanOrEqual(2)
   })
+  it('counts time spent away from the sprint against the bonus', () => {
+    // 15 right in 4 minutes of answering, but only 10 seconds really left on the clock
+    expect(sprintScore(run('r'.repeat(15), 16), 15, 10).left).toBe(10)
+    expect(sprintScore(run('r'.repeat(15), 16), 15, 10).bonus).toBe(1)
+  })
 })

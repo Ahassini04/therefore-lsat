@@ -41,12 +41,13 @@ export interface SprintScore {
  * early earns a time bonus: a point per 10 seconds left, scaled by (right − wrong) out of the whole set,
  * so racing through carelessly earns no bonus.
  */
-export function sprintScore(a: DailyRecord['a'] = [], total = SPRINT_N): SprintScore {
+/** `clock`: seconds actually left on the clock at the finish, when known (time away from the sprint still runs). */
+export function sprintScore(a: DailyRecord['a'] = [], total = SPRINT_N, clock = Infinity): SprintScore {
   const right = a.filter((x) => x[2]).length
   const wrong = a.filter((x) => x[1] >= 0 && !x[2]).length
   const skipped = a.length - right - wrong
   const used = a.reduce((s, x) => s + (x[3] || 0), 0)
-  const left = a.length >= total ? Math.max(0, Math.round(SPRINT_MS / 1000 - used)) : 0
+  const left = a.length >= total ? Math.max(0, Math.round(Math.min(SPRINT_MS / 1000 - used, clock))) : 0
   const net = Math.max(0, right - wrong) / total
   const bonus = Math.round((left / 10) * net)
   return { pts: Math.max(0, PTS_RIGHT * right + PTS_WRONG * wrong + bonus), right, wrong, skipped, total, left, bonus }
@@ -97,7 +98,7 @@ export const Daily = {
     return n
   },
   /** a finished sprint's points */
-  points: (rec: DailyRecord) => sprintScore(rec.a, rec.qs?.length || SPRINT_N).pts,
+  points: (rec: DailyRecord) => sprintScore(rec.a, rec.qs?.length || SPRINT_N, rec.e ? (rec.s + SPRINT_MS - rec.e) / 1000 : Infinity).pts,
   best(except?: string): number {
     return this.history()
       .filter((r) => r.done && r.k !== except)
