@@ -47,7 +47,7 @@ export function App() {
   return (
     <div className="desk">
       <div className="binder">
-        <div className="page">
+        <div className="paper">
           <Header ready={boot.state === 'ready'} />
           <main>
             {boot.state === 'ready' ? (

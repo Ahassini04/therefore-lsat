@@ -370,8 +370,8 @@ h3{font-weight:600;letter-spacing:-.01em}
 .mono{font-family:var(--mono)}
 .desk{min-height:100vh;padding:20px 0 28px 20px}
 .binder{display:grid;grid-template-columns:minmax(0,1fr) 46px;max-width:1340px;margin:0 auto;align-items:start}
-.page{background:var(--bg);border-radius:12px 4px 4px 12px;min-height:calc(100vh - 48px);box-shadow:0 1px 0 rgba(40,28,10,.05),0 18px 50px -28px rgba(40,28,10,.35);position:relative;display:flex;flex-direction:column}
-.page>main{flex:1}
+.paper{background:var(--bg);border-radius:12px 4px 4px 12px;min-height:calc(100vh - 48px);box-shadow:0 1px 0 rgba(40,28,10,.05),0 18px 50px -28px rgba(40,28,10,.35);position:relative;display:flex;flex-direction:column}
+.paper>main{flex:1}
 .itabs{position:sticky;top:20px;display:flex;flex-direction:column;gap:6px;padding-top:34px}
 .itabs a{--c:var(--c-today);writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;width:34px;padding:22px 0;border-radius:0 9px 9px 0;background:color-mix(in srgb,var(--c) 64%,var(--desk));color:#16130F;font:500 13px var(--sans);letter-spacing:.02em;text-decoration:none;text-align:center;transition:width .18s ease,background .18s ease}
 .itabs a:hover{width:40px}
@@ -393,7 +393,7 @@ h3{font-weight:600;letter-spacing:-.01em}
   .itabs a{writing-mode:horizontal-tb;flex:1;width:auto;padding:10px 0 8px;border-radius:9px 9px 0 0}
   .itabs a:hover{width:auto}
   .itabs a[aria-current=page]{width:auto;padding-top:13px;margin-top:-3px}
-  .page{border-radius:0;min-height:100vh;box-shadow:none}
+  .paper{border-radius:0;min-height:100vh;box-shadow:none}
   .top{position:static;border-radius:0}
 }
 

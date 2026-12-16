@@ -13,7 +13,7 @@ export function Moved() {
   return (
     <div className="desk">
       <div className="binder">
-        <div className="page">
+        <div className="paper">
           <main className="wrap page moved">
             <p className="brand">
               <Logo />
