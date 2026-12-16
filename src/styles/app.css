@@ -373,7 +373,7 @@ h3{font-weight:600;letter-spacing:-.01em}
 .page{background:var(--bg);border-radius:12px 4px 4px 12px;min-height:calc(100vh - 48px);box-shadow:0 1px 0 rgba(40,28,10,.05),0 18px 50px -28px rgba(40,28,10,.35);position:relative;display:flex;flex-direction:column}
 .page>main{flex:1}
 .itabs{position:sticky;top:20px;display:flex;flex-direction:column;gap:6px;padding-top:34px}
-.itabs a{--c:var(--c-today);writing-mode:vertical-rl;width:34px;padding:22px 0;border-radius:0 9px 9px 0;background:color-mix(in srgb,var(--c) 64%,var(--desk));color:#16130F;font:500 13px var(--sans);letter-spacing:.02em;text-decoration:none;text-align:center;transition:width .18s ease,background .18s ease}
+.itabs a{--c:var(--c-today);writing-mode:vertical-rl;display:flex;align-items:center;justify-content:center;width:34px;padding:22px 0;border-radius:0 9px 9px 0;background:color-mix(in srgb,var(--c) 64%,var(--desk));color:#16130F;font:500 13px var(--sans);letter-spacing:.02em;text-decoration:none;text-align:center;transition:width .18s ease,background .18s ease}
 .itabs a:hover{width:40px}
 .itabs a[aria-current=page]{width:46px;background:var(--c)}
 .itabs .t-prac{--c:var(--c-prac)}.itabs .t-test{--c:var(--c-test)}.itabs .t-stat{--c:var(--c-stat)}
