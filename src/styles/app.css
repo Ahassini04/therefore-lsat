@@ -524,3 +524,5 @@ th{font:11px var(--mono);text-transform:lowercase;letter-spacing:.02em}
 .who .light{position:absolute;right:-1px;bottom:-1px;width:10px;height:10px;border-radius:50%;background:var(--good);border:2px solid var(--bg)}
 .who.s-syncing .light{background:var(--warn)}
 .who.s-error .light{background:var(--bad)}
+.privacy .sect p{max-width:64ch;line-height:1.6}
+.privacy .sect p+p{margin-top:12px}

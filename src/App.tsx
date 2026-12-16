@@ -7,6 +7,7 @@ import { OverlayHost } from './components/OverlayHost'
 import { Overlays } from './components/overlays'
 import { TooltipLayer } from './components/TooltipLayer'
 import { Practice } from './features/pages/Practice'
+import { Privacy } from './features/pages/Privacy'
 import { SettingsDialog } from './features/pages/SettingsDialog'
 import { Stats } from './features/pages/Stats'
 import { Tests } from './features/pages/Tests'
@@ -19,7 +20,7 @@ import { dayKey } from './lib/util'
 
 type Boot = { state: 'loading'; bytes: number } | { state: 'ready' } | { state: 'error'; message: string }
 
-const TITLES: Record<string, string> = { '/': 'Today', '/practice': 'Practice', '/tests': 'Tests', '/stats': 'Stats' }
+const TITLES: Record<string, string> = { '/': 'Today', '/practice': 'Practice', '/tests': 'Tests', '/stats': 'Stats', '/privacy': 'Privacy' }
 
 export function App() {
   const [boot, setBoot] = useState<Boot>({ state: 'loading', bytes: 0 })
@@ -70,7 +71,7 @@ export function App() {
             <div className="wrap">
               <p>
                 <b>Therefore</b> — original practice questions written in the style of the LSAT. Not affiliated with or endorsed by the Law School Admission
-                Council. Official PrepTests are on <a href="https://www.lsac.org/lawhub">LawHub</a>.
+                Council. Official PrepTests are on <a href="https://www.lsac.org/lawhub">LawHub</a>. <Link to="/privacy">Privacy</Link>
               </p>
             </div>
           </footer>
@@ -200,6 +201,7 @@ function Pages() {
       <Route path="/practice" element={<Practice />} />
       <Route path="/tests" element={<Tests />} />
       <Route path="/stats" element={<Stats />} />
+      <Route path="/privacy" element={<Privacy />} />
       <Route path="*" element={<Today />} />
     </Routes>
   )
