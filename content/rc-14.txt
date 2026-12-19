@@ -16,9 +16,9 @@ D) Radio-frequency noise is harmful to birds.
 E) Although not proven, the hypothesis that birds sense magnetic fields through light-dependent reactions in the eye is better supported than its main rival.
 * E
 > The passage weighs two explanations and favors the light-dependent one, with caveats.
-- A: The sun isn't discussed.
+- A: The sun's position is never discussed. The passage is about magnetic sensing.
 - B: The passage says the magnetite case has weakened.
-- C: Not claimed.
+- C: The passage never says robins need magnetite. It reports that the magnetite case has weakened.
 - D: Noise is discussed only as a test.
 
 === rc14-2 | RD | 2
@@ -30,10 +30,10 @@ D) the birds' magnetite deposits shifted
 E) the birds' vision changed
 * B
 > Stated in the first paragraph.
-- A: Not stated.
-- C: Not stated.
-- D: Not tested.
-- E: Not stated.
+- A: The passage never says the birds stopped moving. They kept hopping, in the rotated direction.
+- C: The birds' direction followed the field. The passage never says they flew south.
+- D: Magnetite isn't part of this experiment. It comes up in the second paragraph.
+- E: The birds' vision wasn't tested in this experiment.
 
 === rc14-3 | RF | 3
 ? The author mentions that iron-rich deposits in pigeons' beaks were found mostly in immune cells primarily in order to
@@ -44,9 +44,9 @@ D) explain why the evidence for the magnetite hypothesis has weakened
 E) support the light-dependent hypothesis directly
 * D
 > Cells unconnected to nerves can't serve as a sensor.
-- A: Not its purpose.
-- B: No comparison is drawn.
-- C: Irrelevant.
+- A: The detail isn't about how well pigeons navigate. It shows the deposits can't be sensors.
+- B: No comparison between pigeons and robins is drawn.
+- C: The birds' immune strength is beside the point. Immune cells matter only because they lack nerve connections.
 - E: It undermines the rival, rather than directly supporting this one.
 
 === rc14-4 | RS | 4
@@ -58,10 +58,10 @@ D) Pigeons navigate using smell.
 E) Radio-frequency noise has no effect on robins.
 * C
 > The missing evidence the last paragraph names.
-- A: Would weaken it.
-- B: Irrelevant.
-- D: Irrelevant.
-- E: Would weaken it.
+- A: The hypothesis says the compass needs light, so normal orientation in darkness would weaken it.
+- B: Magnetite in other animals doesn't bear on the light-dependent mechanism.
+- D: How pigeons use smell doesn't bear on whether robins sense the field through light.
+- E: The hypothesis predicts disruption by radio noise, so no effect would weaken it.
 
 === rc14-5 | RI | 4
 ? It can be inferred from the passage that a magnetite-based compass, unlike the light-dependent compass described, would most likely
@@ -72,10 +72,10 @@ D) respond only to the angle of field lines
 E) be found only in robins
 * A
 > The passage says the noise is "far too feeble to affect magnetite."
-- B: That's the light-dependent compass.
-- C: Same.
+- B: Working only in light is a feature of the light-dependent compass, not magnetite.
+- C: The eye is where the light-dependent compass is thought to be, not magnetite.
 - D: Same; a compass needle distinguishes north from south.
-- E: Not suggested.
+- E: The passage never suggests magnetite would be found only in robins. It's known in bacteria.
 
 === rc14-6 | RA | 3
 ? The author's attitude toward the light-dependent hypothesis is best described as
@@ -86,10 +86,10 @@ D) hostile
 E) cautiously favorable
 * E
 > "None of this amounts to proof," but it has "passed tests."
-- A: The author favors it.
+- A: The author favors the hypothesis, noting it passed tests that could have refuted it.
 - B: The author says it isn't proven.
 - C: The author takes a position.
-- D: Not hostile.
+- D: The author is favorable, so the attitude isn't hostile.
 
 === rc14-7 | RO | 3
 ? Which one of the following best describes the organization of the passage?
@@ -100,7 +100,7 @@ D) A history of migration research is given in chronological order.
 E) An experiment is described in detail and its flaws listed.
 * A
 > Puzzle, two explanations, a guarded verdict.
-- B: Not proven.
-- C: Not equal.
-- D: Not mainly a history.
-- E: Several experiments, not one.
+- B: The hypothesis isn't proven. The author says "None of this amounts to proof."
+- C: The author doesn't treat the two as equal. The light-dependent one is better supported.
+- D: The passage isn't mainly a chronological history. It weighs two explanations.
+- E: Several experiments are described, and the author doesn't list flaws in one.

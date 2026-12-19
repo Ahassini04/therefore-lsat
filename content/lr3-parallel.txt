@@ -9,9 +9,9 @@ E) All the paintings are oils. No sketches are paintings. So no sketches are oil
 * D
 > All A are B; no B are C; so no A are C.
 - A: Uses "some" and is invalid.
-- B: Invalid.
-- C: Uses "some."
-- E: Invalid.
+- B: This is invalid: two groups both being oils doesn't make one group part of the other. The original is a valid "all" plus "no" chain.
+- C: This starts with "some" and concludes "some ... not," a different form from the original's "all" and "no" chain.
+- E: This is invalid: sketches could still be oils without being paintings. The original's chain is valid.
 
 === pr-013 | PR | 3 | CON
 If it rains, the picnic will be canceled. If the picnic is canceled, the band will not be paid. It will rain. So the band will not be paid.
@@ -23,10 +23,10 @@ D) If the shipment arrives, the store will open. The store won't open. So the sh
 E) Either the shipment arrives or the store stays closed. The shipment won't arrive. So the store stays closed.
 * B
 > A → B, B → C, A; so C.
-- A: Reasons backward; invalid.
-- C: Reverses the chain.
-- D: A single contrapositive.
-- E: A disjunction.
+- A: This reasons backward from Mia working to the shipment arriving, which is invalid. The original moves forward through the chain.
+- C: This reverses the chain into a new conditional. The original applies the chain to a fact and reaches a definite result.
+- D: This uses a single conditional backward (contrapositive). The original chains two conditionals forward.
+- E: This is an either-or argument. The original links if-then statements into a chain.
 
 === pr-014 | PR | 4 | NUM
 The north orchard produced more apples than the south orchard, and the south orchard produced more than the east orchard. So the north orchard produced more apples than the east orchard.
@@ -38,9 +38,9 @@ D) Ruth lives near Sam, and Sam lives near Tim. So Ruth lives near Tim.
 E) Ruth is older than Sam, and Sam is older than Tim. So Ruth is older than Tim.
 * E
 > A relation that carries through: more than, older than.
-- A: Invalid.
-- B: Different reasoning.
-- C: Liking doesn't carry through.
+- A: This is invalid: both Ruth and Tim being taller than Sam doesn't rank Ruth against Tim. The original chains "more than" in one direction.
+- B: This reasons from size to output, not by chaining a comparison across three things.
+- C: Liking doesn't pass along a chain, so this reasoning fails where the original's "more than" works.
 - D: Nearness doesn't reliably carry through.
 
 === pr-015 | PR | 4
@@ -54,9 +54,9 @@ E) Either the soup is salty or Dana's taste is off. Neither is confirmed. So we 
 * C
 > Two options; one ruled out by a check; so the other.
 - A: Affirms one option to deny the other; invalid.
-- B: Conditional, and invalid.
-- D: Probabilistic, and invalid.
-- E: Draws no conclusion.
+- B: This is a conditional that reasons from the result back to the cause, which is invalid. The original rules out one of two options.
+- D: This works with "probably" and ends by denying an option. The original rules out one option with certainty and accepts the other.
+- E: This reaches no conclusion. The original rules out one option and concludes the other.
 
 === pr-016 | PR | 5 | CAU
 In the trial, plants given the new fertilizer grew taller than identical plants grown under the same conditions without it. So the fertilizer made the plants grow taller.
@@ -68,10 +68,10 @@ D) The supplement is popular. So it works.
 E) After I started using the fertilizer, my plants grew. So it made them grow.
 * A
 > A controlled comparison isolates the cause.
-- B: Uncontrolled.
-- C: A correlation.
-- D: Popularity.
-- E: Before and after.
+- B: Plants near the window may differ in more than sunlight. The original compares identical plants under the same conditions.
+- C: This is a plain correlation with no controlled comparison, unlike the original's matched trial.
+- D: Popularity isn't evidence of effect. The original relies on a controlled comparison.
+- E: This is a before-and-after observation with no comparison group, unlike the original's controlled trial.
 
 === pr-017 | PR | 3 | CON
 No one who misses the deadline can enter the contest. Jamal entered the contest. So Jamal did not miss the deadline.
@@ -84,9 +84,9 @@ E) Everyone who entered met the deadline. Jamal met the deadline. So he entered.
 * D
 > If X, then not Y; Y; so not X.
 - A: Valid but direct, not by contrapositive.
-- B: Invalid.
-- C: Different.
-- E: Invalid.
+- B: This is invalid: not missing the deadline doesn't guarantee entering. The original validly reasons from entering to not missing.
+- C: This uses "some" and ends with "may have," a different and weaker form than the original's definite contrapositive.
+- E: This is invalid: meeting the deadline doesn't mean Jamal entered. It reverses the rule.
 
 === pr-018 | PR | 4 | VAL
 Any policy that harms the poor without benefiting anyone else should be rejected. The proposed fee harms the poor and benefits no one else. So the proposed fee should be rejected.
@@ -98,10 +98,10 @@ D) The fee harms the poor. So it must benefit the rich.
 E) Any drug that should be withdrawn causes side effects. Drug X causes side effects. So it should be withdrawn.
 * B
 > A principle applied to a case that meets both conditions.
-- A: Denies a condition; invalid.
-- C: Uses "most."
-- D: Different reasoning.
-- E: Reverses the principle.
+- A: This reasons from one condition failing to the opposite conclusion, which is invalid. The original applies the principle when both conditions are met.
+- C: "Most" can't guarantee this case falls under the rule, unlike the original's "any."
+- D: This draws a new claim about who benefits rather than applying a principle to a case.
+- E: This reverses the principle: having side effects doesn't show a drug should be withdrawn.
 
 === pr-019 | PR | 3 | CON
 Every ticket holder may enter the gallery. Some ticket holders are children. So some children may enter the gallery.
@@ -113,10 +113,10 @@ D) Every employee gets parking. Joe gets parking. So Joe is an employee.
 E) No employee gets parking. Some employees are part-time. So some part-timers don't get parking.
 * A
 > All A are B; some A are C; so some C are B.
-- B: Invalid.
-- C: Invalid.
-- D: Invalid.
-- E: Valid but negative.
+- B: This is invalid: part-timers outside the employee group could still get parking for other reasons. The original is valid.
+- C: This is invalid: the part-timers and the employees who get parking might not overlap.
+- D: This is invalid: getting parking doesn't show Joe is an employee. It reverses the rule.
+- E: This argument is valid, but it's built on "no" and concludes "some ... don't." The original uses "every" and concludes a positive "some."
 
 === pr-020 | PR | 5
 The museum will open the new wing only if funding arrives and the building passes inspection. Funding has not arrived. So the museum will not open the new wing.
@@ -128,10 +128,10 @@ D) The team will qualify only if it wins its next game. It won. So it will quali
 E) The team will qualify only if it wins both of its next two games. It lost the first. So it will not qualify.
 * E
 > X only if A and B; not A; so not X.
-- A: Affirms the condition; invalid.
-- B: Sufficient, not necessary; invalid.
+- A: This treats a requirement as a guarantee, which is invalid. The original validly reasons from a missing requirement.
+- B: This uses a sufficient condition ("if") and reasons from its failure, which is invalid.
 - C: The second game could still be won.
-- D: Invalid.
+- D: This treats a requirement as a guarantee: winning is needed to qualify, not enough on its own.
 
 === pr-021 | PR | 3 | ANA
 The Kallen bridge, built from the same steel by the same firm as the Ross bridge, has lasted eighty years. So the Ross bridge will probably last about eighty years as well.
@@ -143,10 +143,10 @@ D) Kallen and Ross have different designs. So they'll last different times.
 E) Steel is strong. So steel bridges are strong.
 * C
 > Shared key features → shared outcome.
-- A: Statistical.
-- B: A trend.
-- D: The reverse.
-- E: General.
+- A: This reasons from what most bridges do, not from shared features of two specific cases.
+- B: This projects one bridge's own past forward, not a comparison between two similar things.
+- D: This argues that differences lead to different outcomes, the reverse of the original's similarity argument.
+- E: This draws a general claim about steel, not a comparison between two matching cases.
 
 === pr-022 | PR | 4 | CON
 If a plant is overwatered, its leaves turn yellow. The fern's leaves are green. So the fern has not been overwatered.
@@ -158,10 +158,10 @@ D) If a car's battery is dead, its lights won't come on. The van's lights come o
 E) Overwatered plants often turn yellow. This one is green. So it probably wasn't overwatered.
 * D
 > If A then B; not B; so not A.
-- A: Invalid.
-- B: Invalid.
-- C: Valid but different form.
-- E: Probabilistic.
+- A: This is invalid: yellow leaves don't prove overwatering. The original validly reasons from green leaves.
+- B: This is invalid: not being overwatered doesn't guarantee green leaves.
+- C: This is valid, but it applies a rule forward. The original reasons backward from a missing result (contrapositive).
+- E: This uses "often" and "probably," not the original's certain if-then.
 
 === pr-023 | PR | 4 | NUM
 A café's revenue is the price per cup times the number of cups sold. This year both the price and the number of cups sold rose. So the café's revenue rose.
@@ -173,10 +173,10 @@ D) Speed is distance divided by time. Both rose. So speed rose.
 E) The garden's area rose. So its length rose.
 * A
 > A product of two positive quantities rises when both rise.
-- B: Only one factor known.
-- C: A difference; invalid.
-- D: A ratio; invalid.
-- E: Reasons backward.
+- B: Only one factor rose here, so the conclusion doesn't follow without knowing what happened to the other.
+- C: Profit is a difference. If costs rose more than revenue, profit fell, so this doesn't work like a product.
+- D: Speed is a ratio. If time rose faster than distance, speed fell, so this doesn't work like a product.
+- E: This reasons backward from the area to one side, which doesn't follow.
 
 === pr-024 | PR | 3
 Of the three candidates, Ortiz is the only one with management experience. The job requires management experience. So neither of the other candidates is qualified for the job.
@@ -190,8 +190,8 @@ E) Elm Street is cheapest. We need cheap. So we'll rent it.
 > Only X has a required feature, so the others fail.
 - A: Overclaims, as other requirements may matter.
 - C: Doesn't know the others lack the feature.
-- D: Different.
-- E: Different.
+- D: This reasons from what most apartments are like, not from one option being the only one with a required feature.
+- E: This picks one option for having a desired feature. It doesn't rule out the others for lacking a required one.
 
 === pf-013 | PF | 4 | NUM
 Most residents of Vale own cars, and most car owners in Vale drive to work. So most residents of Vale drive to work.
@@ -203,10 +203,10 @@ D) Some club members are students. So most club members are students.
 E) Most members study economics. So the club is an economics club.
 * C
 > "Most of most" need not be most: 60 percent of 60 percent is 36 percent.
-- A: Valid.
-- B: Valid.
-- D: A different flaw.
-- E: A different flaw.
+- A: This is valid: "all" statements chain correctly. The original's flaw is chaining two "most" statements.
+- B: This is valid: if most are students, some are. The original is flawed.
+- D: This jumps from "some" to "most," a different flaw from chaining two "most" statements.
+- E: This jumps from what members study to what kind of club it is, a different flaw.
 
 === pf-014 | PF | 3 | CAU
 Every time Lou wears his lucky shirt, his team wins. So the shirt causes the wins.
@@ -218,10 +218,10 @@ D) Lou's team won. So Lou must have played well.
 E) Every time Maya carries an umbrella, it doesn't rain. So carrying the umbrella keeps the rain away.
 * E
 > A coincidence treated as a cause.
-- A: Has independent support.
-- B: A trend.
+- A: Studying is known to help, so this has independent support. The original has only coincidence.
+- B: This predicts from a trend without claiming a cause, a different flaw.
 - C: A prediction, not a causal claim.
-- D: A different leap.
+- D: This leaps from a team win to one player's performance, a different error.
 
 === pf-015 | PF | 4 | CON
 Anyone who has a passport can travel abroad. Mira can travel abroad. So Mira has a passport.
@@ -234,9 +234,9 @@ E) Some key owners can open the gate. Tom owns a key. So he can open it.
 * A
 > Affirms the consequent of a sufficient condition.
 - B: Denies the antecedent: a different flaw.
-- C: Valid.
-- D: Valid.
-- E: A different flaw.
+- C: This is valid: "only key owners" makes owning a key required, so opening the gate shows Tom has one.
+- D: This is valid: it applies the rule forward. The original reasons backward from the result.
+- E: "Some" can't guarantee Tom is one of them. That's a different flaw from the original's.
 
 === pf-016 | PF | 5 | SAM
 In a survey of gym members, 90 percent said they exercise regularly. So 90 percent of adults exercise regularly.
@@ -248,10 +248,10 @@ D) In a poll of library patrons, 85 percent said they read every week. So 85 per
 E) Gym members exercise. Pat is a gym member. So Pat exercises.
 * D
 > A sample chosen for the trait is used to generalize to everyone.
-- A: A representative sample.
-- B: A causal flaw.
-- C: A different leap.
-- E: A different form.
+- A: A random sample is representative, so this reasoning is sound. The original's sample was picked for the trait.
+- B: This draws a causal conclusion, a different flaw from overgeneralizing a biased sample.
+- C: This jumps from people's liking the gym to the gym being good, a different leap.
+- E: This applies a general claim to one person, not a sample to a population.
 
 === pf-017 | PF | 3 | TERM
 A feather is light. Whatever is light cannot be dark. So a feather cannot be dark.
@@ -263,10 +263,10 @@ D) Light things float. This feather floats. So it is light.
 E) Most feathers are white. So this feather is white.
 * B
 > A word shifts meaning midway ("light"; "law").
-- A: Different.
-- C: Valid.
-- D: Affirms the consequent.
-- E: Overgeneralizes.
+- A: This leaps from feathers to flight. Nothing shifts meaning partway through, as "light" does in the original.
+- C: This is valid: a rule about all feathers applied to one feather.
+- D: This reasons backward from floating to lightness, a different flaw from a shift in a word's meaning.
+- E: This overgeneralizes from most to one, a different flaw.
 
 === pf-018 | PF | 4 | CAU
 Cities with more hospitals have more deaths. So hospitals must be dangerous.
@@ -278,10 +278,10 @@ D) One hospital had a death. So all hospitals are dangerous.
 E) Towns with more fire stations have more fires. So fire stations must cause fires.
 * E
 > Ignores a common cause, such as size.
-- A: Well supported.
-- B: Not an argument.
-- C: Gives a mechanism.
-- D: Overgeneralizes.
+- A: Many controlled studies give good evidence for a cause, so this is sound. The original ignores a common cause.
+- B: This is just a statement, with no conclusion drawn.
+- C: This gives a mechanism for the danger, so it isn't a bare correlation.
+- D: This generalizes from one case, a different flaw.
 
 === pf-019 | PF | 3 | SRC
 Gina says the movie is good. But Gina likes every movie she sees. So the movie must be bad.
@@ -293,10 +293,10 @@ D) Raul and the critics say it's excellent. So it's excellent.
 E) Raul hasn't eaten there. So his opinion is uninformed.
 * C
 > Discrediting a source is treated as proving the opposite.
-- A: A reasonable inference.
-- B: An appeal to expertise.
-- D: Different.
-- E: Reasonable.
+- A: This is reasonable: indiscriminate praise does tell us little. The original wrongly concludes the opposite of the praise.
+- B: This trusts relevant expertise, a different move from discrediting a source.
+- D: This combines several sources' agreement, not discrediting a source and concluding the opposite.
+- E: This reasonably questions an uninformed opinion without concluding the opposite.
 
 === pf-020 | PF | 5 | CON
 If it snows, school will close. It did not snow. So school did not close.
@@ -308,10 +308,10 @@ D) If the price drops, sales will rise. The price did not drop. So sales did not
 E) School closes only if it snows. It didn't snow. So school didn't close.
 * D
 > Denying the antecedent.
-- A: Valid.
-- B: Valid.
+- A: This is valid: the condition happened, so the result follows.
+- B: This is valid: the result didn't happen, so the condition didn't either.
 - C: Affirming the consequent: a different flaw.
-- E: Valid.
+- E: This is valid: "only if it snows" makes snow required, so no snow means no closure.
 
 === pf-021 | PF | 4 | NUM
 The share of the city's budget spent on parks rose from 5 percent to 7 percent. So the city is spending more money on parks.
@@ -323,10 +323,10 @@ D) Most of the budget goes to schools. So schools get the most money.
 E) The city's budget rose. So park spending rose.
 * A
 > A share changes, but the total may have changed too.
-- B: Valid.
-- C: Valid.
-- D: Valid.
-- E: A different flaw.
+- B: This compares dollar amounts directly, so the conclusion follows.
+- C: This is simple arithmetic about one budget, so it's valid.
+- D: If most of the budget goes to schools, they do get the most money, so this is valid.
+- E: This reasons from a rising total to one part, a different flaw from treating a share as an amount.
 
 === pf-022 | PF | 3 | SRC
 Professor Lin, a celebrated physicist, says this diet is healthy. So it must be healthy.
@@ -338,10 +338,10 @@ D) Lin is wrong about diets. So Lin is wrong about physics.
 E) A famous novelist says this car is the safest on the market. So it must be the safest.
 * E
 > An expert in one field cited on another.
-- A: A relevant expert.
-- B: Not a flaw.
-- C: Relevant experts.
-- D: A different flaw.
+- A: A cardiologist is an expert on hearts, so this appeal to authority is reasonable.
+- B: Saying something does show one believes it, so this isn't flawed.
+- C: Physicists agreeing about physics is relevant expertise, so this is reasonable.
+- D: This moves from one error to another field, a different flaw from citing an expert outside their field.
 
 === pf-023 | PF | 4
 No one has shown that the old well is unsafe. So the well's water is safe to drink.
@@ -353,10 +353,10 @@ D) The well is old. So it is unsafe.
 E) Most wells are safe. So this one probably is.
 * C
 > A lack of proof against is treated as proof for.
-- A: Valid.
-- B: A different flaw.
-- D: A different flaw.
-- E: Statistical.
+- A: Tests showing safety are real evidence, so this is sound.
+- B: This accepts a claim because some people said it, a different flaw.
+- D: This jumps from age to danger, a different flaw from treating no disproof as proof.
+- E: This reasons from what most wells are like, which is reasonable as a probability.
 
 === pf-024 | PF | 5 | VAL
 It is wrong to steal, and taking office supplies home is stealing, so Pat's taking a pen home was wrong. And since Pat did something wrong, Pat is a bad person.
@@ -368,10 +368,10 @@ D) Sam is dishonest. So he lied.
 E) Stealing is illegal. So it is wrong.
 * B
 > One wrong act is used to judge a person's whole character.
-- A: Valid.
-- C: A different flaw.
-- D: Reverses.
-- E: Different.
+- A: This is valid: a rule applied to a case. The original's flaw is jumping from one act to a person's character.
+- C: This argues that common acts aren't wrong, a different flaw.
+- D: This reasons from character to a specific act, the reverse direction.
+- E: This moves from illegal to wrong, a different leap.
 
 === pf-025 | PF | 4
 Each player on the team is excellent. So the team is excellent.
@@ -383,10 +383,10 @@ D) Every ingredient in the soup is delicious. So the soup is delicious.
 E) Most players are excellent. So the team wins most games.
 * D
 > Infers a property of the whole from the same property in each part.
-- A: Valid.
+- A: This is valid: if every player is over six feet, so is the average.
 - B: Whole to part: the reverse flaw.
-- C: Different.
-- E: Different.
+- C: This reasons from effort to improvement, a different leap.
+- E: This jumps from players' quality to wins, a different leap from part to whole.
 
 === pf-026 | PF | 3
 Either we raise prices or we go out of business. We won't raise prices. So we'll go out of business.
@@ -398,7 +398,7 @@ D) If we raise prices, customers will leave.
 E) Most businesses raise prices.
 * A
 > A false choice: other options exist (repairs, a used car).
-- B: A real either-or.
-- C: Different.
-- D: Not an argument.
-- E: Not an argument.
+- B: On and off really are the only options, so this either-or is sound.
+- C: This draws a prediction from one choice, without a false either-or.
+- D: This is a single prediction, not an argument with a conclusion.
+- E: This is a single claim, not an argument.

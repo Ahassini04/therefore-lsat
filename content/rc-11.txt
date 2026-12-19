@@ -18,7 +18,7 @@ E) Viewers are usually deceived by documentary photographs.
 > The fourth paragraph states the author's standard, which the rest of the passage builds toward.
 - A: The view the author rejects.
 - B: The critics' view, which the author says "moves too fast."
-- C: A supporting historical detail.
+- C: Early photographers' limits are a supporting detail in the second paragraph, not the main point.
 - E: The author says we don't feel deceived by many interventions.
 
 === rc11-2 | RF | 3
@@ -30,9 +30,9 @@ D) argue that modern equipment makes documentary photography more truthful
 E) support the critics' claim that every photograph is a construction
 * B
 > The second paragraph uses this history to show that the "no arrangement" standard would strip the category of its foundations.
-- A: Popularity isn't discussed.
+- A: The passage never discusses why documentary photography became popular.
 - C: The author doesn't criticize them.
-- D: Not argued.
+- D: The author never says modern equipment makes photography more truthful. The point concerns how the form began.
 - E: The author goes on to reject that claim.
 
 === rc11-3 | RA | 3
@@ -45,8 +45,8 @@ E) uncertainty about whether they are right
 * A
 > The author accepts the historical point but says their conclusion "moves too fast."
 - B: The author rejects their conclusion.
-- C: The author engages directly.
-- D: Motives aren't questioned.
+- C: The author engages the critics directly, accepting their history and rejecting their conclusion.
+- D: The author never questions the critics' motives, only their reasoning.
 - E: The author takes a clear position.
 
 === rc11-4 | RN | 4
@@ -60,8 +60,8 @@ E) A reporter who chooses which of a politician's statements to quote versus one
 > Selecting among real moments versus fabricating one: choosing real quotations versus inventing them.
 - A: Both are accurate; length isn't the point.
 - B: Different media, not truth versus fabrication.
-- C: Different subjects.
-- D: Different sources, both genuine.
+- C: Wars versus trade is a difference in subject, not truth versus fabrication.
+- D: Letters and interviews are both genuine sources, so nothing is fabricated in either case.
 
 === rc11-5 | RI | 4
 ? Based on the passage, the author would most likely regard which one of the following as a legitimate documentary photograph?
@@ -74,8 +74,8 @@ E) A photograph of a protest staged by the photographer's friends
 > Repeating a real, everyday action preserves the reality, just like the laborer example.
 - B: Replaces reality, like the hired "laborer."
 - C: Fabricates part of the scene.
-- D: Like the hired family.
-- E: A fabricated event.
+- D: Paying a family to pose as refugees replaces reality, like the hired family the author says would deceive us.
+- E: A protest staged by friends is a fabricated event, not a real moment that was recorded.
 
 === rc11-6 | RD | 2
 ? According to the passage, the author's proposed standard
@@ -87,6 +87,6 @@ E) applies only to early photography
 * C
 > The fourth paragraph says the standard "requires knowing the circumstances" and will leave "some cases in genuine doubt."
 - A: The author says it is harder to apply.
-- B: The opposite.
-- D: Not mentioned.
+- B: The author says the standard does require knowing how the photograph was made.
+- D: Museums are never mentioned in connection with the standard.
 - E: Not limited to early work.

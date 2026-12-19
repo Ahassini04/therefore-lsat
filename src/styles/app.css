@@ -254,6 +254,8 @@ tr.click:hover td{background:var(--soft)}
 .fb.no .h{color:var(--bad)}
 .fb p{font-size:15px;line-height:1.6}
 .fb .tip{font-size:14px;color:var(--ink2);border-top:1px solid var(--line);padding-top:8px}
+.fb .fbwhy b{font-weight:650}
+.choice .why b{font-weight:600;color:var(--ink)}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;align-items:center}
 .acts .keys{font-size:13px;color:var(--ink3);margin-left:auto}
 .dots{display:flex;gap:5px;flex-wrap:wrap}

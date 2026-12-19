@@ -144,7 +144,7 @@ E) When selling public property, a city should accept a somewhat lower offer fro
 * E
 > The argument weighs a small price difference against a public benefit. E says to accept the slightly lower offer in that case.
 - A: Too sweeping, and the argument relies on the small price gap, which this ignores.
-- B: This contradicts the conclusion.
+- B: Always taking the highest offer means selling to the developer, the opposite of what the council member wants.
 - C: A ranking of uses doesn't address the price trade-off.
 - D: Nothing in the argument involves giving land away.
 
@@ -158,7 +158,7 @@ D) A newspaper should print accusations only from readers who give their full na
 E) Readers who make accusations in letters should be required to give their evidence to the police.
 * B
 > B combines the editor's two reasons, no evidence and serious harm, into a rule that forbids printing.
-- A: This contradicts the conclusion.
+- A: Printing every letter about officials would mean printing this one, the opposite of the editor's conclusion.
 - C: Whether the mayor responded isn't part of the editor's reasoning.
 - D: We don't know whether the reader gave a name.
 - E: Police involvement isn't relevant to printing.
@@ -188,8 +188,8 @@ D) Employers should interview every candidate who takes the written test.
 E) Candidates who score lower on tests should be given a second chance.
 * A
 > The manager trades a slight test gap for a big advantage in job-specific understanding. A says to weigh it that way.
-- B: This favors Ruiz.
-- C: Experience isn't mentioned.
+- B: Picking the top test scorer means hiring Ruiz, so this undercuts the manager's choice of Patel.
+- C: Neither candidate's experience is mentioned. The manager's reasons are the test gap and the interview, which this principle ignores.
 - D: Interviewing everyone doesn't decide between the two.
 - E: A second chance doesn't justify hiring Patel.
 
@@ -218,9 +218,9 @@ D) Teachers should correct factual errors in students' essays.
 E) A grade should reflect how well the work meets the goals of the assignment and should not be lowered for flaws that do not bear on those goals.
 * E
 > The teacher ties the grade to the assignment's goal, persuasion, and sets aside flaws that don't affect it. E states that rule.
-- A: This contradicts the teacher.
+- A: If factual errors should always lower the grade, the teacher should lower Sam's, the opposite of the conclusion.
 - B: The assignment is about persuasiveness.
-- C: Revision isn't at issue.
+- C: Revising is a separate question. The teacher's point is about the grade the essay gets as it stands.
 - D: Correcting errors is different from grading them.
 
 === pj-009 | PJ | 3 | VAL
@@ -233,7 +233,7 @@ D) It is wrong to stay silent about wrongdoing only if one benefits from it.
 E) A person is responsible for harm to a friend only if the person caused the harm.
 * B
 > The ethicist's reason is that a warning was free. B makes failing to give a free warning wrong.
-- A: Grenville didn't help.
-- C: This would excuse Grenville.
+- A: Grenville didn't help the partner cheat, so a rule against helping doesn't touch what he did. The ethicist faults his silence.
+- C: Staying out of friends' business would excuse Grenville's silence, the opposite of the ethicist's view.
 - D: He didn't benefit, so this would excuse him.
 - E: He didn't cause the harm, so this would excuse him.

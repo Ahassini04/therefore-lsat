@@ -8,9 +8,9 @@ D) Umbrella sales fell in the year before.
 E) Last summer was unusually hot in Dalton, and a widely advertised compact umbrella was marketed as a sun shade.
 * E
 > People bought umbrellas for sun, not rain.
-- A: Doesn't explain the rise.
-- B: Doesn't explain a change.
-- C: Irrelevant.
+- A: Umbrellas being cheap doesn't explain why more were bought in a drier year than usual.
+- B: The number of shops presumably didn't change, so it can't explain a sudden jump in sales.
+- C: Where umbrellas are made has nothing to do with why people bought more of them.
 - D: A weak rebound story at best.
 
 === pi-014 | PI | 4 | CAU
@@ -23,10 +23,10 @@ D) Elm schedules only simple, routine operations on weekends; complex operations
 E) Complications are often reported late.
 * D
 > Easier cases on weekends naturally have fewer complications.
-- A: Would make weekends worse.
-- B: Irrelevant.
-- C: Irrelevant.
-- E: Applies to both.
+- A: Longer shifts would leave weekend staff more tired, which should mean more complications, not fewer.
+- B: Fees don't affect how operations go, so this doesn't explain lower complication rates.
+- C: Surgeons' scheduling preferences don't explain why weekend operations go better.
+- E: Late reporting would affect weekday and weekend surgeries alike, so it can't explain the gap.
 
 === pi-015 | PI | 3
 The price of coffee beans rose 20 percent last year, but the Bean Street café did not raise the price of its coffee, and its profits rose.
@@ -39,9 +39,9 @@ E) Last year Bean Street began selling pastries, which earn a much higher profit
 * E
 > A new, profitable product line raised profits despite higher bean costs.
 - A: Doesn't explain the profit rise.
-- B: Doesn't explain a rise.
-- C: Irrelevant.
-- D: Makes the puzzle harder.
+- B: Loyal customers might keep coming, but loyalty alone doesn't explain profits rising while costs went up and prices didn't.
+- C: Using premium beans would make the higher bean prices hurt even more.
+- D: If coffee is the main seller, rising bean costs should squeeze profits more, making the puzzle harder.
 
 === pi-016 | PI | 4 | NUM
 Reported shark attacks worldwide have risen over the past fifty years, yet shark populations have declined sharply over the same period.
@@ -53,10 +53,10 @@ D) Sharks live longer than once believed.
 E) Shark attacks are more common in warm waters.
 * A
 > More people in the water means more encounters even with fewer sharks.
-- B: Explains neither trend.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- B: Protection might slow the decline, but it doesn't explain why attacks rose while sharks became fewer.
+- C: How serious attacks are doesn't explain why there are more of them.
+- D: Lifespan doesn't change the fact that there are fewer sharks, so it doesn't explain more attacks.
+- E: Where attacks happen doesn't explain why they rose overall while sharks declined.
 
 === pi-017 | PI | 3
 Restaurant critics have given Tavola poor reviews, yet Tavola is full almost every night.
@@ -69,9 +69,9 @@ E) Tavola's menu rarely changes.
 * B
 > Location and hours bring diners regardless of reviews.
 - A: Doesn't explain why Tavola is full.
-- C: Makes it harder.
-- D: Doesn't explain it.
-- E: Irrelevant.
+- C: High prices should keep diners away, which makes a full restaurant even more puzzling.
+- D: The timing of the reviews doesn't explain why diners keep coming despite them.
+- E: A menu that rarely changes doesn't explain why the place is full despite poor reviews.
 
 === pi-018 | PI | 5
 In a study, people given a sugar pill described as a "powerful stimulant" said they felt more alert, but tests showed their reaction times did not improve. People given real caffeine without being told reported feeling no more alert, yet their reaction times improved.
@@ -84,9 +84,9 @@ E) Many people dislike swallowing pills.
 * D
 > Feelings followed expectations; performance followed the drug.
 - A: Caffeine did have an effect.
-- B: Irrelevant.
-- C: Would undercut, not explain.
-- E: Irrelevant.
+- B: General health effects of sugar pills don't explain the split between how alert people felt and how they performed.
+- C: If the tests were unreliable, the results would be meaningless, not explained.
+- E: Disliking pills would affect both groups and doesn't explain the split between feelings and reaction times.
 
 === pi-019 | PI | 3 | PLAN
 After the town of Linden doubled its downtown parking fines, the number of parking tickets issued downtown rose.
@@ -98,9 +98,9 @@ D) The town's revenue from fines rose.
 E) When it doubled the fines, the town also hired more parking officers and began enforcing the rules in the evenings.
 * E
 > More enforcement catches more violations, even if fewer people park illegally.
-- A: Irrelevant.
-- B: Doesn't explain more tickets.
-- C: Doesn't explain a change.
+- A: Complaints about the fines don't explain why more tickets were written.
+- B: Low earlier fines might explain why people parked illegally before, but not why ticketing rose after the fines doubled.
+- C: Downtown was presumably busy before too, so this doesn't explain a change after the fines doubled.
 - D: A consequence, not an explanation.
 
 === pi-020 | PI | 4
@@ -114,7 +114,7 @@ E) Mountain residents are older on average.
 * A
 > Better-insulated houses need less heating.
 - B: Village size doesn't affect household spending.
-- C: Irrelevant.
+- C: Rain doesn't explain why the colder mountain households spend less on heat.
 - D: Removes one explanation but adds none.
 - E: Older people often need more heat.
 
@@ -128,10 +128,10 @@ D) Nutritionists disagree about lunches.
 E) The school's menu changes weekly.
 * C
 > Daily exercise could outweigh a less healthy lunch.
-- A: Irrelevant.
-- B: Irrelevant.
+- A: Price has nothing to do with why children who eat the less healthy lunches are healthier.
+- B: Parents' preferences don't explain why the school-lunch children are healthier.
 - D: Doesn't explain the health gap.
-- E: Irrelevant.
+- E: A changing menu doesn't explain the health gap. The lunches are still rated less healthy.
 
 === pi-022 | PI | 4
 The city's bike-share program has more members than ever, but the number of bike-share trips has fallen.
@@ -143,10 +143,10 @@ D) Many members joined during a free-membership promotion and rarely use the bik
 E) The city added new stations.
 * D
 > Membership grew with infrequent users while heavy users left.
-- A: Would increase trips.
-- B: Would increase trips.
-- C: Irrelevant.
-- E: Would increase trips.
+- A: Well-kept bikes would encourage more trips, which makes the drop more puzzling.
+- B: Cheap fares would encourage more riding, which makes the drop more puzzling.
+- C: Replacement cost doesn't affect how often members ride.
+- E: More stations would make riding easier, which makes the drop in trips more puzzling.
 
 === pi-023 | PI | 3
 Fewer tourists have visited the coastal town of Gerra each year for five years, yet the occupancy rate of Gerra's hotels has risen.
@@ -158,10 +158,10 @@ D) Tourists increasingly prefer cities.
 E) Most tourists come in summer.
 * B
 > Fewer rooms means a higher share are full.
-- A: Would lower occupancy.
-- C: Doesn't explain the change.
+- A: Higher prices would tend to empty rooms, which makes the higher occupancy more puzzling.
+- C: The beach was presumably popular all along, so it can't explain the change.
 - D: Explains fewer tourists, not higher occupancy.
-- E: Irrelevant.
+- E: When tourists come doesn't explain how fewer of them could fill a higher share of rooms.
 
 === pi-024 | PI | 5 | NUM
 Over the past decade, the average score on Norland's driving test has risen, but the share of test takers who pass has fallen.
@@ -173,10 +173,10 @@ D) Younger people took the test.
 E) The score needed to pass was raised substantially during the decade.
 * E
 > Scores can rise while fewer clear a much higher bar.
-- A: Doesn't explain the gap.
-- B: Doesn't explain it.
+- A: More test takers doesn't explain why the average rose while the passing share fell.
+- B: A longer test doesn't explain why scores went up but fewer people passed.
 - C: Explains higher scores, not lower passing.
-- D: Doesn't explain it.
+- D: Younger test takers might score differently, but this doesn't explain scores rising and passing falling at the same time.
 
 === pi-025 | PI | 3 | CAU
 A new drug lowers cholesterol in nearly every patient who takes it. Yet in a large trial, patients taking the drug had no fewer heart attacks than patients taking a placebo.
@@ -188,9 +188,9 @@ D) Cholesterol is measured with a blood test.
 E) The trial lasted five years.
 * A
 > A harmful side effect could cancel out the benefit.
-- B: Irrelevant.
-- C: Applies to both groups.
-- D: Irrelevant.
+- B: Price doesn't affect whether the drug prevents heart attacks.
+- C: Age would affect both the drug and placebo groups equally, so it can't explain why the drug didn't help.
+- D: How cholesterol is measured doesn't explain why lower cholesterol didn't mean fewer heart attacks.
 - E: Long enough to see effects.
 
 === pi-026 | PI | 4
@@ -203,10 +203,10 @@ D) Residents are worried about their health.
 E) The factory is old.
 * C
 > Less pollution overall, but a new smell.
-- A: Irrelevant.
-- B: Irrelevant.
+- A: Residents' wealth doesn't explain why they smell more from a factory that pollutes less.
+- B: More workers inside the factory doesn't explain new smells outside it.
 - D: Doesn't explain more smell complaints.
-- E: Irrelevant.
+- E: The factory's age didn't change, so it can't explain why complaints rose after the new equipment.
 
 === pi-027 | PI | 3
 Last year the number of people in Port Vale with library cards fell, but the number of books checked out of the library rose.
@@ -218,10 +218,10 @@ D) The library raised the number of books each cardholder may borrow at once fro
 E) E-books became more popular.
 * D
 > Fewer cardholders, each borrowing more.
-- A: Doesn't explain more checkouts.
-- B: Irrelevant.
-- C: Explains fewer cards only.
-- E: Would reduce checkouts.
+- A: A café might draw visitors, but it doesn't explain more books checked out by fewer cardholders.
+- B: Free cards don't explain why fewer people have them while more books go out.
+- C: A smaller population explains fewer cards but not why more books were borrowed.
+- E: More e-book reading would cut library checkouts, making the rise more puzzling.
 
 === pi-028 | PI | 4 | SAM
 Surveys show that most residents of Corin consider their city unsafe, yet Corin's crime rate is among the lowest in the country.
@@ -233,10 +233,10 @@ D) Corin's population is growing.
 E) Crime surveys are common.
 * B
 > Heavy coverage can make crime seem common.
-- A: Irrelevant.
-- C: Doesn't explain the perception.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: Travel doesn't explain why residents think their own city is unsafe when crime is low.
+- C: A small police force doesn't explain why people feel unsafe in a city where crime is rare.
+- D: Population growth doesn't explain the gap between how safe people feel and how safe the city is.
+- E: Surveys being common doesn't explain why these ones show residents feeling unsafe.
 
 === pi-029 | PI | 2
 The Halden museum cut its admission price in half, yet its total revenue from admissions rose.
@@ -249,9 +249,9 @@ E) Attendance more than doubled after the price cut.
 * E
 > More than twice as many visitors at half the price means more revenue.
 - A: Might raise attendance, but doesn't settle the arithmetic.
-- B: Doesn't explain the rise.
-- C: Irrelevant.
-- D: Irrelevant.
+- B: Other museums raising prices might push visitors here, but on its own it doesn't show attendance rose enough to more than make up for half-price tickets.
+- C: The museum's age doesn't explain why revenue rose after the price cut.
+- D: Free entry for members doesn't explain how halving the price raised revenue.
 
 === pi-030 | PI | 4 | CAU
 Studies show that people who use sunscreen regularly have higher rates of skin cancer than people who rarely use it.
@@ -263,10 +263,10 @@ D) Skin cancer is common.
 E) Dermatologists recommend sunscreen.
 * A
 > Heavy sun exposure explains both sunscreen use and cancer.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- B: Price has nothing to do with why regular users get more skin cancer.
+- C: Scent doesn't explain the higher cancer rate among regular users.
+- D: How common skin cancer is overall doesn't explain why regular sunscreen users get it more.
+- E: Doctors' recommendations don't explain why users have higher cancer rates.
 
 === px-018 | PX | 3
 Dana: The library should stay open later. Many students study at night.
@@ -279,10 +279,10 @@ D) staying open later would serve many students
 E) the library is too small
 * D
 > Dana's argument assumes later hours would be used; Eli denies it.
-- A: Both agree.
-- B: Dana doesn't address it.
-- C: Neither addresses it.
-- E: Neither addresses it.
+- A: Eli says "Many students do study at night," so they agree.
+- B: Only Eli mentions home computers. Dana doesn't say anything about them.
+- C: Neither talks about the library's computers. The dispute is whether later hours would be used.
+- E: The library's size never comes up.
 
 === px-019 | PX | 4 | VAL
 Ruth: Zoos should be closed. Animals suffer in captivity.
@@ -295,10 +295,10 @@ D) zoo enclosures are large
 E) zoos should be closed
 * E
 > Ruth says close them; Paul defends them.
-- A: Both agree.
-- B: Ruth doesn't address it.
-- C: Neither addresses it.
-- D: Ruth doesn't address it.
+- A: Paul grants that "Some animals do suffer in captivity," so they agree.
+- B: Only Paul raises endangered species. Ruth doesn't address them.
+- C: Neither discusses whether animals have feelings. Both seem to assume they can suffer.
+- D: Only Paul mentions enclosures. Ruth's objection is about captivity in general.
 
 === px-020 | PX | 3 | CAU
 Kim: We lost because the referee made bad calls.
@@ -311,10 +311,10 @@ D) referees should be replaced
 E) the other team played well
 * A
 > Kim blames the calls; Ola doesn't.
-- B: Both agree.
-- C: Kim doesn't address it.
-- D: Neither addresses it.
-- E: Neither addresses it.
+- B: Ola grants that "The referee made a few bad calls," so they agree.
+- C: Only Ola mentions missed shots. Kim doesn't say whether the team shot badly.
+- D: Neither suggests replacing referees. The dispute is about why the team lost.
+- E: Neither talks about how the other team played.
 
 === px-021 | PX | 4 | CAU
 Lin: The decline in teen smoking is due to higher cigarette taxes.
@@ -327,10 +327,10 @@ D) whether school programs exist
 E) whether taxes should rise further
 * C
 > Both credit taxes to some degree, but they disagree about the main cause.
-- A: Both agree.
+- A: Both take the decline for granted. They argue about its cause.
 - B: Mars says taxes helped a little.
-- D: Lin doesn't address it.
-- E: Neither addresses it.
+- D: Only Mars mentions school programs. Lin doesn't say whether they exist.
+- E: Neither says whether taxes should go higher. They're explaining what already happened.
 
 === px-022 | PX | 5 | VAL
 Ines: A museum should display any work of real artistic merit, however many people it offends.
@@ -344,9 +344,9 @@ E) a museum may display work that offends a few people
 * B
 > Ines says yes, however many are offended; Raul says no if most would be.
 - A: Both seem to allow it.
-- C: Ines doesn't address it.
-- D: Both accept it.
-- E: Both agree.
+- C: Only Raul talks about taxpayer funding. Ines doesn't address how museums are funded.
+- D: Both take it for granted that art can offend. They disagree about what to do when it does.
+- E: Both would allow this: Ines allows any amount of offense, and Raul explicitly allows offending a few.
 
 === px-023 | PX | 3
 Theo: Electric cars are better for the environment than gasoline cars.
@@ -359,10 +359,10 @@ D) gasoline cars produce emissions
 E) electric cars are better for the environment than gasoline cars in every region
 * E
 > Theo's claim is general; Ana denies it holds everywhere.
-- A: Theo doesn't address it.
-- B: Neither addresses it.
-- C: Theo doesn't address it.
-- D: Neither disputes it.
+- A: Only Ana mentions coal. Theo doesn't say where electricity comes from.
+- B: Cost never comes up. The dispute is about environmental impact.
+- C: Only Ana addresses coal emissions. Theo says nothing about them.
+- D: Neither denies that gasoline cars produce emissions. Theo's claim assumes it.
 
 === px-024 | PX | 4
 Marta: Homework in elementary school does little to improve learning, so it should be eliminated.
@@ -376,9 +376,9 @@ E) teachers assign too much homework
 * D
 > Joel implies it's worth keeping.
 - A: Both agree it does little.
-- B: Marta doesn't address it.
-- C: Neither addresses it.
-- E: Neither addresses it.
+- B: Only Joel talks about time management. Marta doesn't say whether it's valuable.
+- C: Neither mentions whether children dislike homework.
+- E: Neither says how much homework is assigned. The dispute is whether to have it at all.
 
 === px-025 | PX | 3
 Yuki: The new phone is the best on the market. It has the best camera.
@@ -391,10 +391,10 @@ D) phones should last longer
 E) the phone is expensive
 * B
 > They agree on the camera but not the overall verdict.
-- A: Both agree.
-- C: Yuki doesn't address it.
-- D: Neither addresses it.
-- E: Neither addresses it.
+- A: Ravi says "Its camera is the best," so they agree.
+- C: Only Ravi raises battery life. Yuki doesn't say whether it matters.
+- D: Neither makes a general claim about how long phones should last.
+- E: Price never comes up. They agree on the camera and split over whether battery life keeps it from being the best.
 
 === px-026 | PX | 4 | NUM
 Pell: Our town's population grew by 10 percent, so we need a new school.
@@ -407,10 +407,10 @@ D) the school is old
 E) retirees vote in local elections
 * A
 > Gray's point undercuts Pell's inference to a new school.
-- B: Gray accepts the growth.
-- C: Pell doesn't address it.
-- D: Neither addresses it.
-- E: Neither addresses it.
+- B: Gray doesn't dispute the 10 percent growth, only what it means for schools.
+- C: Only Gray mentions retirees. Pell doesn't address who moved in.
+- D: The current school's age never comes up.
+- E: Voting never comes up. The dispute is whether the population growth means more schoolchildren.
 
 === px-027 | PX | 3 | SRC
 Ari: We can trust the report. It was written by experts.
@@ -423,9 +423,9 @@ D) the product is good
 E) experts are always biased
 * C
 > Ari says trust it; Bea says be cautious.
-- A: Bea doesn't dispute it.
-- B: Ari doesn't address it.
-- D: Neither addresses it.
+- A: Bea calls them "Those experts," so she accepts that experts wrote it.
+- B: Only Bea mentions the payment. Ari doesn't respond to it.
+- D: Neither says whether the product is good. The dispute is whether to trust the report.
 - E: Bea doesn't go that far.
 
 === px-028 | PX | 4
@@ -439,10 +439,10 @@ D) remote work should be allowed
 E) remote workers are less productive than office workers
 * E
 > Nora says less productive; Sam says more.
-- A: Both agree.
-- B: Nora doesn't address it.
-- C: Neither addresses it.
-- D: Neither addresses it.
+- A: Sam grants that "Some are distracted," so they agree.
+- B: Only Sam cites the studies. Nora doesn't say whether she trusts them.
+- C: Neither says whether offices are distracting.
+- D: Neither says whether remote work should be allowed. They disagree about productivity.
 
 === px-029 | PX | 5
 Hana: Learning a dead language like Latin is a waste of time for most students. Their time would be better spent on a living language they might actually use.
@@ -455,10 +455,10 @@ D) studying Latin is a waste of time for most students
 E) reasoning skills help in every subject
 * D
 > Oscar's reply denies that Latin is a waste.
-- A: Oscar seems to agree.
-- B: Oscar doesn't address it.
-- C: Neither addresses it.
-- E: Hana doesn't address it.
+- A: Oscar says Latin's value "isn't in speaking it," so he seems to accept that students rarely speak it.
+- B: Only Hana mentions living languages. Oscar doesn't say whether they're useful.
+- C: Neither says whether Latin grammar is hard.
+- E: Only Oscar makes this claim. Hana doesn't respond to it.
 
 === px-030 | PX | 3
 Cole: We should hire Patel. She has the most experience.
@@ -471,10 +471,10 @@ D) Lee interviewed well
 E) judgment can be learned
 * B
 > Dee argues that Lee, not Patel, is the better hire.
-- A: Both agree.
-- C: Dee doesn't dispute it.
-- D: Cole doesn't address it.
-- E: Neither addresses it.
+- A: Dee says "Experience matters," so they agree.
+- C: Dee doesn't dispute that Patel has the most experience. She argues judgment matters more.
+- D: Only Dee mentions Lee's interview. Cole doesn't comment on it.
+- E: Whether judgment can be learned never comes up.
 
 === px-031 | PX | 4
 Vera: The festival was a success. Attendance doubled.
@@ -487,10 +487,10 @@ D) attendance matters
 E) the festival should continue
 * A
 > Same facts, opposite verdicts.
-- B: Both agree.
-- C: Vera doesn't address it.
-- D: Neither denies it.
-- E: Neither addresses it.
+- B: Max says "Attendance doubled," so they agree.
+- C: Only Max mentions the loss. Vera doesn't respond to it.
+- D: Neither says attendance doesn't matter. Max just thinks money matters more.
+- E: Neither says whether the festival should continue.
 
 === px-032 | PX | 3 | CAU
 Jo: The drought caused the crop failure.
@@ -503,10 +503,10 @@ D) whether irrigated farms did well
 E) whether farms should irrigate
 * C
 > Jo blames the drought; Lu blames the lack of irrigation.
-- A: Both agree.
-- B: Lu grants it.
-- D: Jo doesn't address it.
-- E: Neither addresses it.
+- A: Lu says the drought "played a part," so both accept that there was one.
+- B: Lu grants that the drought played a part. They disagree about the main cause.
+- D: Only Lu mentions irrigated farms. Jo doesn't address them.
+- E: Neither recommends anything. They're explaining what caused the failure.
 
 === mc-014 | MC | 3
 Some people call city gardens a luxury. But in neighborhoods without grocery stores, gardens are often the only source of fresh vegetables. And gardens give children a place to learn where food comes from. City gardens, then, are far from a luxury.
@@ -518,10 +518,10 @@ D) Every neighborhood should have a garden.
 E) City gardens are not a luxury.
 * E
 > "Then" signals the conclusion; the other claims support it.
-- A: Premise.
-- B: The opposing view.
-- C: Premise.
-- D: Not argued.
+- A: This is one reason gardens aren't a luxury, a premise supporting the conclusion.
+- B: This is the opposing view the argument rejects.
+- C: This is a second reason gardens matter, a premise rather than the conclusion.
+- D: The argument says gardens aren't a luxury. It never says every neighborhood should have one.
 
 === mc-015 | MC | 4
 The museum's plan to start charging admission is shortsighted. True, fees would raise revenue this year. But free admission is what draws the school groups and families who later become the museum's members and donors, and losing them would cost far more over time than the fees would bring in.
@@ -533,10 +533,10 @@ D) the museum's plan to charge admission is shortsighted
 E) the museum should seek more donors
 * D
 > The first sentence is supported by everything after it.
-- A: A concession.
-- B: Premise.
-- C: Premise.
-- E: Not argued.
+- A: The author grants this ("True, ...") and then argues past it. It's a concession.
+- B: This is a premise: free admission draws the people who later support the museum.
+- C: This is the key premise showing why the plan is shortsighted, not the claim it supports.
+- E: Seeking donors is never recommended. The argument criticizes the admission plan.
 
 === mc-016 | MC | 3
 Remote learning cannot fully replace classrooms. Students learn not only from lessons but from discussion with classmates, and online discussion rarely matches face-to-face exchange. Moreover, many students lack a quiet place to work at home.
@@ -548,10 +548,10 @@ D) Many students lack a quiet place to work at home.
 E) Schools should invest more in classrooms.
 * A
 > The first sentence; the rest supports it.
-- B: Premise.
-- C: Premise.
-- D: Premise.
-- E: Not argued.
+- B: This is a premise: it's part of why remote learning falls short.
+- C: This is a premise explaining why online learning can't fully replace classroom discussion.
+- D: This is a second, separate reason for the conclusion.
+- E: Investment is never recommended. The argument only says remote learning can't fully replace classrooms.
 
 === mc-017 | MC | 4
 Critics say the new tax will hurt small businesses. But the tax applies only to firms with revenue above $10 million, and nearly every small business in the state earns far less. Larger firms may indeed pay more. But the critics' fear about small businesses is unfounded.
@@ -563,10 +563,10 @@ D) larger firms may pay more
 E) critics oppose all new taxes
 * C
 > The last sentence, supported by the revenue facts.
-- A: Premise.
-- B: Premise.
-- D: A concession.
-- E: Not stated.
+- A: This is a premise: the tax only reaches firms above $10 million.
+- B: This is a premise that combines with the revenue threshold to show small businesses aren't affected.
+- D: This is a concession about larger firms, which the conclusion doesn't depend on.
+- E: Nothing says the critics oppose all new taxes.
 
 === mc-018 | MC | 5
 Historians often credit the printing press with spreading literacy. Yet literacy rose only slowly for two centuries after printing appeared, and rose sharply only when governments began funding schools. Printing made books cheap, which mass literacy required. But it was public schooling, not printing, that made mass literacy happen.
@@ -578,10 +578,10 @@ D) Cheap books were necessary for mass literacy.
 E) Public schooling, rather than printing, brought about mass literacy.
 * E
 > The final sentence; the rest supports or qualifies it.
-- A: Premise.
-- B: Premise.
-- C: The view challenged.
-- D: A concession.
+- A: This is a concession: printing did help by making books cheap, but it isn't what the argument concludes.
+- B: This is evidence that printing alone didn't produce mass literacy.
+- C: This is the view the argument challenges.
+- D: This is a concession that printing was necessary, which the conclusion then qualifies: necessary, but not the cause.
 
 === mc-019 | MC | 3
 Bans on plastic bags are worth the inconvenience. Plastic bags last for centuries in landfills, clog storm drains, and kill marine animals. And reusable bags are cheap and quickly become a habit.
@@ -593,10 +593,10 @@ D) plastic bags kill marine animals
 E) reusable bags quickly become a habit
 * B
 > The first sentence; everything else supports it.
-- A: Premise.
-- C: Premise.
-- D: Premise.
-- E: Premise.
+- A: This is one of several reasons the ban is worth it, a premise.
+- C: This is a premise: switching to reusable bags costs little.
+- D: This is one of the harms that make the ban worthwhile, a premise.
+- E: This is a premise: the inconvenience is short-lived.
 
 === mc-020 | MC | 4
 It is often assumed that dogs wag their tails only when they are happy. But researchers have found that dogs wag more to the right when they see their owners and more to the left when they see an unfamiliar, dominant dog. So tail wagging conveys a range of emotions, not happiness alone.
@@ -608,10 +608,10 @@ D) Dogs wag to the left when they see unfamiliar dogs.
 E) Researchers study dogs' tails.
 * A
 > "So" introduces the conclusion; the research supports it.
-- B: The view rejected.
-- C: Evidence.
-- D: Evidence.
-- E: Background.
+- B: This is the assumption the argument rejects.
+- C: This is evidence that wagging varies with the dog's situation.
+- D: This is a second piece of evidence that wagging signals more than happiness.
+- E: This is just background, not something the argument concludes.
 
 === mc-021 | MC | 3 | PLAN
 The city should not widen Route 4. Widening would take years and cost millions, and studies of similar roads show that traffic returns to its old levels within a few years as more people choose to drive.
@@ -623,10 +623,10 @@ D) the city should not widen Route 4
 E) more people would choose to drive
 * D
 > The first sentence; the rest gives reasons.
-- A: Premise.
-- B: Premise.
-- C: Premise.
-- E: Part of a premise.
+- A: This is one reason not to widen the road, a premise.
+- B: This is another reason against widening, a premise.
+- C: This is the strongest reason against widening, but it's still a premise supporting the conclusion.
+- E: This is part of the explanation for why traffic returns, a detail within a premise.
 
 === mc-022 | MC | 4
 Some argue that standardized tests are unfair because wealthier students can pay for tutoring. But grades are just as affected by wealth: wealthy students have tutors for their coursework too, and they attend schools that grade generously. So the unfairness critics find in tests is no reason to prefer grades.
@@ -638,10 +638,10 @@ D) Grades are just as affected by wealth as tests are.
 E) Standardized tests should be required.
 * C
 > "So" introduces it; D supports it.
-- A: The critics' claim.
-- B: Premise.
-- D: An intermediate claim.
-- E: Not argued.
+- A: This is the critics' claim, which the argument doesn't accept as a reason to prefer grades.
+- B: This is evidence that grades are also affected by wealth.
+- D: This is an intermediate step: it supports the final "so" sentence.
+- E: Requiring tests is never argued for. The point is only that the critics' objection doesn't favor grades.
 
 === mc-023 | MC | 3
 Many people think saving money requires a high income. But savings depend more on habits than on income: many high earners save little, while many modest earners save a steady share of what they make. Anyone, therefore, can build savings by building the right habits.
@@ -653,10 +653,10 @@ D) savings depend more on habits than income
 E) anyone can build savings by building the right habits
 * E
 > "Therefore" introduces it; D is the intermediate step.
-- A: The view challenged.
-- B: Evidence.
-- C: Evidence.
-- D: Intermediate claim.
+- A: This is the view the argument challenges.
+- B: This is evidence that income doesn't decide savings.
+- C: This is evidence that habits matter more than income.
+- D: This is an intermediate step supporting the final claim that anyone can save.
 
 === mc-024 | MC | 5
 Ecologists have warned that the spread of the gray squirrel will doom the native red squirrel. Yet in forests where pine martens have returned, red squirrels are recovering, because martens catch the slower gray squirrels far more often. The red squirrel's decline is therefore not inevitable, even where grays are established.
@@ -668,10 +668,10 @@ D) Martens catch gray squirrels more often than red ones.
 E) Gray squirrels are slower than red squirrels.
 * B
 > "Therefore" introduces it.
-- A: Background.
-- C: Premise.
-- D: Premise.
-- E: Implied premise.
+- A: This is background: the warning the argument goes on to challenge.
+- C: This is a premise: martens have come back in some forests.
+- D: This is a premise explaining why martens help red squirrels.
+- E: This is the reason martens catch more gray squirrels, a supporting detail.
 
 === mc-025 | MC | 3
 Students should read difficult texts on paper rather than on screens. On screens, readers tend to skim and jump between links, while paper encourages slow, linear reading, which is what difficult texts demand.
@@ -683,10 +683,10 @@ D) students should read difficult texts on paper rather than on screens
 E) screens have links
 * D
 > The first sentence; the rest supports it.
-- A: Premise.
-- B: Premise.
-- C: Premise.
-- E: Detail.
+- A: This is a premise: screens encourage skimming.
+- B: This is a premise: paper encourages the slow reading difficult texts need.
+- C: This is a premise linking slow reading to difficult texts.
+- E: Links are a detail in the description of screen reading, not the point.
 
 === mc-026 | MC | 4
 Restaurants that post calorie counts on menus see customers order lighter meals, and some say this proves calorie labels work. But the shift lasts only a few weeks; after that, customers return to their old choices. Calorie labels, then, do little to change eating habits in the long run.
@@ -698,10 +698,10 @@ D) The shift lasts only a few weeks.
 E) Restaurants should stop posting calorie counts.
 * A
 > "Then" introduces it.
-- B: Concession.
-- C: The view challenged.
-- D: Premise.
-- E: Not argued.
+- B: This is a concession: the short-term effect is real, but the argument says it doesn't last.
+- C: This is the claim the argument challenges.
+- D: This is the key premise behind the conclusion, not the conclusion itself.
+- E: The argument never says restaurants should stop posting counts.
 
 === mc-027 | MC | 3 | PLAN
 The town should hire a full-time grant writer. Last year it missed three state grants because staff had no time to apply, and a full-time writer would likely bring in several times her salary.
@@ -713,7 +713,7 @@ D) a grant writer would bring in several times her salary
 E) state grants are valuable
 * C
 > The first sentence; the rest supports it.
-- A: Premise.
-- B: Premise.
-- D: Premise.
-- E: Implied.
+- A: This is a premise showing what the town lost without a grant writer.
+- B: This is a premise explaining why the grants were missed.
+- D: This is a premise showing the hire would pay for itself.
+- E: The argument takes this for granted but never states it as its point.

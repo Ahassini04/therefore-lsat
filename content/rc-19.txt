@@ -19,7 +19,7 @@ E) The hygiene hypothesis has been revised to hold that exposure to harmless mic
 - A: The passage rejects this popular version.
 - B: The passage describes its revision.
 - C: The popular version the passage rejects.
-- D: One factor among several.
+- D: Antibiotics are one factor among several, not the passage's main point.
 
 === rc19-2 | RD | 2
 ? According to the passage, the original observation behind the hygiene hypothesis was that
@@ -30,10 +30,10 @@ D) antibiotics cause asthma
 E) clean homes cause allergies
 * C
 > The 1989 observation.
-- A: Later evidence.
-- B: Later evidence.
-- D: Not the original observation.
-- E: Not supported.
+- A: The farm findings are later evidence for the revised account, not the original observation.
+- B: The cesarean findings are later evidence for the revised account.
+- D: Antibiotics come up in the revised account, not the 1989 observation about siblings.
+- E: The passage says cleanliness shows little connection with allergies, so this wasn't the observation.
 
 === rc19-3 | RF | 4
 ? The author mentions that some respiratory viruses increase the risk of asthma primarily in order to
@@ -44,10 +44,10 @@ D) support the claim that cleanliness is harmful
 E) describe the original study
 * A
 > If some infections raise risk, "more infection" can't be the answer.
-- B: The opposite.
-- C: Not the point.
+- B: Some viruses raise asthma risk, so the point is the opposite of calling them harmless.
+- C: Siblings spreading disease isn't the point. The point is that some infections raise risk.
 - D: The passage rejects that claim.
-- E: Not its purpose.
+- E: The original study concerned siblings and hay fever, not respiratory viruses.
 
 === rc19-4 | RI | 4
 ? The author would most likely agree with which one of the following?
@@ -72,10 +72,10 @@ D) Antibiotics are widely prescribed.
 E) In an experiment, mice raised with a diverse set of harmless gut microbes developed far fewer allergic reactions than genetically identical mice raised without them.
 * E
 > Directly shows harmless microbes protect.
-- A: Fits both versions.
-- B: Exceptions don't help.
-- C: Irrelevant.
-- D: Background.
+- A: Higher allergy rates in cities fit both the original and revised accounts.
+- B: Some farm children having asthma would cut against the revised account, not strengthen it.
+- C: Hay fever being seasonal doesn't bear on what protects against allergies.
+- D: Wide antibiotic use is background. It doesn't show harmless microbes protect.
 
 === rc19-6 | RN | 4
 ? The relationship that the revised account describes between the immune system and harmless microbes is most analogous to which one of the following?
@@ -86,10 +86,10 @@ D) A wall that keeps out invaders
 E) A fire that must be put out quickly
 * B
 > Proper development depends on early exposure to the right inputs.
-- A: Regulation, not development.
+- A: A thermostat keeps a steady state. It doesn't develop through early exposure.
 - C: About specific illness, which the revised view moves away from.
-- D: Defense, not development.
-- E: Unrelated.
+- D: A wall keeps things out, the opposite of an immune system that needs contact to develop.
+- E: Putting out a fire has nothing to do with development through early exposure.
 
 === rc19-7 | RO | 3
 ? Which one of the following best describes the organization of the passage?
@@ -100,7 +100,7 @@ D) A history of allergy treatment is traced.
 E) A controversy is described and left unresolved.
 * B
 > Matches the four paragraphs.
-- A: The theories are related.
-- C: Many studies.
-- D: Not treatment history.
+- A: The theories are related: the second is a revision of the first.
+- C: Many studies are cited, not one in detail.
+- D: The passage isn't about how allergies have been treated. It's about what causes them.
 - E: The passage favors the revision.

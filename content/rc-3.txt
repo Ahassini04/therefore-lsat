@@ -17,8 +17,8 @@ E) The Migration Series should be reunited in a single museum so that its struct
 * B
 > The passage introduces the series and the "folk art" reading of its style, then argues that the style was carefully designed to make the migration read as one collective movement.
 - A: The subject had rarely been treated, not never, and this isn't the author's point.
-- C: True, but a detail.
-- D: Not claimed.
+- C: The critics did mean to compliment the work, but that's a small detail, not the passage's main point.
+- D: The passage says Lawrence researched in libraries but never compares his research with historians'.
 - E: Not argued; the division is mentioned only as history.
 
 === rc03-2 | RD | 1
@@ -32,7 +32,7 @@ E) He used conventional perspective in the panels depicting Northern cities.
 > The third paragraph describes this procedure and says it kept his palette consistent.
 - A: The opposite of his method.
 - B: The passage says few faces have distinguishing features.
-- D: Not stated.
+- D: The passage never says when the captions were added.
 - E: The passage notes the absence of conventional perspective.
 
 === rc03-3 | RF | 3
@@ -46,7 +46,7 @@ E) give examples of recurring visual elements that link widely separated panels
 > They illustrate the repetition that, in the author's view, turns sixty panels into one gathering movement.
 - A: They illustrate repetition, not flatness.
 - B: They depict the journey, not conditions in the North.
-- C: Unsupported.
+- C: Nothing suggests Lawrence cared more about trains. The examples illustrate visual repetition.
 - D: The point is repetition, not detail.
 
 === rc03-4 | RI | 3
@@ -58,10 +58,10 @@ D) assumed that its style was not the product of careful planning
 E) regarded the captions as more important than the images
 * D
 > They wrote "as though Lawrence had arrived at his manner by instinct rather than design."
-- A: They admired the work.
+- A: They admired the work and meant to compliment it, so they didn't object to its subject.
 - B: The author uses that fact against their view; nothing suggests they knew it.
-- C: Not discussed.
-- E: Not discussed.
+- C: The critics' view of the museums' division is never discussed.
+- E: The critics' view of the captions is never discussed.
 
 === rc03-5 | RA | 3
 ? The author's attitude toward the critics who described the series as having the directness of folk art is best described as

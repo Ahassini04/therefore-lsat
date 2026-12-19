@@ -30,9 +30,9 @@ D) complained that the default rate was too high
 E) switched to riskier investment funds
 * B
 > The third paragraph says many stayed at the default rate and in the default fund for years.
-- A: Not stated.
+- A: The passage never says employees withdrew. It stresses that they stayed at the defaults.
 - C: The passage describes the opposite tendency.
-- D: Not stated.
+- D: No complaints are mentioned. The default rate was often lower than what employees had chosen.
 - E: They stayed in the default fund.
 
 === rc04-3 | RI | 2
@@ -45,9 +45,9 @@ E) increase employees' trust in their employers
 * A
 > They thought the enrollment method would make little difference because rational employees would choose the same either way.
 - B: This is what actually happened, against their expectation.
-- C: They expected no change.
-- D: Not suggested.
-- E: Not suggested.
+- C: They expected the enrollment method to make little difference, including to contribution rates.
+- D: Investment risk isn't part of their reasoning.
+- E: Trust in employers isn't part of their reasoning.
 
 === rc04-4 | RF | 3
 ? The author's discussion of "active choice" in the last paragraph serves primarily to
@@ -59,7 +59,7 @@ E) present an alternative that avoids imposing a default but carries costs of it
 * E
 > Active choice escapes the problem of defaults but burdens those who'd rather not decide and forces hurried choices.
 - A: The author lists its costs and doesn't endorse it.
-- B: No contradiction is alleged.
+- B: The author doesn't say the critics contradict themselves. Active choice is presented as their alternative, with costs.
 - C: Participation is explained in the second paragraph.
 - D: Nothing suggests removing the option to decline.
 
@@ -88,7 +88,7 @@ E) The default investment funds in most plans charge low fees.
 > The critics argue that defaults decide outcomes mainly for people poorly placed to choose. C confirms both parts of that claim.
 - A: Satisfaction with active choice doesn't show who is governed by defaults.
 - B: Plans to review suggest defaults may matter less.
-- D: Turnover is irrelevant.
+- D: Turnover has nothing to do with whether defaults mostly govern people poorly placed to choose.
 - E: Low fees make defaults look better.
 
 === rc04-7 | RN | 4

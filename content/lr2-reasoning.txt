@@ -9,7 +9,7 @@ E) A project that benefits a minority should never be built.
 * D
 > The argument says the marina is paid for by everyone but benefits fewer than one in ten. D turns those facts into "don't build it."
 - A: Stronger than the argument and not what it relies on.
-- B: Voting isn't mentioned.
+- B: No vote is mentioned. The argument turns on who pays for the marina and who benefits, not on what residents chose.
 - C: Doesn't address whether to build.
 - E: Too broad. The argument cares about who pays, not just who benefits.
 
@@ -23,7 +23,7 @@ D) A newspaper should publish material that reveals wrongdoing by public officia
 E) Private citizens should not be named in newspapers without their consent.
 * B
 > The memo embarrasses private citizens and shows no official wrongdoing. B rules out publishing in exactly that case.
-- A: This would support publishing.
+- A: The public would find the memo interesting, so this principle says to publish it, the opposite of the editor's conclusion.
 - C: Too broad. The editor cites specific reasons, not the leak itself.
 - D: This says when to publish, not when not to.
 - E: Consent isn't the editor's reason.
@@ -39,9 +39,9 @@ E) People should not lend valuable items to neighbors.
 * C
 > Joel lost the bike by leaving it unlocked. C puts the whole cost on a careless borrower.
 - A: Close, but it doesn't say who pays or how much.
-- B: This supports Joel.
-- D: This supports Joel's offer.
-- E: This criticizes Mia.
+- B: If lenders should expect damage, Mia shares the blame, which supports Joel's half-payment rather than the conclusion.
+- D: Splitting the cost equally is exactly Joel's offer, so this argues against making him pay for all of it.
+- E: This faults Mia for lending the bike. It says nothing about Joel covering the whole replacement.
 
 === pj-013 | PJ | 4 | VAL
 Researcher: The clinic should stop the drug trial now. Early results show that patients receiving the drug are recovering much faster than those receiving a placebo. It is wrong to keep giving patients a placebo once there is strong evidence that a better treatment is available.
@@ -56,7 +56,7 @@ E) Early results showing a large benefit count as strong evidence that a better 
 - A: This supports continuing the trial.
 - B: Telling patients doesn't settle whether to stop.
 - C: This supports continuing the trial.
-- D: Publishing isn't stopping.
+- D: Publishing early results is a different question. The researcher's conclusion is about stopping the trial.
 
 === pj-014 | PJ | 3 | VAL
 Critic: The festival jury was right to disqualify Lena Ortiz's film. The rules require every entry to be completed within the past year, and although Ortiz's film premiered this spring, she finished editing it two years ago.
@@ -70,7 +70,7 @@ E) Festival rules should be published in advance.
 > The critic counts the film as completed two years ago because that's when editing finished. A supplies that definition.
 - B: Strictness doesn't settle the dates.
 - C: This argues against disqualifying for timing.
-- D: This would support Ortiz.
+- D: Allowing recently revised films would favor Ortiz and argue against her disqualification.
 - E: Publication of the rules isn't at issue.
 
 === pa-008 | PA | 3
@@ -84,9 +84,9 @@ E) A dentist should replace an X-ray machine, since patients complain that it is
 * D
 > Expected repairs over a year exceed replacement cost. That's the exact condition.
 - A: Age and efficiency aren't the principle's test.
-- B: Preference isn't the test.
+- B: Driver preference isn't part of the principle. Its only test is whether a year of repairs would cost more than a replacement.
 - C: Consistent with the principle, but the principle says only when to replace, not when to repair.
-- E: Complaints aren't the test.
+- E: Slowness and complaints aren't the principle's test. It compares a year of repair costs with the cost of replacing.
 
 === pa-009 | PA | 4 | VAL
 Principle: People who receive credit for a group's work should share that credit with everyone who made a significant contribution, unless doing so would reveal information a contributor asked to keep private.
@@ -128,10 +128,10 @@ D) If it rains, the game will be canceled. The game was not canceled, so it did 
 E) Either the train is late or the clock is wrong. The clock is right, so the train is late.
 * C
 > A → B, B → C, so A → C. C has the same chain.
-- A: Affirms the consequent.
-- B: Denies the antecedent.
+- A: This reasons backward from the result (traffic is faster) to the condition (repaving), a flaw. The original validly chains two conditionals.
+- B: This reasons from a missing condition (no studying) to a missing result, a flaw. The original validly chains two conditionals.
 - D: A valid contrapositive, but not a chain.
-- E: A disjunctive syllogism.
+- E: This eliminates one of two options (either-or). The original links two if-then statements into a chain.
 
 === pr-010 | PR | 4 | CON
 No one who has seen the new exhibit thinks the museum is boring. Everyone who visits the museum on a weekday sees the new exhibit. So no weekday visitor thinks the museum is boring.
@@ -144,8 +144,8 @@ E) Everyone who works at the clinic is a nurse. Some nurses work on Sundays. So 
 * A
 > All X are Y; no Y are Z; so no X are Z. A matches exactly, just in a different order of premises.
 - B: Concludes "some ... not," a different form.
-- C: Invalid, and uses "some."
-- D: Uses "some."
+- C: This one is invalid: the puzzle-lovers who play cards may not be the chess players. The original is a valid "all" and "no" chain.
+- D: This works with "some" and ends with "some ... do not." The original's premises and conclusion are "all" and "no" statements.
 - E: Uses "some" and is invalid; the Sunday nurses may not work at the clinic.
 
 === pr-011 | PR | 3
@@ -161,7 +161,7 @@ E) The bridge was painted this year. Since the paint is new, the bridge must be 
 - A: Attributes a cause by a general trend, not by elimination.
 - B: Goes from results to a trait.
 - C: Simple "after, therefore because," without ruling anything out.
-- E: No elimination of alternatives.
+- E: Nothing is ruled out here; it just assumes new paint makes a bridge safer. The original credits the one change after ruling out the others.
 
 === pf-010 | PF | 3 | CON
 Every good chef keeps a clean kitchen. Marco keeps a clean kitchen. So Marco must be a good chef.
@@ -173,8 +173,8 @@ D) Some chefs keep clean kitchens. Marco is a chef. So Marco keeps a clean kitch
 E) Every good chef keeps a clean kitchen. Marco is not a good chef. So Marco does not keep a clean kitchen.
 * C
 > All A are B; X is B; so X is A. C matches, confusing a necessary condition for a sufficient one.
-- A: Valid.
-- B: Valid.
+- A: This is valid: a good chef keeps a clean kitchen, and Marco is a good chef. The original makes the reverse, flawed move.
+- B: This is valid. If no good chef has a dirty kitchen, Marco's dirty kitchen rules him out. The original is flawed.
 - D: Flawed, but a different flaw (from "some").
 - E: Denies the antecedent, a different flaw.
 
@@ -191,7 +191,7 @@ E) Some birds cannot fly. So some animals cannot fly.
 - A: The conclusion is limited to the surveyed group.
 - B: A trend projection, not a sample generalization.
 - C: An appeal to authority plus an overgeneralization, but not a sample flaw.
-- E: Valid.
+- E: This is valid: birds are animals, so flightless birds are flightless animals. The original generalizes from a tiny, unrepresentative sample.
 
 === pf-012 | PF | 4 | CAU
 Since the bakery started playing music, it has sold more pastries. So playing music causes customers to buy more pastries.
@@ -206,7 +206,7 @@ E) Pastries are popular. So the bakery should sell more of them.
 - B: A correlation between traits, not a before-and-after sequence.
 - C: Not a causal claim about a change.
 - D: An unsupported inference, not about sequence.
-- E: A recommendation.
+- E: This is a recommendation based on popularity. It doesn't claim one thing caused another, as the original does.
 
 === mr-009 | MR | 3
 Mayor: Our town should build a new library because the current one is too small for the growing population.
@@ -219,9 +219,9 @@ D) agreeing with the mayor's conclusion but for different reasons
 E) pointing out that the mayor's argument is circular
 * B
 > The mayor relies on "too small." The councilor's seat data challenges that premise.
-- A: Motives aren't mentioned.
-- C: No alternative is offered.
-- D: The councilor disagrees.
+- A: The councilor never mentions why the mayor wants the library. The response targets the claim that it's too small.
+- C: The councilor offers no alternative plan. The response only challenges the mayor's reason.
+- D: The councilor doesn't agree with building a new library. The seat data cuts against it.
 - E: The mayor's argument isn't circular.
 
 === mr-010 | MR | 4 | ANA
@@ -235,9 +235,9 @@ E) defining art in terms of audience participation
 * A
 > The critics' test is that art is fixed by its creator. Jazz fails that test yet is art, so the test is undermined.
 - B: The argument doesn't claim games resemble jazz overall.
-- C: Expertise isn't questioned.
+- C: The critics' credentials never come up. The argument tests their criterion against jazz.
 - D: The critics' view isn't shown to be self-contradictory.
-- E: No definition is offered.
+- E: The argument doesn't offer its own definition of art. It shows the critics' criterion fails.
 
 === mr-011 | MR | 4
 Columnist: Some say that cities should ban cars from downtown to reduce pollution. Yet the same people would object if the city banned their bicycles from parks to reduce wear on the paths. Their position on cars is therefore unprincipled.
@@ -249,10 +249,10 @@ D) showing that a policy would fail to achieve its goal
 E) appealing to the authority of experts
 * C
 > The columnist says the same people would reject a parallel restriction, so their stance lacks principle.
-- A: No effects are predicted.
-- B: No statistics are offered.
+- A: The columnist doesn't predict any side effects of a car ban. The charge is about the supporters' inconsistency.
+- B: No numbers are offered. The argument rests on how the same people would react to a similar ban.
 - D: The policy's effectiveness isn't discussed.
-- E: No experts are cited.
+- E: No experts are mentioned. The columnist relies only on comparing the two restrictions.
 
 === mr-012 | MR | 3
 Rosen: Our school should require students to learn a second language. Studies show that learning a second language improves memory.
@@ -265,10 +265,10 @@ D) claiming that students would not want to learn a language
 E) pointing out that Rosen's reason would equally support requiring other activities
 * E
 > Fujita accepts the evidence but says it doesn't single out languages.
-- A: Fujita accepts the claim.
+- A: Fujita accepts that languages improve memory. The objection is that music does too.
 - B: Fujita doesn't argue for music.
-- C: The evidence isn't disputed.
-- D: Student wishes aren't mentioned.
+- C: Fujita doesn't challenge the studies. The point is that the evidence doesn't single out languages.
+- D: Students' wishes never come up. Fujita's point is about the reasoning, not student preferences.
 
 === rl-011 | RL | 3
 Gardener: Most houseplants die from too much water, not too little. New owners tend to water their plants daily out of care for them. So the best advice for new plant owners is to water less often than they think they should.
@@ -282,7 +282,7 @@ E) It is a qualification that limits the scope of the conclusion.
 > Overwatering kills most plants, and new owners overwater. Together these support the advice.
 - A: The conclusion is the advice.
 - C: It isn't derived from the first statement.
-- D: The argument accepts it.
+- D: The gardener presents daily watering as a fact and uses it. The argument doesn't push back against it.
 - E: It doesn't limit the conclusion.
 
 === rl-012 | RL | 4
@@ -296,7 +296,7 @@ E) a summary of the view the historian accepts
 * C
 > If reform spread before printing, printing didn't cause it. The bold line is evidence against the common view.
 - A: The conclusion is the last sentence.
-- B: The historian accepts it.
+- B: The historian relies on this claim as true. It's the reason printing can't have caused the Reformation.
 - D: It supports the historian's position.
 - E: It is evidence, not a summary.
 
@@ -325,10 +325,10 @@ D) Exercise improves only mood, not muscles.
 E) People who want to feel better should consider exercising regularly.
 * E
 > "Therefore" flags the recommendation, which the other claims support.
-- A: Background.
-- B: A premise.
-- C: A premise.
-- D: Distorts the first sentence.
+- A: Muscle-building is background the argument moves past ("does more than"). The point is the advice to exercise for mood.
+- B: Less reported anxiety is evidence that exercise helps mood. It supports the recommendation rather than being it.
+- C: The brain-chemical finding is a second piece of evidence for the recommendation, not the recommendation itself.
+- D: This distorts the first sentence, which says exercise does more than strengthen muscles, not that it doesn't strengthen them.
 
 === mc-012 | MC | 4
 Critic: The new concert hall has been praised for its acoustics. But a hall's acoustics matter little if audiences cannot get there. The hall sits at the edge of the city, far from public transit, and parking costs more than many tickets. The hall's design, however admirable, is a failure of planning.
@@ -340,10 +340,10 @@ D) The concert hall's location and access make it a failure of planning, despite
 E) The concert hall should be moved closer to the city center.
 * D
 > The last sentence concludes, and everything else supports it.
-- A: A concession.
-- B: A general premise.
-- C: Evidence.
-- E: Not argued.
+- A: The critic grants the praise for acoustics only to set it aside. It's a concession, not the conclusion.
+- B: This general claim is a premise that explains why great acoustics don't save the hall.
+- C: Expensive parking is one piece of evidence that the hall is hard to reach.
+- E: The critic never proposes moving the hall. The conclusion is a judgment about planning, not a remedy.
 
 === mc-013 | MC | 3
 Some people claim that typing notes is better than writing them by hand because typists record more of what they hear. But recording more is not the point of taking notes. Students who write by hand must summarize as they go, and summarizing helps them understand. So handwritten notes are better for learning.
@@ -355,10 +355,10 @@ D) summarizing helps understanding
 E) students should never type their notes
 * B
 > "So" introduces the conclusion. Everything before it supports it or answers the other side.
-- A: The opposing view's premise.
-- C: An intermediate claim.
-- D: A premise.
-- E: Too strong.
+- A: This is the other side's premise, which the author answers. It isn't the author's conclusion.
+- C: This is a step in the author's reply to the typists' argument, supporting the conclusion rather than being it.
+- D: This is a premise: summarizing aids understanding, which is why handwritten notes are better.
+- E: "Never" goes beyond the argument, which only says handwritten notes are better for learning.
 
 === pi-010 | PI | 3 | CAU
 Pediatric dentists in Lowell report fewer cavities among children this year than in any previous year. Yet sales of candy in Lowell rose this year.
@@ -402,7 +402,7 @@ E) Corlin has more hospital beds than it did ten years ago.
 > Speed of treatment matters greatly in heart attacks. Fast ambulances could outweigh having fewer beds.
 - A: This makes the result more surprising.
 - B: This makes it more surprising.
-- C: Irrelevant.
+- C: How common heart attacks are nationally doesn't explain why Corlin, with fewer beds, does better than average.
 - E: Corlin still has fewer beds than average.
 
 === px-015 | PX | 3
@@ -416,10 +416,10 @@ D) cyclists who wear helmets ride faster
 E) bicycle crashes are becoming more common
 * C
 > Zhou says the law will reduce head injuries; Abbott says it will not. That's the direct clash.
-- A: Both agree.
+- A: Abbott says "Helmets do protect the head in a crash," so they agree.
 - B: Neither states a view on the requirement itself apart from its effects.
-- D: Only Abbott addresses this.
-- E: Neither addresses overall trends.
+- D: Only Abbott raises this. Zhou doesn't say whether helmet wearers ride faster.
+- E: Neither discusses overall crash trends. Abbott's point is about helmet wearers specifically.
 
 === px-016 | PX | 4 | VAL
 Okafor: Zoos are justified because they help protect endangered species through breeding programs.
@@ -432,9 +432,9 @@ D) zoos, as they currently operate, are justified
 E) entertainment is a legitimate goal of zoos
 * D
 > Okafor says zoos are justified; Lindqvist says most of what zoos do isn't.
-- A: Both agree.
+- A: Lindqvist says breeding programs are valuable, so both accept this.
 - B: Lindqvist doesn't go that far.
-- C: Both seem to agree.
+- C: Neither objects to breeding endangered species. Lindqvist's complaint is about the many animals that aren't endangered.
 - E: Okafor says nothing about entertainment.
 
 === px-017 | PX | 3
@@ -448,7 +448,7 @@ D) a four-day week is popular with employees
 E) the company should keep the four-day week
 * B
 > Both accept the 8 percent rise. They differ on its cause.
-- A: Both agree.
-- C: Ruiz doesn't address cuts.
-- D: Not mentioned.
+- A: Kemper says output per employee is up, so both accept the rise.
+- C: Only Kemper mentions the cuts, and Ruiz doesn't respond to them.
+- D: Employees' feelings about the schedule are never mentioned.
 - E: Neither directly addresses whether to keep it.

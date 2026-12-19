@@ -47,7 +47,7 @@ E) be impossible to measure
 - A: That's the surprising result the scenario can't easily explain.
 - C: Mars is only an example of a body with a different signature.
 - D: Isotopes don't bear on whether the Moon was molten.
-- E: Nothing suggests this.
+- E: Nothing suggests the isotopes couldn't be measured. Lunar samples were measured precisely.
 
 === rc06-4 | RF | 3
 ? The author mentions rocks from Mars and most meteorites primarily in order to
@@ -59,8 +59,8 @@ E) show that bodies formed in different regions of the solar system have differe
 * E
 > They illustrate the general fact that makes the Earth-Moon match surprising.
 - A: The impactor is described only as Mars-sized.
-- B: Iron is discussed elsewhere.
-- C: The measurements aren't questioned.
+- B: The Moon's low iron is explained in the second paragraph, by the impact ejecting rocky outer layers.
+- C: The author accepts the lunar measurements. The Mars example explains why they were surprising.
 - D: Capture was rejected in the first paragraph.
 
 === rc06-5 | RA | 3

@@ -10,7 +10,7 @@ E) No one on the team is over six feet tall, and everyone in the class is on the
 > Both are a simple chain: all A are B, all B are C, so all A are C.
 - A: "Some" breaks the chain, so this doesn't follow.
 - B: The conclusion runs backward from the premises.
-- D: This reverses a conditional.
+- D: This reverses a conditional: band members play instruments, but playing one doesn't put Raj in the band. The original's chain is valid; this one is flawed.
 - E: Valid, but built on a negative ("no one"), unlike the original.
 
 === pr-002 | PR | 4 | CON
@@ -68,10 +68,10 @@ D) No one can be promoted without a positive review, and some people with positi
 E) Anyone who completes the course earns a certificate, and everyone who earns a certificate is eligible for a raise. So anyone who is eligible for a raise has completed the course.
 * B
 > Both chain two requirements (join → course → paper) and conclude that missing the last one rules out the first.
-- A: Reverses the chain's direction.
-- C: Reverses a conditional.
-- D: "Some" breaks the chain.
-- E: Reverses the chain.
+- A: This runs the chain backward. Badge-holders have the training, but having the training doesn't get you a badge, so the conclusion doesn't follow.
+- C: Members can borrow and borrowers sign, but nothing says every member borrows. The original ends by ruling someone out when the last requirement is missing; this one wrongly rules everyone in.
+- D: The "some" premise breaks the chain, and the conclusion makes a positive "some" claim. The original is an all-or-nothing chain that rules people out.
+- E: This reverses the chain: completing the course leads to raise eligibility, but eligibility doesn't show someone completed the course.
 
 === pr-006 | PR | 3 | NUM
 The average temperature in Harlow this July was higher than in any July on record, and Harlow's records go back 150 years. So this July was the hottest July in Harlow in at least 150 years.
@@ -129,9 +129,9 @@ E) All plants need water. The rosebush is a plant, so it needs water.
 * B
 > Both affirm the consequence: all A are B, this is B, so it's A. The job, or the bloom, could have other causes.
 - A: A different error: denying the condition.
-- C: This one is valid.
+- C: This is valid: if sunlight guarantees blooming and the rosebush didn't bloom, it didn't get enough sunlight. The original is flawed, so a valid answer can't match it.
 - D: A different error: "some" applied to one case.
-- E: This one is valid.
+- E: This is valid: a rule about all plants applied to one plant. The original's error is concluding the condition from the result, which this doesn't do.
 
 === pf-002 | PF | 2 | SAM
 The last three restaurants that opened on Harbor Street all closed within a year. So the new restaurant opening on Harbor Street next month will close within a year too.
@@ -158,7 +158,7 @@ D) No members of the orchestra are violinists, and some violinists are left-hand
 E) Most members of the orchestra are violinists, and most violinists are left-handed. So some members of the orchestra are left-handed.
 * A
 > Two "some" statements can't be chained: the vegetarians who exercise and the vegetarians with high cholesterol may be different people.
-- B: Valid.
+- B: This is valid: two "all" statements chain correctly. The original fails because "some" statements can't be chained, and this one has no such gap.
 - C: Valid, because the second premise covers all violinists.
 - D: A different error, built on "no."
 - E: A related error, but with "most" rather than "some."
@@ -190,7 +190,7 @@ E) Each of the rooms in the house is less than ten feet wide. So the house itsel
 > Both assume a whole shares a property of each of its parts.
 - A: Reasons about each part, not the whole.
 - B: The reverse error: from the whole to each part.
-- C: Reasons about each part.
+- C: This moves from each part to each part (small slice to few calories). The original's error is moving from the parts to the whole.
 - D: Draws a conclusion about members from an unrelated property of the group.
 
 === pf-006 | PF | 4 | SRC
@@ -220,7 +220,7 @@ E) Most drivers think they are better than average. So most drivers are overconf
 > Both ignore how common the trait is to begin with. Most drivers wear seat belts and most pool-goers can swim, so of course most accident victims do too.
 - A: Confuses where people work with where they live.
 - B: Lacks a comparison group, a different flaw.
-- C: Reverses cause and effect.
+- C: This is a cause-and-effect reversal: illness sends people to the doctor, not the other way around. The original ignores how common seat-belt use is, a different error.
 - E: Draws a reasonable-looking inference about self-assessment.
 
 === pf-008 | PF | 4 | CON
@@ -234,6 +234,6 @@ E) Only students who graduate with honors may complete a thesis. Mira has comple
 * A
 > Both treat a requirement as a guarantee: meeting the "only if" condition doesn't ensure the outcome.
 - B: Denies a sufficient condition, a different error.
-- C: Valid.
+- C: This is valid: if honors require a thesis and Mira has none, she can't get honors. The original wrongly treats the requirement as a guarantee.
 - D: Overstates a tendency, a different error.
 - E: Valid: completing a thesis requires graduating with honors.

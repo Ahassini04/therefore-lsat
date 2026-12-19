@@ -14,10 +14,10 @@ D) Land records today are unreliable.
 E) Occupiers who pay property taxes always gain title.
 * C
 > Doctrine, justifications, criticisms, reforms.
-- A: Not argued.
-- B: The passage presents justifications.
+- A: The passage never argues for abolishing the doctrine. It describes reforms that keep it.
+- B: The passage presents the doctrine's traditional justifications, so it doesn't say there are none.
 - D: The critics say records are reliable now.
-- E: Overstated.
+- E: "Always" goes too far. Paying taxes is one requirement in some places, not a guarantee of title.
 
 === rc15-2 | RD | 2
 ? According to the passage, which one of the following is a condition for adverse possession?
@@ -28,9 +28,9 @@ D) The occupation must be continuous rather than sporadic.
 E) The occupier must build a house.
 * D
 > Listed in the first paragraph.
-- A: The opposite.
-- B: It must be open.
-- C: Not required.
+- A: The occupation must be without the owner's permission.
+- B: The occupation must be open enough that an attentive owner would notice.
+- C: Being a neighbor isn't one of the listed conditions.
 - E: Only an example of reliance.
 
 === rc15-3 | RF | 4
@@ -42,10 +42,10 @@ D) show that occupiers are usually honest
 E) describe how the doctrine began
 * A
 > It supports the "settling disputes" justification.
-- B: Not a criticism.
+- B: The detail doesn't criticize the courts. It explains how the doctrine settles disputes.
 - C: The critics argue the opposite.
-- D: Not addressed.
-- E: Not historical.
+- D: Occupiers' honesty isn't addressed here.
+- E: The detail doesn't describe the doctrine's origins. It explains a current justification.
 
 === rc15-4 | RI | 4
 ? Which one of the following occupiers would be most likely to gain title in a jurisdiction that has adopted the good-faith requirement described in the last paragraph?
@@ -56,10 +56,10 @@ D) A person who occupied land for one year.
 E) A homeowner who, for twenty years, used a strip of land inside a fence she believed marked her boundary, though the fence was actually a few feet over the line.
 * E
 > Good faith, open, continuous, and long enough.
-- A: Not good faith.
-- B: Not good faith.
-- C: Not continuous.
-- D: Too short.
+- A: Knowingly building on a neighbor's lot isn't good faith.
+- B: Being told the land belonged to someone else rules out good faith.
+- C: Summer visits aren't continuous occupation.
+- D: One year is far shorter than the ten to twenty years required.
 
 === rc15-5 | RS | 4
 ? Which one of the following, if true, would most weaken the critics' argument as described in the passage?
@@ -70,10 +70,10 @@ D) Most land in the jurisdiction is owned by corporations.
 E) Public registries in many regions still contain frequent errors in boundary descriptions, so owners relying on them often misjudge where their land ends.
 * E
 > The critics rely on reliable records.
-- A: Supports the critics.
-- B: Irrelevant.
+- A: Owners checking registries often supports the critics' point that records can be checked.
+- B: Rising taxes don't affect the critics' argument about reliable records.
 - C: Already noted by the doctrine's defenders; doesn't touch the critics' premise.
-- D: Irrelevant.
+- D: Corporate ownership doesn't bear on whether records are reliable.
 
 === rc15-6 | RA | 3
 ? The author's attitude toward the reforms described in the last paragraph is best described as
@@ -84,9 +84,9 @@ D) skeptical that they will be adopted
 E) confused about their purpose
 * B
 > The author says they "preserve the doctrine's role" while denying benefits to deliberate takers.
-- A: Not opposed.
+- A: The author describes the reforms favorably, as preserving the doctrine's useful role.
 - C: The author describes them with evident approval.
-- D: Not stated.
+- D: The author never suggests doubt about whether the reforms will be adopted. Some jurisdictions already have.
 - E: The author explains them clearly.
 
 === rc15-7 | RN | 5
@@ -100,5 +100,5 @@ E) A town that fines residents for overgrown lawns
 > Failure to claim over time shifts ownership to someone who has held the item.
 - A: About care, not lapse of a claim.
 - C: A time limit, but nothing passes to another holder.
-- D: A penalty.
-- E: A penalty.
+- D: An overdraft fee is a penalty. Nothing passes to someone else because a claim lapsed.
+- E: A fine is a penalty. It doesn't transfer anything to another person.

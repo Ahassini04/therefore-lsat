@@ -16,10 +16,10 @@ D) Urban heat falls hardest on poorer neighborhoods, and tree planting succeeds 
 E) Government maps from the 1930s caused all urban heat.
 * D
 > Problem, remedy, and what makes the remedy work.
-- A: Not argued.
+- A: The passage never argues for air conditioning. It notes its cost burden on poorer households.
 - B: The passage says trees help.
-- C: A supporting detail.
-- E: Overstated.
+- C: Heat's death toll is a supporting detail in the second paragraph, not the main point.
+- E: "All" goes too far. The maps are one historical factor behind some neighborhoods' heat.
 
 === rc17-2 | RD | 2
 ? According to the passage, one reason many newly planted trees die is that
@@ -30,10 +30,10 @@ D) the trees are the wrong species
 E) residents cut them down for firewood
 * A
 > Stated in the third paragraph.
-- B: Not stated.
-- C: Not stated.
-- D: Not stated.
-- E: Not stated.
+- B: Planting season is never mentioned. The passage blames lack of watering.
+- C: The passage never says pavement poisons trees. Pavement is discussed as a source of heat.
+- D: Tree species are never mentioned.
+- E: The passage never mentions residents cutting trees down. Some opposed planting for other reasons.
 
 === rc17-3 | RF | 4
 ? The author mentions government maps from the 1930s primarily in order to
@@ -44,10 +44,10 @@ D) argue that credit should be easier to get
 E) describe the origin of street trees
 * B
 > Disinvestment meant fewer trees and parks.
-- A: Not praise.
-- C: Not the point.
-- D: Not argued.
-- E: Not their origin.
+- A: The maps steered investment away from poor areas, so the author isn't praising planners.
+- C: The maps' reliability isn't at issue. Their effect on investment is.
+- D: The author doesn't argue about credit policy today.
+- E: The maps don't explain where street trees came from. They explain why some areas got fewer.
 
 === rc17-4 | RI | 4
 ? The passage suggests that residents' opposition to new trees in some neighborhoods is based partly on
@@ -58,9 +58,9 @@ D) a preference for parks
 E) the cost of watering
 * C
 > They fear rents will rise and push them out.
-- A: Not stated.
-- B: Not stated.
-- D: Not stated.
+- A: The passage never says residents dislike shade.
+- B: Pollen allergies are never mentioned.
+- D: A preference for parks is never mentioned as a reason for opposition.
 - E: Not stated as a reason for opposition.
 
 === rc17-5 | RS | 5
@@ -72,10 +72,10 @@ D) Parks are expensive.
 E) In a city that ran two planting programs in similar neighborhoods, trees in the program that hired and consulted residents survived at twice the rate of trees in the program that did not.
 * E
 > A controlled-like comparison favoring partnership.
-- A: Irrelevant.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
+- A: Growth rates in warm climates don't bear on whether partnership improves survival.
+- B: How many cities have programs doesn't show which kind of program works.
+- C: Rising air conditioning use doesn't bear on what makes planting succeed.
+- D: Park costs don't bear on whether involving residents helps trees survive.
 
 === rc17-6 | RO | 3
 ? Which one of the following best describes the organization of the passage?
@@ -86,10 +86,10 @@ D) A problem and its unequal effects are described, a common remedy is evaluated
 E) A series of statistics is presented without interpretation.
 * D
 > Problem, consequences, remedy and its pitfalls, conditions for success.
-- A: No theory is rejected.
-- B: Not a history.
+- A: No theory is rejected. The passage describes a problem and how to remedy it.
+- B: The passage isn't a history of tree planting. It evaluates planting as a remedy.
 - C: The author reaches a conclusion.
-- E: Interpreted throughout.
+- E: The statistics are interpreted throughout, tied to causes and remedies.
 
 === rc17-7 | RA | 3
 ? The author's attitude toward tree planting as a remedy for urban heat is best described as
@@ -100,7 +100,7 @@ D) opposed because of displacement
 E) neutral
 * A
 > "Real merits," but success depends on arrangements.
-- B: Not dismissive.
+- B: The author says trees have "real merits," so the attitude isn't dismissive.
 - C: The author says trees cool.
-- D: Not opposed.
-- E: Takes a position.
+- D: The author treats displacement as a risk to manage, not a reason to oppose planting.
+- E: The author takes a clear position about what makes planting work.

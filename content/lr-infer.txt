@@ -53,7 +53,7 @@ D) Most of the bookstore's revenue came from science fiction novels.
 E) The bookstore discounted its mystery novels last year.
 * B
 > The store sold fewer science fiction novels but earned more from them, so each one must have brought in more on average.
-- A: Production costs aren't revenue.
+- A: Production cost is the publisher's expense, not the store's revenue. The facts are about what the store took in per book, not what the books cost to make.
 - C: Nothing compares science fiction with romance.
 - D: Science fiction beat mysteries, but other genres could have brought in more.
 - E: Discounts are one possible reason, not a necessity.
@@ -190,8 +190,8 @@ E) Farm workers in Calvia earn more than they did a decade ago.
 > More food from fewer workers means more food per worker.
 - B: Machinery is one likely explanation, not a necessity.
 - C: The number of farms isn't given.
-- D: Imports aren't mentioned.
-- E: Wages aren't mentioned.
+- D: Imports are never mentioned. Calvia could import more, less or the same; the facts only cover what its farms produce.
+- E: Wages are never mentioned. Higher output per worker doesn't have to mean higher pay.
 
 === mbt-014 | MBT | 3 | CON
 In the Riverbend chess league, every player who wins the spring tournament is invited to the national qualifier, and no one who was invited to the national qualifier played in the league's summer exhibition. Dana played in the summer exhibition, and Malik won the spring tournament.
@@ -234,7 +234,7 @@ E) New restaurants in Drayton are less successful than those in other cities.
 * D
 > If the same number open each year but each lasts a shorter time, fewer are open at any given moment.
 - A: Rents are one possible cause, but nothing points to them.
-- B: Customer numbers aren't given.
+- B: Restaurants closing sooner could have many causes, such as rent or competition. Nothing about customer numbers is given.
 - C: Shorter average lifespans don't tell us how many have closed.
 - E: No other cities are discussed.
 
@@ -248,7 +248,7 @@ D) The students in the second group were more intelligent.
 E) Students who study for longer remember more.
 * A
 > Total time and material were the same; only the schedule differed, and recall differed with it.
-- B: Preferences weren't measured.
+- B: The study measured how much students remembered, not which schedule they liked better.
 - C: Far too strong; the long session still produced learning.
 - D: Nothing suggests the groups differed in ability.
 - E: Both groups studied for the same length of time.
@@ -279,9 +279,9 @@ E) Stores that label local produce charge less for it.
 * C
 > Stated preferences don't predict buying, but labeling goes with higher sales. That points to the label itself influencing purchases.
 - A: Where these shoppers shop isn't given.
-- B: Freshness isn't mentioned.
+- B: Freshness never comes up. The point is that labels go with higher sales, whatever the produce's quality.
 - D: The groups buy about the same; neither buys more.
-- E: Prices aren't mentioned.
+- E: Prices are never mentioned, so cheaper local produce is pure speculation. The data point to the label itself.
 
 === mss-006 | MSS | 4 | NUM
 In Corran County, the percentage of adults with a college degree rose from 25 percent to 35 percent between 2000 and 2020. Over the same period, the number of adults in the county without a college degree also rose.
@@ -295,7 +295,7 @@ E) The percentage of adults in the county without a degree rose.
 > Adults without degrees fell from 75 to 65 percent of the total, yet their number rose. That's only possible if the total grew.
 - A: Growth could come from residents aging into adulthood rather than from newcomers.
 - C: Degree-earning and moving away aren't compared.
-- D: Enrollment isn't mentioned.
+- D: College enrollment isn't mentioned, and adults can earn degrees anywhere or move in already holding one.
 - E: It fell from 75 to 65 percent.
 
 === mss-007 | MSS | 4 | SRC
@@ -324,9 +324,9 @@ E) Small pots heat water more slowly than large pots.
 * A
 > Stirring was held constant and the pot and water changed, along with the sticking.
 - B: Stirring was the same in both cases, so its effect wasn't tested.
-- C: Taste isn't mentioned.
+- C: The chef talks only about sticking, not about how the pasta tastes.
 - D: Too strong; the chef only says it often sticks.
-- E: Heating speed isn't mentioned.
+- E: Heating speed is never mentioned. The difference the chef describes goes with the amount of water, not how fast it boils.
 
 === mss-009 | MSS | 4 | VAL
 Most people who regularly give to charity say they give because they want to help others. Yet in experiments, people asked to donate in private, where no one would learn whether they gave, gave far less on average than people asked in front of their coworkers.
@@ -340,7 +340,7 @@ E) Charities should ask for donations only in public.
 > If helping others were the whole story, being watched wouldn't matter. Since it does, something beyond the stated motive affects giving.
 - A: Lying is too strong; people can be sincere and still be influenced by an audience.
 - B: "Only" is far too strong; people gave in private too.
-- C: Feelings weren't measured.
+- C: How donors felt was never measured. The data show only that being watched changed how much they gave.
 - E: A recommendation the facts don't support.
 
 === mss-010 | MSS | 3 | NUM
@@ -354,8 +354,8 @@ E) The ferry company will soon raise its fares.
 * C
 > More passengers and less revenue means less revenue per passenger. Unless the company's other income fell sharply, passengers must be paying less on average, perhaps through discounts or cheaper trips.
 - A: Revenue isn't profit; costs aren't given.
-- B: No competitors are mentioned.
-- D: Winter isn't discussed.
+- B: No competitors are mentioned, and how its fares compare with others wouldn't explain falling revenue per passenger anyway.
+- D: Winter isn't discussed. The puzzle is entirely about summer passengers and summer revenue.
 - E: A prediction the facts don't support.
 
 === mss-011 | MSS | 5 | CON
@@ -369,7 +369,7 @@ E) The K2 gene causes resistance to veltrin.
 * A
 > Take a tested strain with both genes. If it weren't resistant, it would be an R7 strain that isn't resistant, and those all lack K2. So it must be resistant. This actually follows with certainty.
 - B: A strain with K2 but not R7 could be non-resistant.
-- C: Proportions aren't given.
+- C: The statements give no proportions. We don't know how many R7 strains are resistant compared with how many aren't.
 - D: The claim is about tested strains, not about what's possible.
 - E: The data show association, not cause.
 
@@ -383,7 +383,7 @@ D) Officials overestimated the number of drivers who use Main Street.
 E) Much of the bypass's traffic did not come from drivers who would otherwise have used Main Street.
 * E
 > Main Street lost far less traffic than expected while the bypass gained far more. The extra bypass traffic can't have come mostly from Main Street.
-- A: Location isn't evaluated.
+- A: The facts don't judge the location. A heavily used bypass may be well placed; it just draws traffic from somewhere other than Main Street.
 - B: Ninety percent still use it, but that doesn't show preference.
 - C: A prediction the facts don't support.
 - D: Nothing suggests the counts were wrong.
@@ -429,7 +429,7 @@ E) The museum has never lent a painting that is more than three hundred years ol
 * C
 > A loan today needs an examination within the past year, and no painting that old has had one.
 - A: Younger paintings may have been examined.
-- B: Insurance alone isn't restricted.
+- B: Being insured is allowed. What blocks lending the oldest paintings is the missing examination, not their insurance.
 - D: Nothing requires examined paintings to be insured.
 - E: Possible; nothing requires such a loan.
 
@@ -458,7 +458,7 @@ D) Joaquin applied for the fellowship in a previous year.
 E) Every applicant whose writing sample was under twenty pages was awarded the fellowship.
 * B
 > A sample over twenty pages means automatic rejection, and Joaquin wasn't rejected.
-- A: Short samples are allowed.
+- A: A short sample is fine. The only length rule is that samples over twenty pages are rejected.
 - C: Short samples can still be rejected for other reasons.
-- D: Earlier applications aren't addressed.
+- D: Earlier applications aren't covered by any rule, so he could have applied before.
 - E: Unlikely, but nothing makes it impossible.

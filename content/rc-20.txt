@@ -16,10 +16,10 @@ D) Experienced traders always demand more than they pay.
 E) Loss aversion has been disproven.
 * C
 > The last paragraph's conclusion.
-- A: Explicitly rejected.
-- B: The experiments contradict it.
-- D: The opposite.
-- E: Not claimed.
+- A: The author explicitly says the findings don't show the effect is an illusion.
+- B: The mug experiments contradict standard theory, which predicted equal prices.
+- D: Experienced traders show a smaller gap or none, the opposite of this.
+- E: The passage never says loss aversion was disproven. It explains when parting feels like a loss.
 
 === rc20-2 | RD | 2
 ? According to the passage, in many versions of the mug experiment, owners
@@ -30,10 +30,10 @@ D) demanded less than buyers offered
 E) demanded the same as buyers offered
 * B
 > Stated in the first paragraph.
-- A: Not stated.
-- C: Not stated.
-- D: The opposite.
-- E: That's the standard prediction.
+- A: The passage never says owners refused to sell at any price.
+- C: Owners giving away their mugs is never mentioned.
+- D: Owners demanded more than buyers offered, not less.
+- E: Equal prices are what standard theory predicted, not what happened.
 
 === rc20-3 | RF | 4
 ? The author mentions experienced dealers at sports-card shows primarily in order to
@@ -44,10 +44,10 @@ D) praise dealers' honesty
 E) describe the original experiment
 * A
 > Their gap shrinks or disappears.
-- B: Irrelevant.
-- C: Not explained by this.
-- D: Irrelevant.
-- E: The original used mugs.
+- B: The cards' value isn't the point. The dealers show the effect shrinks with trading experience.
+- C: Loss aversion is explained in the second paragraph, not by the dealers.
+- D: The dealers' honesty is never discussed.
+- E: The original experiment used mugs, not sports cards.
 
 === rc20-4 | RI | 5
 ? It can be inferred that the author would expect which one of the following to show the smallest endowment effect?
@@ -58,9 +58,9 @@ D) A person asked to sell a gift from a friend
 E) A wholesaler selling boxes of shoes from her warehouse stock
 * E
 > Goods held for exchange show little effect.
-- A: Held for use.
-- B: Held for use.
-- C: Held for use.
+- A: A house lived in for twenty years is held for use, so the effect should be strong.
+- B: A favorite toy is held for use, so the effect should be strong.
+- C: A painting bought to hang at home is held for use, so the effect should be strong.
 - D: Held for use and sentiment.
 
 === rc20-5 | RS | 4
@@ -72,9 +72,9 @@ D) Buyers often bargain.
 E) Loss aversion appears in many cultures.
 * B
 > Framing the mug as held for exchange removes the gap.
-- A: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
+- A: The cost of running the experiments doesn't bear on the use-versus-exchange interpretation.
+- C: Some people disliking mugs doesn't test whether the way an object is held matters.
+- D: Buyers bargaining doesn't show whether holding an object for exchange removes the gap.
 - E: Doesn't address use versus exchange.
 
 === rc20-6 | RA | 3
@@ -86,10 +86,10 @@ D) skepticism, favoring a view on which the effect depends on setting
 E) hostility toward the researchers who proposed it
 * D
 > "Less a fixed feature ... than a habit of mind."
-- A: The opposite.
-- B: Takes a position.
+- A: The author rejects this, calling the effect "less a fixed feature" than a habit of mind.
+- B: The author takes a clear position against the fixed-feature view.
 - C: The author interprets the experiments.
-- E: Not hostile.
+- E: The author doesn't attack any researchers. It reinterprets their findings.
 
 === rc20-7 | RO | 3
 ? Which one of the following best describes the organization of the passage?
@@ -100,7 +100,7 @@ D) An argument against loss aversion is developed.
 E) A finding and its usual explanation are presented, complicating evidence is reviewed, and the author proposes a refined interpretation.
 * E
 > Matches the four paragraphs.
-- A: Not immediately.
-- B: Not one experiment.
-- C: Not a history.
-- D: Loss aversion isn't rejected.
+- A: The puzzle isn't solved right away. Complicating evidence comes before the author's interpretation.
+- B: Many experiments are discussed, not two theories tested in one.
+- C: The passage isn't a history of economics. It focuses on one finding.
+- D: Loss aversion isn't rejected. The author narrows when it applies.

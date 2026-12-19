@@ -32,7 +32,7 @@ E) the private property of particular houses and chiefs
 > The first paragraph says the judge treated them "largely as hearsay: secondhand statements" that "could not establish what had happened on the land centuries earlier."
 - A: Nothing suggests the judge thought the histories were invented for the case.
 - C: The passage never says the histories conflicted with colonial records.
-- D: Sacredness is never mentioned.
+- D: Sacredness is never mentioned. The judge's objection was that the accounts were secondhand.
 - E: The link between accounts and houses comes from the author's defense in the third paragraph, not from the judge.
 
 === rc01-3 | RF | 3
@@ -102,5 +102,5 @@ E) A problem is identified, several solutions are evaluated, and one of them is 
 > Paragraph 1 describes the decision, paragraph 2 challenges the trial judge's assumption about documents, paragraph 3 describes the feast hall, and paragraph 4 corrects the critics and states the decision's deeper significance.
 - B: The author clearly favors one approach.
 - C: Nothing is predicted, and causes aren't the focus.
-- D: No theory is abandoned.
+- D: No theory is abandoned. The author defends the Court's decision throughout.
 - E: The passage doesn't weigh several solutions.

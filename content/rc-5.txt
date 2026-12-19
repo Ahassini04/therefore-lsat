@@ -36,8 +36,8 @@ E) It requires the agreement of the prosecutor.
 > The first sentence of Passage A says the verdict cannot be appealed or overturned.
 - A: Passage B notes that such decisions are explained to no one.
 - B: The opposite of what Passage A says.
-- C: Not stated.
-- E: Not stated.
+- C: Passage A never makes a verdict's validity depend on what jurors were told.
+- E: Passage A never says the prosecutor must agree to an acquittal.
 
 === rc05-3 | RX | 3
 ? The authors of the two passages would be most likely to disagree about whether
@@ -48,7 +48,7 @@ D) laws are sometimes unjust
 E) a jury's acquittal can be overturned
 * C
 > Passage A calls for exactly this instruction; Passage B says it would invite juries to substitute their preferences for the law.
-- A: Both acknowledge the power.
+- A: Both passages acknowledge that juries have this power. They disagree about telling jurors.
 - B: Passage B doesn't dispute the historical examples.
 - D: Passage B concedes the law has faults.
 - E: Both treat acquittals as final.
@@ -62,9 +62,9 @@ D) What jurors should be told about their power
 E) Juries' refusals to convict under laws regarded as unjust
 * A
 > Passage A's examples all show the power used well; only Passage B cites the Southern acquittals.
-- B: Both mention it.
-- C: Both mention it.
-- D: Both discuss it.
+- B: Both passages mention that acquittals are final.
+- C: Both mention the conscience of the community. Passage B notes the Southern jurors believed it too.
+- D: Both discuss what jurors should be told. Passage A wants them told; Passage B opposes it.
 - E: Passage A gives examples; Passage B refers to them.
 
 === rc05-5 | RI | 3
@@ -77,7 +77,7 @@ E) Changing an unjust law through legislation is preferable to relying on juries
 * E
 > The final sentence says unjust laws should be changed by legislatures, not left to juries.
 - A: Passage B approves of prosecutors who decline cases under unjust laws.
-- B: Not stated.
+- B: Passage B never calls for removing jurors. It argues against instructing them that they may disregard the law.
 - C: Passage B accepts them and adds counterexamples.
 - D: Passage B criticizes the lack of explanation but proposes no such requirement.
 
@@ -90,10 +90,10 @@ D) concerned that they encourage too many acquittals
 E) uncertain whether they are lawful
 * B
 > Passage A calls the instructions "at best, misleading," because no one can compel a juror's verdict.
-- A: The author criticizes them.
+- A: The author criticizes the instructions as misleading, so the attitude isn't approving.
 - C: The author takes a clear position.
 - D: The author thinks they discourage acquittals.
-- E: Legality isn't questioned.
+- E: The author doesn't question whether they're lawful, only whether they're honest.
 
 === rc05-7 | RX | 4
 ? Which one of the following most accurately describes the relationship between the two passages?

@@ -10,8 +10,8 @@ E) The buses on Route 9 are charged overnight at the Fenwick depot.
 > Route 9 → electric → charged at Fenwick.
 - A: Only Route 9 is said to be electric.
 - B: Other electric buses are charged there too.
-- C: Not stated.
-- D: Reverses the chain.
+- C: The statements don't count buses on any route, so no route comparison follows.
+- D: This reverses the chain. Fenwick charges every electric bus, which could include buses from other routes.
 
 === mbt-024 | MBT | 3 | CON
 No one can join the climbing team without passing the safety test. Some people who passed the safety test have never climbed outdoors.
@@ -23,10 +23,10 @@ D) Everyone on the climbing team has passed the safety test.
 E) Most people who passed the test climb outdoors.
 * D
 > "No one can join without passing" means team → passed.
-- A: Reverses the rule.
+- A: This reverses the rule. Passing is required to join, but passing doesn't mean someone joined.
 - B: The non-outdoor passers may not be on the team.
-- C: Not supported.
-- E: Not supported.
+- C: Nothing supports this. Team members passed the test, and some passers have climbed outdoors as far as we know.
+- E: The statements say only that some passers haven't climbed outdoors. They give no proportions.
 
 === mbt-025 | MBT | 4 | NUM
 In a class of 30 students, every student takes Spanish, French, or both. Exactly 18 take Spanish and exactly 15 take French.
@@ -39,9 +39,9 @@ E) Most students take both languages.
 * D
 > 18 + 15 = 33 enrollments among 30 students, so 3 are counted twice.
 - A: Only French is 12; only Spanish is 15. False.
-- B: Exactly 18 take Spanish.
+- B: The stimulus says exactly 18 take Spanish, so "at least 20" is false.
 - C: Ruled out by the first sentence.
-- E: Only 3 do.
+- E: Only 3 of 30 take both, nowhere near most.
 
 === mbt-026 | MBT | 3
 At Grayson Tech, every engineer who joined before 2020 received stock options. Lena is an engineer at Grayson Tech who did not receive stock options.
@@ -53,9 +53,9 @@ D) Lena joined before 2020.
 E) Engineers who joined after 2020 received no stock options.
 * A
 > By contrapositive: no options → didn't join before 2020.
-- B: Not stated.
-- C: Not stated.
-- D: Contradicts the premises.
+- B: Her seniority isn't mentioned. All we can infer is when she joined.
+- C: No proportions are given. We only know about engineers who joined before 2020.
+- D: This contradicts the facts: anyone who joined before 2020 got options, and Lena didn't.
 - E: Not stated; later joiners might get options too.
 
 === mbt-027 | MBT | 4 | CON
@@ -68,10 +68,10 @@ D) Recipes without saffron can be finished in under an hour.
 E) The paella recipe is the only recipe in the cookbook that uses saffron.
 * C
 > Paella uses saffron, so it's advanced, so it can't be finished in under an hour.
-- A: Reverses the first rule.
-- B: It could take longer.
-- D: Not stated.
-- E: Not stated.
+- A: This reverses the first rule. Saffron recipes are advanced, but advanced recipes could use other ingredients.
+- B: "Not under an hour" means an hour or more, not exactly an hour.
+- D: The rules say nothing about recipes without saffron. Some of them could also be advanced and slow.
+- E: Nothing says paella is the only saffron recipe.
 
 === mbt-028 | MBT | 3 | NUM
 Last year the Orchard Theater sold more tickets than the Bay Theater. This year the Orchard sold 10 percent fewer tickets than last year, while the Bay sold 10 percent more than last year.
@@ -85,7 +85,7 @@ E) Total ticket sales at the two theaters rose.
 > A 10 percent drop is fewer tickets.
 - A: Depends on the starting gap.
 - C: Possible only for a specific gap; not required.
-- D: Prices aren't given.
+- D: Prices are never given, so nothing about them must be true.
 - E: The Orchard's loss is larger in number than the Bay's gain, so total sales fell.
 
 === mbt-029 | MBT | 4
@@ -98,10 +98,10 @@ D) No witness standing nearby saw the car.
 E) The witnesses agreed on the car's speed.
 * C
 > The across-the-street witnesses saw it, and everyone who saw it said blue.
-- A: Witnesses can be wrong.
-- B: Only some were.
-- D: Not stated.
-- E: Speed isn't mentioned.
+- A: The witnesses agree, but they could all be mistaken. Their saying it doesn't make it certain.
+- B: Only "some" witnesses were across the street, not all.
+- D: Nothing is said about witnesses standing nearby, so this can't be required.
+- E: Speed is never mentioned. The witnesses agreed only on the car's color.
 
 === mbt-030 | MBT | 3 | CON
 If the bridge is closed, traffic on Elm Street will be heavy. Traffic on Elm Street was light all day Tuesday.
@@ -113,10 +113,10 @@ D) Elm Street was closed Tuesday.
 E) The bridge was closed Monday.
 * A
 > Contrapositive: light traffic → bridge not closed.
-- B: Only Tuesday is known.
-- C: Not stated.
-- D: Not stated.
-- E: Not stated.
+- B: We only know about Tuesday. The bridge could close on other days.
+- C: Only Tuesday's traffic is described. Nothing says what's typical.
+- D: Elm Street had light traffic, which means it was open. Nothing says it closed.
+- E: Monday is never mentioned. The statements only tell us about Tuesday.
 
 === mbt-031 | MBT | 5 | NUM
 A jar contains only red, blue, and green marbles. There are more red marbles than blue ones and more blue marbles than green ones. There are 12 marbles in all.
@@ -145,8 +145,8 @@ E) The café is busiest on weekends.
 > The café needs the museum open, and the museum is closed Mondays.
 - A: The café might also close on other days.
 - C: Only the café is said to close early.
-- D: Not stated.
-- E: Not stated.
+- D: Nothing says it's the only restaurant. The statements just describe the café's hours.
+- E: Nothing is said about when the café is busy.
 
 === mbt-033 | MBT | 4 | CON
 Some of the senators who voted for the bill are members of the reform caucus. Every member of the reform caucus pledged to oppose any bill that raises taxes.
@@ -160,8 +160,8 @@ E) No member of the reform caucus voted for the bill.
 > Some voters are caucus members, and all caucus members made the pledge.
 - A: Members may have broken their pledge.
 - B: Only some voters were members.
-- C: Some voted for it.
-- E: Contradicts the first statement.
+- C: Some caucus members voted for the bill, so the caucus didn't vote against it as a group.
+- E: This contradicts the first statement, which says some voters for the bill are caucus members.
 
 === mbt-034 | MBT | 3 | NUM
 Last week Mira went to work on exactly five days: she drove on three of them and took the train on the other two. Getting to work takes her 25 minutes by car and 40 minutes by train.
@@ -173,8 +173,8 @@ D) Mira spent more than three hours getting to work last week.
 E) Mira spent more time getting to work by train than by car last week.
 * E
 > Train: 2 × 40 = 80 minutes. Car: 3 × 25 = 75 minutes.
-- A: Not stated.
-- B: Not stated.
+- A: Driving more often doesn't show she prefers it. Her reasons aren't given.
+- B: Costs are never mentioned, only travel times.
 - C: Only last week is described.
 - D: 155 minutes is under three hours.
 
@@ -188,7 +188,7 @@ D) Some committee members did not read Dana's application.
 E) Dana's application was late.
 * A
 > If Lowe were a member and Dana's was an application, he'd have read it.
-- B: Not supported.
-- C: Not supported.
+- B: Nothing suggests laziness. The facts point to Lowe not being on the committee or Dana's application not being one the committee got.
+- C: The statements say nothing about who was hired.
 - D: Contradicts the first statement if it was an application.
-- E: One possibility, not required.
+- E: Lateness is one possible explanation, not something the facts require.

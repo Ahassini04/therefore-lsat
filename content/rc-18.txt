@@ -20,10 +20,10 @@ D) Passage A defends plea bargaining as beneficial and necessary, while Passage 
 E) Both passages argue that trials should be shorter.
 * D
 > A defends; B criticizes a feature and proposes limits.
-- A: Reversed.
-- B: Neither does.
-- C: B isn't historical.
-- E: Not discussed.
+- A: This reverses the passages. Passage A defends plea bargaining and Passage B criticizes it.
+- B: Neither calls for abolition. Passage B proposes limits so bargaining can continue.
+- C: Passage B isn't historical background. It argues against Passage A's view of free choice.
+- E: Trial length isn't discussed in either passage.
 
 === rc18-2 | RD | 2
 ? According to Passage A, plea bargaining benefits victims by
@@ -35,9 +35,9 @@ E) speeding up appeals
 * A
 > Passage A says a bargain spares victims the ordeal of testifying.
 - B: The opposite tends to be true.
-- C: Not stated.
-- D: Not stated.
-- E: Not stated.
+- C: Passage A never says victims get a say in sentencing.
+- D: Financial compensation for victims is never mentioned.
+- E: Appeals are never mentioned in Passage A.
 
 === rc18-3 | RI | 4
 ? The author of Passage B would most likely respond to Passage A's claim that a bargain lets the defendant "trade that uncertainty for a known, and usually lesser, outcome" by arguing that
@@ -48,9 +48,9 @@ D) victims want trials
 E) courts are not crowded
 * C
 > Passage B's central objection.
-- A: Not claimed.
-- B: Not claimed.
-- D: Not discussed.
+- A: Passage B never claims trials are certain. Its objection is the size of the threatened sentence.
+- B: Passage B never says defendants always prefer trials. It describes pressure to plead.
+- D: What victims want isn't discussed in Passage B.
 - E: Passage B accepts that courts are crowded.
 
 === rc18-4 | RX | 4
@@ -62,10 +62,10 @@ D) most defendants are innocent
 E) trials are always fairer than pleas
 * B
 > A says so; B says reforms would "let bargaining continue to relieve crowded courts."
-- A: Neither says so.
-- C: B opposes this.
-- D: Neither says so.
-- E: Neither says so.
+- A: Neither author calls for abolition. Passage A defends bargaining, and Passage B wants it reformed.
+- C: Passage B wants limits on prosecutors' control over the gap, so it opposes unlimited discretion.
+- D: Neither says most defendants are innocent. Passage B is concerned with the innocent few who plead.
+- E: Neither says trials are always fairer. Passage A even warns about harsh trial sentences.
 
 === rc18-5 | RF | 4
 ? The author of Passage B mentions studies of wrongful convictions primarily in order to
@@ -76,10 +76,10 @@ D) show that the problem B describes actually occurs
 E) support Passage A's view
 * D
 > Evidence that innocent people do plead guilty.
-- A: The studies concern pleas.
-- B: Not stated.
-- C: Not stated.
-- E: The opposite.
+- A: The studies concern innocent people who pleaded guilty, not unreliable trials.
+- B: Lost evidence isn't mentioned. The studies concern convictions later overturned by evidence.
+- C: Defense lawyers are never mentioned.
+- E: The studies support Passage B's concern about coercion, which challenges Passage A.
 
 === rc18-6 | RS | 5
 ? Which one of the following, if true, would most weaken the argument in Passage B?
@@ -91,9 +91,9 @@ E) In jurisdictions that sharply limited the gap between plea offers and trial s
 * E
 > If narrowing the gap doesn't help, B's diagnosis and remedy look wrong.
 - A: Compatible with B's concern about the innocent.
-- B: B accepts this.
-- C: Irrelevant.
-- D: Irrelevant to coercion.
+- B: Passage B accepts that courts are crowded, so this doesn't weaken its argument.
+- C: Prosecutors' training doesn't bear on whether the sentence gap pressures defendants.
+- D: Victims' preferences don't bear on whether defendants are coerced.
 
 === rc18-7 | RA | 3
 ? The author of Passage A would most likely describe the alternative to plea bargaining as
@@ -104,7 +104,7 @@ D) cheaper
 E) preferred by prosecutors
 * A
 > Passage A's own words.
-- B: A explicitly denies this.
-- C: Not stated.
+- B: Passage A explicitly denies the alternative would be careful trials for all.
+- C: Passage A never says the alternative would be more just for victims. It says bargains spare victims.
 - D: A implies it would be costlier.
-- E: Not stated.
+- E: Prosecutors' preferences aren't discussed in Passage A.

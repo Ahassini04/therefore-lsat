@@ -69,7 +69,7 @@ E) The pool has lifeguards on duty whenever it is open.
 * C
 > The pool can only draw away swimmers. If most river drownings involve boaters and anglers, it can't do much about them.
 - A: Popularity makes the result more puzzling.
-- B: Cost doesn't affect drownings.
+- B: Going over budget says nothing about who swims where or why people still drown in the river.
 - D: Seasonal depth doesn't explain why the pool didn't help.
 - E: Lifeguards at the pool don't explain the river.
 
@@ -84,8 +84,8 @@ E) Last year Corbett laid off many of its lowest-paid employees.
 * E
 > Removing the lowest salaries raises the average even if no one's pay goes up much.
 - A: Profits don't explain the average.
-- B: Other companies are irrelevant.
-- C: Bonuses aren't salary.
+- B: What other companies paid can't explain how Corbett's own average rose while its continuing employees got small raises or none.
+- C: Bonuses are paid on top of salary, so they can't raise the average salary itself.
 - D: New low salaries would pull the average down.
 
 === px-007 | PX | 3 | CAU
@@ -189,7 +189,7 @@ E) The mall has more stores than any other mall in the area.
 * D
 > Moviegoers parking for hours can take up more spaces than the new lot added.
 - A: True before and after, so it doesn't explain the change.
-- B: Free parking didn't change.
+- B: Free parking might attract drivers, but it was presumably free before too, so it doesn't explain why parking got harder after 500 spaces were added.
 - C: Bus riders don't take spaces.
 - E: The number of stores didn't change.
 

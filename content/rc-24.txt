@@ -17,9 +17,9 @@ E) Dominant languages should be banned.
 * C
 > The passage traces the shift and its results.
 - A: The passage says documentation did little alone.
-- B: Successes are described.
-- D: Elders are central.
-- E: Not suggested.
+- B: The passage describes immersion programs producing new young speakers, so revival isn't impossible.
+- D: Elders are central to the programs, caring for children in language nests.
+- E: Banning dominant languages is never suggested.
 
 === rc24-2 | RD | 2
 ? According to the passage, a language is generally considered endangered when
@@ -30,10 +30,10 @@ D) it has no written form
 E) its speakers stop passing it on to children
 * E
 > Stated in the first paragraph.
-- A: Number isn't the test.
-- B: Not the test.
-- C: Not the test.
-- D: Not the test.
+- A: The passage says the number of speakers isn't the test. A large but aging group can be more endangered.
+- B: Lacking a dictionary isn't the test. Transmission to children is.
+- C: Being taught in schools isn't the test. Transmission to children is.
+- D: Having a written form isn't the test. Transmission to children is.
 
 === rc24-3 | RF | 3
 ? The author's statement that "A dictionary on a library shelf does not create new speakers" serves primarily to
@@ -45,9 +45,9 @@ E) describe how dictionaries are compiled
 * D
 > Documentation preserves but doesn't transmit.
 - A: The author grants it preserved knowledge.
-- B: Irrelevant.
-- C: Not praise.
-- E: Not described.
+- B: Libraries aren't the target. The line explains why documentation alone didn't create speakers.
+- C: The line doesn't praise early linguists. It points to the limits of their work.
+- E: The line doesn't describe how dictionaries are made.
 
 === rc24-4 | RI | 4
 ? Based on the passage, which one of the following would most likely be the greatest concern for a community starting an immersion school?
@@ -58,10 +58,10 @@ D) choosing a dominant language
 E) translating the national anthem
 * A
 > Named as an obstacle.
-- B: Not mentioned.
-- C: Documentation, not immersion.
-- D: Irrelevant.
-- E: Irrelevant.
+- B: Building a library is never mentioned as an obstacle.
+- C: Recording elders is documentation, the earlier approach, not an immersion school's main challenge.
+- D: Communities don't choose a dominant language. That language is what threatens theirs.
+- E: Translating an anthem is never mentioned.
 
 === rc24-5 | RN | 4
 ? The view of those linguists who reply that "every living language changes" is most analogous to which one of the following?
@@ -72,10 +72,10 @@ D) A teacher who grades strictly
 E) A historian who studies ancient texts
 * B
 > Imperfect life beats perfect decline.
-- A: The opposite view.
-- C: Preservation, not living use.
-- D: Unrelated.
-- E: Unrelated.
+- A: Insisting a recipe never change matches the critics who see change as failure, the opposite view.
+- C: Keeping artifacts behind glass is preservation without use, like documentation.
+- D: Strict grading has nothing to do with valuing a changing but living thing.
+- E: Studying ancient texts has nothing to do with preferring an imperfect living form.
 
 === rc24-6 | RS | 5
 ? Which one of the following, if true, would most strengthen the claim that immersion programs keep languages in use?
@@ -86,10 +86,10 @@ D) Dominant languages are spreading.
 E) Many graduates of early immersion programs now speak the language with their own children at home.
 * E
 > Shows transmission to the next generation, the test of a living language.
-- A: Irrelevant.
-- B: Doesn't bear on use.
-- C: Documentation.
-- D: Background.
+- A: Cost doesn't show whether the programs keep languages in use.
+- B: Some elders disliking immersion doesn't show whether it keeps the language in use.
+- C: Dictionaries are documentation, which the passage says didn't create speakers.
+- D: Dominant languages spreading is background. It doesn't show immersion works.
 
 === rc24-7 | RA | 3
 ? The author's attitude toward the young speakers' simplified form of the language is best described as
@@ -100,7 +100,7 @@ D) certainty that it is a failure
 E) indifference to the debate
 * A
 > The author reports both sides.
-- B: Not expressed.
-- C: Not expressed.
-- D: The author doesn't decide.
+- B: The author expresses no contempt. Both views are reported evenly.
+- C: The author doesn't endorse simplification. It presents the reply of some linguists.
+- D: The author doesn't call it a failure. That's one side of the debate.
 - E: The author presents the debate carefully.

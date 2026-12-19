@@ -251,7 +251,7 @@ E) Some neighboring districts that require uniforms also report little bullying.
 - A: Cost objections don't affect the cause of the drop.
 - C: A reversal of a rising trend makes the change more striking, if anything.
 - D: Color choices don't bear on the cause.
-- E: This supports the argument.
+- E: Low bullying in other districts with uniforms fits the idea that uniforms help, so it supports the argument.
 
 === wk-002 | WK | 3 | SAM
 Of the patients at Linden Clinic who took the herbal supplement Calmex for insomnia, 70 percent reported sleeping better within a month. So Calmex is an effective treatment for insomnia.
@@ -325,7 +325,7 @@ E) People who drink green tea daily are more likely than others to exercise regu
 > Exercise and diet could explain the lower rate of heart disease, making green tea a bystander rather than a cause.
 - A: Caffeine content doesn't bear on the argument.
 - B: The claim is about likelihood; exceptions don't undermine it.
-- C: Popularity is irrelevant.
+- C: Where green tea is popular says nothing about whether drinking it is what protects the heart.
 - D: Where black tea comes from tells us nothing about green tea's effect.
 
 === wk-007 | WK | 3 | CAU
@@ -399,9 +399,9 @@ E) The new trash cans will be the same design as the old ones.
 * A
 > Overflowing cans spill and discourage use, so more cans without more emptying could leave as much litter as before.
 - B: Popularity explains why there's litter, not whether the plan will work.
-- C: This supports the plan.
-- D: This supports the plan.
-- E: The design doesn't matter.
+- C: This supports the plan: if visitors use nearby cans, more cans should mean less litter.
+- D: Success elsewhere supports the plan instead of casting doubt on it.
+- E: The plan relies on how many cans there are, not their design, so keeping the old design doesn't hurt it.
 
 === wk-012 | WK | 4 | TERM
 Columnist: The national literacy rate rose from 88 percent to 95 percent over the past twenty years. So people in this country read more books today than they did twenty years ago.

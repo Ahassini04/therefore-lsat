@@ -54,7 +54,7 @@ E) Several neighboring towns are considering similar reminders.
 * B
 > A reminder fixes forgetting. If forgetting is the main cause, the plan targets the real problem.
 - A: Cost doesn't show the plan works.
-- C: This weakens slightly.
+- C: Residents without phones can't get texts, so this suggests the plan will miss some households. It weakens the prediction slightly rather than supporting it.
 - D: The people who miss pickups wouldn't get the texts, so this weakens.
 - E: Other towns' plans aren't evidence of success.
 
@@ -100,8 +100,8 @@ E) Some diners ignore calorie counts.
 > The argument assumes that a lighter restaurant meal means fewer calories overall. C closes that gap.
 - A: This suggests a requirement adds little.
 - B: A cost weakens the case.
-- D: Enjoyment doesn't matter.
-- E: This weakens slightly.
+- D: How much diners enjoy eating out doesn't bear on whether calorie counts lead to healthier eating.
+- E: If some diners ignore the counts, the requirement helps fewer people, which weakens the argument slightly.
 
 === st-024 | ST | 4
 Editorial: The state's new reading program should be continued. In the two years since it began, the percentage of third graders reading at grade level has risen from 54 to 63 percent.
@@ -113,7 +113,7 @@ D) In neighboring states with similar students and no such program, the percenta
 E) Reading scores also rose among fifth graders, who were not in the program.
 * D
 > A comparison group without the program shows no change. That points to the program as the cause of the rise.
-- A: Cost weakens the case.
+- A: A higher cost is a reason against continuing the program. It says nothing about whether the program raised scores.
 - B: An easier test explains the rise away.
 - C: Opinions aren't evidence of results.
 - E: A rise without the program suggests something else is going on.
@@ -146,7 +146,7 @@ E) The new windows will be installed during summer vacation.
 - A: A side benefit, not a cost problem.
 - C: Higher prices make savings larger, so this strengthens.
 - D: Other districts' choices don't show results.
-- E: Timing doesn't affect savings.
+- E: When the windows go in doesn't change how much heat they save afterward, so the payback estimate is untouched.
 
 === wk-022 | WK | 4 | SAM
 Survey results show that 80 percent of people who own electric cars are very satisfied with them. So most drivers who switch to electric cars in the coming years will also be very satisfied with them.
@@ -160,7 +160,7 @@ E) The survey was conducted by an independent research firm.
 > Early buyers are a self-selected group whose needs fit electric cars. Later switchers may not be like them.
 - A: Price was already accepted by the satisfied owners.
 - B: Satisfaction with other cars is irrelevant.
-- C: This strengthens slightly.
+- C: Lower maintenance is a reason future owners might be satisfied too, so it slightly strengthens the argument.
 - E: This supports the survey's reliability.
 
 === wk-023 | WK | 3 | CAU
@@ -173,7 +173,7 @@ D) Some of the additional nurses previously worked day shifts.
 E) Night nurses check on patients more often than day nurses do.
 * A
 > A second change at the same time could explain the drop just as well.
-- B: Pay is irrelevant.
+- B: What the nurses are paid has no bearing on whether they're the reason falls dropped.
 - C: General frequency doesn't bear on the cause.
 - D: Their past shifts don't matter.
 - E: This supports the nurses' role.
@@ -190,8 +190,8 @@ E) Employment at the city's retail stores fell over the same period.
 > Growth of 4 percent looks good until you see that similar cities grew 11 percent. The raise may have cost jobs that would otherwise have been created.
 - A: This suggests the raise had little effect, which fits the conclusion.
 - B: Higher prices don't show lost jobs.
-- D: Opposition isn't evidence.
-- E: Retail isn't restaurants.
+- D: Owners opposing the raise doesn't show it cost jobs. Opposition isn't evidence of an effect.
+- E: Retail is a different industry. The argument is only about restaurant jobs, so retail losses don't touch it.
 
 === wk-025 | WK | 3 | SRC
 Advertisement: Nine out of ten dentists surveyed recommend Gleam toothpaste. So Gleam is the best toothpaste for your teeth.
@@ -205,7 +205,7 @@ E) The dentists were asked only whether they would recommend Gleam, not whether 
 > Dentists who would recommend almost any toothpaste aren't saying Gleam is best.
 - A: Price doesn't bear on quality.
 - B: A few contrary dentists hardly matter.
-- C: Age is irrelevant.
+- C: How long Gleam has been sold says nothing about whether it's better than other toothpastes.
 - D: A wide sample strengthens the survey.
 
 === wk-026 | WK | 4 | NUM
@@ -219,8 +219,8 @@ E) Few residents check forecasts before leaving home.
 * B
 > A model that always says "rain" will catch every rainy day but be wrong on dry ones. Catching rain isn't the same as being trustworthy when it predicts rain.
 - A: The number of rainy days doesn't affect the model's accuracy.
-- C: Reputation doesn't measure performance.
-- D: This strengthens.
+- C: Who built the model doesn't show how it performed. The question is whether its rain forecasts can be trusted.
+- D: Beating other models makes this one look better, so this strengthens the argument rather than weakening it.
 - E: Whether residents look is irrelevant to reliability.
 
 === wk-027 | WK | 4 | ANA
@@ -249,7 +249,7 @@ E) Were the cameras installed by a private company?
 * A
 > If accidents fell just as much at intersections without cameras, something else explains the drop. If they didn't, the cameras look responsible.
 - B: Cost doesn't bear on effect.
-- C: Drivers' feelings are irrelevant.
+- C: Drivers' feelings about tickets don't tell us whether the cameras caused the drop in accidents.
 - D: Other cities don't settle this case.
 - E: Who installed them doesn't matter.
 
@@ -264,7 +264,7 @@ E) Whether the machines would be placed near the entrance
 * C
 > Machines that nobody uses won't shorten lines. Willingness to use them decides the plan.
 - A: History doesn't affect whether the plan works.
-- B: Competitors are irrelevant.
+- B: What competitors do doesn't affect whether this store's lines would get shorter.
 - D: Other complaints don't bear on lines.
 - E: Placement is a minor detail.
 
@@ -294,9 +294,9 @@ E) When the town last held an election
 * B
 > If sales fell equally where parking stayed free, something besides the fees, such as a downturn, is at work.
 - A: The amount alone doesn't settle the cause.
-- C: Voting margins are irrelevant.
-- D: Store size is irrelevant.
-- E: Elections are irrelevant.
+- C: How the fees were approved has no bearing on whether they drove shoppers away.
+- D: Store size doesn't help tell whether the fees, or something else, caused the drop in sales.
+- E: Election timing has nothing to do with whether the parking fees cut sales.
 
 === ev-011 | EV | 4 | CAU
 Nutrition researcher: In a ten-year study, people who regularly took vitamin D supplements suffered fewer bone fractures than people who did not. So vitamin D supplements reduce the risk of fractures.
@@ -310,8 +310,8 @@ E) How long does a typical fracture take to heal?
 > Supplement users may differ in other healthy habits. If they do, those habits could explain the fewer fractures.
 - A: Food sources don't bear on the comparison.
 - B: Geographic range doesn't settle causation.
-- C: Price is irrelevant.
-- E: Healing time is irrelevant.
+- C: What supplements cost doesn't help decide whether they actually reduced fractures.
+- E: Healing time is irrelevant. The argument is about how many fractures happen, not how they heal.
 
 === mbt-015 | MBT | 3 | CON
 Every member of the debate team is on the honor roll. No one on the honor roll has failed a course this year. Some members of the chess club have failed a course this year.
@@ -324,7 +324,7 @@ E) No one who has failed a course is in the chess club.
 * C
 > The chess members who failed a course aren't on the honor roll, so they aren't on the debate team.
 - A: Only some chess members failed. Others could be on the honor roll.
-- B: Nothing establishes any overlap.
+- B: Nothing says any chess club member is on the debate team. The two groups might not overlap at all.
 - D: This reverses the first statement.
 - E: This contradicts the last statement.
 
@@ -353,7 +353,7 @@ D) The museum is closed during the week.
 E) Every item in the vault is displayed on weekends.
 * A
 > Weekend-only items stay in the vault during the week, and only the head curator opens the vault.
-- B: Not stated.
+- B: Nothing says who picks the weekend items. The statements cover only when the coins are shown and who opens the vault.
 - C: Other weekend-only items could be there too.
 - D: Only the coins' schedule is given.
 - E: This reverses the second statement.
@@ -384,9 +384,9 @@ E) Most people who rent kayaks watch the video more than once.
 * B
 > Renting requires the video, and the video is shown only at the boathouse. So renters must have been to the boathouse.
 - A: Someone could watch earlier and rent later somewhere else.
-- C: This reverses the requirement.
+- C: This reverses the rule. Renting requires the video, but watching the video doesn't require renting.
 - D: The rental location isn't stated.
-- E: Not supported.
+- E: Nothing says anyone watches it more than once. Once is all the rule requires.
 
 === mbt-020 | MBT | 5 | NUM
 In the city council election, each voter could vote for at most one candidate, and only three candidates ran. Alvarez received more votes than Brandt, and Brandt received more votes than Chen. Chen received 30 percent of the votes cast.
@@ -415,7 +415,7 @@ E) Reyes & Holt has appraised most of the paintings in the Ellery collection.
 > Most of the collection was bought at auction by the family, and all of those were appraised by Reyes & Holt.
 - A: The firm may appraise other paintings too.
 - B: The rest may have been appraised by someone else.
-- C: Sales aren't mentioned.
+- C: Sales are never mentioned. The family could have sold paintings without affecting anything stated.
 - D: This reverses the second statement.
 
 === mbt-022 | MBT | 3 | CON
@@ -428,10 +428,10 @@ D) Every editor approved the harbor bridge story.
 E) Stories that do not run on the front page are approved by only one editor.
 * B
 > It ran on the front page, so editors approved it. Editors approve only confirmed stories.
-- A: Approving isn't writing.
-- C: This reverses the rules.
+- A: Approving a story isn't writing it. The rules say who must approve front-page stories, not who wrote them.
+- C: This reverses the rules. Confirmation is required for approval, but it doesn't guarantee a front-page spot.
 - D: Two editors is the minimum, not all of them.
-- E: Not supported.
+- E: The rules cover only front-page stories. Other stories could have any number of approvals.
 
 === mss-013 | MSS | 3
 In a study of 2,000 hikers, those who carried a paper map as well as a phone were far less likely to need rescue than those who relied on a phone alone. Most rescues of phone-only hikers occurred in areas without cell service or after the hiker's phone battery had died.
@@ -443,10 +443,10 @@ D) Phones are less accurate than paper maps in areas with cell service.
 E) Most hikers carry a paper map.
 * A
 > Rescues clustered where phones stop working, so for some hikers a phone that couldn't guide them likely played a role.
-- B: Nothing addresses caution.
+- B: The study doesn't look at how carefully hikers behave. It only links rescues to dead phones and lost signal.
 - C: "Far less likely" isn't "never."
 - D: The problem was lost service, not accuracy.
-- E: The proportions aren't given.
+- E: The study doesn't say what share of hikers carry maps. It only compares the two groups' rescue rates.
 
 === mss-014 | MSS | 4 | NUM
 When the city cut bus fares in half on several routes, ridership on those routes rose 15 percent. A year later, the city doubled how often buses ran on the same routes without changing fares, and ridership rose 40 percent.
@@ -458,8 +458,8 @@ D) Within the ranges tried, how often buses ran mattered more to potential rider
 E) The fare cut had no effect on ridership.
 * D
 > The frequency change produced a much larger rise than the fare cut. That's the most direct reading.
-- A: Costs aren't given.
-- B: Satisfaction isn't measured.
+- A: Neither change's cost is given, so we can't say which one cost the city more.
+- B: Riders' feelings about the original fares were never measured. We only know how ridership changed.
 - C: A prediction beyond the data.
 - E: Ridership did rise 15 percent.
 
@@ -473,9 +473,9 @@ D) Local doctors underreport flu cases.
 E) Peaks in flu cases cause cold-remedy sales to rise.
 * B
 > A pattern that reliably comes first can work as an early warning.
-- A: Nothing supports prevention.
-- C: Far too strong.
-- D: Not addressed.
+- A: The records show timing, not prevention. Nothing suggests the remedies stop anyone from getting the flu.
+- C: "Never" is far too strong, and nothing in the records says anything about these buyers' doctor visits.
+- D: Nothing suggests doctors miss cases. The records only show sales peak first.
 - E: The timing runs the other way.
 
 === mss-016 | MSS | 4
@@ -489,9 +489,9 @@ E) Submitting a draft was not necessary for earning an A on the final paper.
 * E
 > Some students earned A's without drafts.
 - A: Drafts guaranteed an A or a B, not an A.
-- B: Numbers aren't given.
-- C: No averages are given.
-- D: Grade counts aren't given.
+- B: The professor gives no counts, so we can't tell whether most students submitted drafts.
+- C: No averages are given. Draft writers all got A's or B's, but non-drafters may have done just as well.
+- D: The professor never says how many A's and B's there were.
 
 === mbf-006 | MBF | 3 | CON
 Every flight that departs from Gate 9 is bound for a city in Canada. No flight bound for Canada departs after 10 p.m. Flight 214 departs at 11 p.m.
@@ -503,10 +503,10 @@ D) Some flights bound for Canada depart from gates other than Gate 9.
 E) Flight 214 departs from Gate 8.
 * C
 > Flight 214 leaves after 10 p.m., so it isn't bound for Canada and can't leave from Gate 9.
-- A: Possible.
+- A: This could be true. Flight 214 isn't bound for Canada, so a US destination fits the facts.
 - B: Possible, and in fact required if any Gate 9 flights exist.
 - D: Possible. The rule says Gate 9 flights go to Canada, not the reverse.
-- E: Possible.
+- E: This could be true. The facts only rule out Gate 9 for a flight leaving after 10 p.m.
 
 === mbf-007 | MBF | 4 | NUM
 The Westbrook library lent out more books in March than in February, and more in February than in January. It lent out 900 books in total over those three months.
@@ -534,8 +534,8 @@ E) No manager works remotely on Mondays.
 * D
 > The remote engineers skip the meeting, so they aren't managers. Not every engineer can be a manager.
 - A: Possible, since other engineers could be managers.
-- B: Possible.
-- C: Possible.
+- B: This could be true. Only some engineers work remotely; others could attend the meeting.
+- C: This could be true. Nothing says engineers are the only people who work remotely on Mondays.
 - E: Must be true, so certainly could be.
 
 === mbf-009 | MBF | 5

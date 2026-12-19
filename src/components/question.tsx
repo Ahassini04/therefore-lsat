@@ -59,7 +59,11 @@ export function Choices({ q, sel, out = [], reveal = false, noOut = false, onPic
                     Your answer
                   </span>
                 )}
-                {reveal && q.w[i] && <span className="why">{q.w[i]}</span>}
+                {reveal && q.w[i] && (
+                  <span className="why">
+                    <b>Why not:</b> {q.w[i]}
+                  </span>
+                )}
               </span>
             </button>
             {!reveal && !noOut && (
@@ -84,7 +88,14 @@ export function Explanation({ q, sel }: { q: Question; sel: number | null }) {
         <Icon name={ok ? 'check' : 'cross'} plain />
         {head}
       </div>
-      <p>{q.x}</p>
+      {!skipped && !ok && q.w[sel] && (
+        <p className="fbwhy">
+          <b>Why {LET[sel]} doesn’t work:</b> {q.w[sel]}
+        </p>
+      )}
+      <p className="fbwhy">
+        <b>Why {LET[q.a]} is right:</b> {q.x}
+      </p>
       <p className="tip">
         <b>{typeName(q.t)}.</b> {TYPES[q.t].tip}
       </p>

@@ -20,10 +20,10 @@ D) Passage A presents reasons in favor of reviving extinct species, and Passage 
 E) Both passages are neutral.
 * D
 > Passage A argues for revival; Passage B argues against it.
-- A: B opposes A.
-- B: A supports revival.
-- C: B isn't historical.
-- E: Both take positions.
+- A: Passage B argues against Passage A's position, so it doesn't provide evidence for it.
+- B: Passage A argues in favor of revival, so they don't both oppose it.
+- C: Passage B isn't a history. It argues against revival.
+- E: Both take positions: Passage A for revival, Passage B against.
 
 === rc22-2 | RD | 2
 ? According to Passage A, mammoths may have helped maintain open grasslands by
@@ -34,10 +34,10 @@ D) digging burrows
 E) migrating in winter
 * B
 > Passage A says mammoths trampled shrubs and grazed.
-- A: Not stated.
-- C: Not stated.
-- D: Not stated.
-- E: Not stated.
+- A: Eating roots is never mentioned.
+- C: Spreading seeds is never mentioned.
+- D: Digging burrows is never mentioned.
+- E: Winter migration is never mentioned. The passage credits trampling and grazing.
 
 === rc22-3 | RX | 4
 ? The author of Passage B would most likely respond to Passage A's claim that revival research would produce techniques useful for endangered species by arguing that
@@ -48,10 +48,10 @@ D) the money would do more for endangered species if spent directly on protectin
 E) the techniques are already available
 * D
 > Passage B's opportunity-cost argument.
-- A: Not claimed.
-- B: The opposite.
-- C: Not claimed.
-- E: Not claimed.
+- A: Passage B never says the techniques are impossible. Its objection is cost.
+- B: Passage B urges protecting endangered species, so it would never say they need no help.
+- C: Passage B never questions genetics itself, only how money is spent.
+- E: Passage B never says the techniques already exist.
 
 === rc22-4 | RI | 4
 ? Passage B suggests that an engineered mammoth-like animal would differ from the original mammoth partly because
@@ -62,10 +62,10 @@ D) it would eat different plants
 E) it would be immune to disease
 * C
 > "It lacks the learned behaviors that its ancestors passed down."
-- A: Not stated.
-- B: Not stated.
-- D: Not stated.
-- E: Not stated.
+- A: Size is never mentioned. Passage B points to lost behaviors, community and habitat.
+- B: Lifespan is never mentioned. Passage B points to lost behaviors, community and habitat.
+- D: Diet is never mentioned. Passage B points to lost behaviors, community and habitat.
+- E: Disease immunity is never mentioned.
 
 === rc22-5 | RX | 5
 ? Both authors would most likely agree that
@@ -76,10 +76,10 @@ D) extinction should be prevented when possible
 E) habitat protection is useless
 * D
 > A speaks of an obligation to restore what humans destroyed; B urges saving species still living.
-- A: A thinks it conceivable.
+- A: Passage A calls revival conceivable, so the authors don't agree it's impossible.
 - B: B denies this; A says "approximately."
-- C: B denies this.
-- E: B favors it.
+- C: Passage B stresses that money is scarce.
+- E: Passage B favors habitat protection, so neither would call it useless.
 
 === rc22-6 | RF | 4
 ? The author of Passage B states that "an approximation is no substitute for the species we still have the chance to save" primarily in order to
@@ -90,10 +90,10 @@ D) criticize habitat protection
 E) define the word "species"
 * A
 > It sums up the case against revival.
-- B: The opposite.
-- C: The opposite.
-- D: B favors habitat protection.
-- E: Not a definition.
+- B: The sentence argues against revival, so it doesn't praise genetic engineering.
+- C: The sentence stresses that revival yields only an approximation, the opposite of this.
+- D: Passage B favors habitat protection for species still living.
+- E: The sentence isn't defining "species." It sums up the case against revival.
 
 === rc22-7 | RS | 4
 ? Which one of the following, if true, would most weaken the argument in Passage B?
@@ -104,7 +104,7 @@ D) Habitat protection is expensive.
 E) Most of the money for revival research comes from private donors who would not otherwise have given to any conservation cause.
 * E
 > If the money wouldn't have gone to conservation anyway, B's diversion argument fails.
-- A: Irrelevant.
-- B: Irrelevant.
-- C: Supports doubts about revival.
-- D: Doesn't address diversion.
+- A: Mammoths' climate doesn't bear on whether revival diverts conservation money.
+- B: Public fascination doesn't show the money wouldn't otherwise go to conservation.
+- C: DNA degrading supports doubts about revival, which helps Passage B rather than weakening it.
+- D: Habitat protection's cost doesn't address whether revival draws money away from it.

@@ -8,10 +8,10 @@ D) Fluoride is cheap.
 E) Cavities are painful.
 * C
 > Two other changes could explain the drop.
-- A: Irrelevant.
-- B: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: Fluoride in toothpaste doesn't offer another explanation for the drop since the water change.
+- B: Dentists' support is opinion. It doesn't show something else caused the drop.
+- D: Fluoride's price has nothing to do with what caused the drop in cavities.
+- E: How painful cavities are doesn't bear on what caused the drop.
 
 === wk-029 | WK | 4 | SAM
 In a survey of readers of Outdoor Life Monthly, 85 percent said they hike at least once a month. So most adults in the country hike regularly.
@@ -23,9 +23,9 @@ D) Readers of outdoor magazines are much more likely to hike than adults in gene
 E) The survey was taken in summer.
 * D
 > The sample isn't representative.
-- A: Irrelevant.
+- A: The survey's length doesn't make its sample less representative of adults.
 - B: Popularity doesn't make readers typical.
-- C: Irrelevant.
+- C: Hiking being good exercise doesn't show how many adults actually hike.
 - E: Weakens slightly, but D is the core problem.
 
 === wk-030 | WK | 3 | PLAN
@@ -38,10 +38,10 @@ D) The city has a limited budget.
 E) The park is popular in summer.
 * C
 > If access isn't the problem, more cans won't help.
-- A: Irrelevant.
-- B: Irrelevant.
+- A: Who leaves the litter doesn't show whether more cans would help.
+- B: What the cans are made of doesn't bear on whether people will use them.
 - D: Budget doesn't bear on effectiveness.
-- E: Irrelevant.
+- E: The park's popularity doesn't show whether new cans would cut litter.
 
 === wk-031 | WK | 4 | CAU
 Hospital data show that patients treated by doctors with more than twenty years of experience have higher death rates than patients treated by less experienced doctors. So experienced doctors provide worse care.
@@ -54,9 +54,9 @@ E) The most serious and difficult cases are usually referred to the most experie
 * E
 > Sicker patients go to experienced doctors, which explains higher death rates.
 - A: Could support the argument (fatigue).
-- B: Supports it.
-- C: Irrelevant.
-- D: Irrelevant.
+- B: Newer training for younger doctors suggests they may give better care, which supports the argument.
+- C: Patients' preferences don't explain the difference in death rates.
+- D: An overall decline in deaths doesn't explain why experienced doctors' patients die more often.
 
 === wk-032 | WK | 3
 Economist: The national unemployment rate fell last year, so jobs became easier to find.
@@ -68,9 +68,9 @@ D) Unemployment was high the year before.
 E) Some industries cut jobs.
 * A
 > A falling rate can reflect people leaving the labor force, not finding jobs.
-- B: Neutral or supportive.
+- B: Rising wages fit a better job market, so this doesn't weaken the argument.
 - C: Doesn't show jobs were harder to find.
-- D: Irrelevant.
+- D: A high rate the year before doesn't explain why the rate fell, so it doesn't undercut the argument.
 - E: Normal; doesn't undermine the overall trend.
 
 === wk-033 | WK | 4 | ANA
@@ -86,7 +86,7 @@ E) Rivoli's ban took effect five years ago.
 - A: Country alone is no reason.
 - C: The outcome matters, not early opposition.
 - D: Size alone doesn't undermine it.
-- E: Irrelevant.
+- E: How long ago the ban began doesn't bear on whether our downtown is similar enough for it to work.
 
 === wk-034 | WK | 3 | CAU
 People who own dogs live longer, on average, than people who do not. So owning a dog increases lifespan.
@@ -98,10 +98,10 @@ D) Dogs are expensive.
 E) Some people are allergic to dogs.
 * C
 > Healthier people are more likely to own dogs: reverse causation or selection.
-- A: A mechanism; supports.
-- B: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: Daily walking is a way dog ownership might extend life, so this supports the argument.
+- B: Owning cats too doesn't offer another explanation for longer lives.
+- D: Dogs' cost doesn't explain why owners live longer.
+- E: Allergies don't explain the difference in lifespan.
 
 === wk-035 | WK | 4 | NUM
 Mayor: Crime in our city fell 10 percent last year, so our new policing strategy is working.
@@ -113,10 +113,10 @@ D) The city spent more on policing.
 E) Crime fell by about 10 percent in nearly every city in the country last year, including cities that made no changes to policing.
 * E
 > A nationwide drop suggests a general cause.
-- A: Neutral.
-- B: Irrelevant.
-- C: Doesn't address cause.
-- D: Neutral.
+- A: When the strategy started doesn't show whether it caused the drop.
+- B: Officers' approval doesn't show the strategy caused the drop.
+- C: Crime still being high doesn't show the strategy didn't cause the 10 percent drop.
+- D: More spending could support or undercut the strategy. It doesn't point to another cause.
 
 === wk-036 | WK | 3 | SRC
 A study funded by a dairy association found that drinking milk strengthens bones. So people should drink more milk.
@@ -128,9 +128,9 @@ D) Most people like milk.
 E) The dairy association funds many studies.
 * B
 > Independent evidence contradicts the study.
-- A: Supports.
-- C: Supports.
-- D: Irrelevant.
+- A: A careful study supports the finding rather than weakening it.
+- C: Calcium is a reason milk might help bones, so this supports the argument.
+- D: Liking milk doesn't bear on whether it strengthens bones.
 - E: Hints at bias but doesn't refute the finding.
 
 === wk-037 | WK | 4 | PLAN
@@ -143,10 +143,10 @@ D) Trains with more doors are lighter.
 E) Some trains are already crowded.
 * A
 > If the bottleneck is the platform, more doors won't help.
-- B: Cost isn't effectiveness.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- B: Cost doesn't show whether more doors would reduce delays.
+- C: Passengers liking the doors doesn't show they speed boarding.
+- D: Train weight has nothing to do with how fast passengers board.
+- E: Crowding on some trains doesn't show whether more doors help.
 
 === wk-038 | WK | 3
 Art historian: The portrait was painted by Van Rijn, since it uses the same rare blue pigment that Van Rijn used.
@@ -158,10 +158,10 @@ D) The rare blue pigment was also used by several of Van Rijn's students, who of
 E) Van Rijn was famous.
 * D
 > Others had the pigment too.
-- A: Irrelevant.
+- A: Van Rijn painting many portraits doesn't show someone else could have painted this one.
 - B: Neutral; many works are unsigned.
-- C: Irrelevant.
-- E: Irrelevant.
+- C: Cleaning doesn't change the pigment, so it doesn't undercut the argument.
+- E: Fame doesn't bear on whether others used the same pigment.
 
 === wk-039 | WK | 5 | CAU
 Researchers found that people who sleep fewer than six hours a night are more likely to be obese. They concluded that lack of sleep causes weight gain.
@@ -173,9 +173,9 @@ D) Some people who sleep a lot are obese.
 E) Obesity frequently causes sleep apnea, a condition that disrupts sleep and shortens the hours a person sleeps.
 * E
 > Reverse causation: obesity can cause short sleep.
-- A: Irrelevant.
-- B: Irrelevant.
-- C: Irrelevant.
+- A: Varying sleep needs don't explain the link between short sleep and obesity.
+- B: Obesity's growth doesn't show which way the causation runs.
+- C: Typical sleep hours don't explain why short sleepers are more often obese.
 - D: Exceptions don't undermine a trend.
 
 === wk-040 | WK | 3
@@ -188,9 +188,9 @@ D) Competitors changed their logos.
 E) Sales have risen for three years.
 * B
 > A price cut could explain the rise.
-- A: Irrelevant.
-- C: Neutral.
-- D: Irrelevant.
+- A: The logo's design cost doesn't offer another explanation for the rising sales.
+- C: Customers noticing the logo is consistent with the argument, so it doesn't weaken it.
+- D: Competitors changing logos doesn't explain this company's sales rise.
 - E: Weakens somewhat, but B is a clear rival cause.
 
 === wk-041 | WK | 4
@@ -203,10 +203,10 @@ D) Some beetles live for years.
 E) The beetle is small.
 * C
 > The survey didn't look where the beetle lives.
-- A: Irrelevant.
+- A: Beetles being common doesn't explain why the survey missed this one.
 - B: Weakens slightly, but C is specific.
-- D: Irrelevant.
-- E: Weakens slightly.
+- D: Beetle lifespans don't explain why the earlier survey found none.
+- E: Small size might make it easier to miss, but C shows the survey never looked where it lives.
 
 === wk-042 | WK | 3 | CAU
 Students who take Latin score higher on verbal tests. So studying Latin improves verbal skills.
@@ -218,10 +218,10 @@ D) Latin has many grammar rules.
 E) Some students dislike Latin.
 * C
 > Strong students choose Latin.
-- A: Irrelevant.
+- A: Difficulty doesn't explain why Latin students score higher.
 - B: Could weaken somewhat, but C directly shows prior scores.
-- D: A mechanism; supports.
-- E: Irrelevant.
+- D: Learning grammar rules is a way Latin might build verbal skills, so this supports the argument.
+- E: Some students disliking Latin doesn't explain the score gap.
 
 === wk-043 | WK | 4 | PLAN
 Farm co-op: To raise prices for our apples, we will market them as organic.
@@ -233,10 +233,10 @@ D) Customers in the co-op's market pay no more for organic apples than for regul
 E) Organic farming is hard.
 * D
 > No premium, no higher price.
-- A: Irrelevant.
-- B: Supports a little.
-- C: Irrelevant.
-- E: Cost isn't price.
+- A: Shipping distance has nothing to do with whether customers pay more for organic.
+- B: Some customers liking organic food slightly supports the plan.
+- C: Apples' general popularity doesn't show organic ones fetch a higher price.
+- E: How hard organic farming is affects cost, not the price customers will pay.
 
 === wk-044 | WK | 3 | SAM
 Teacher: My students enjoyed the new textbook, so it will be popular with students nationwide.
@@ -249,9 +249,9 @@ E) Some students prefer older books.
 * C
 > A specialized school's students aren't typical of students nationwide.
 - A: Suggests bias but doesn't directly undercut the students' enjoyment.
-- B: Irrelevant.
-- D: Irrelevant.
-- E: Weak.
+- B: Length doesn't bear on whether the teacher's students are typical.
+- D: Publication date doesn't affect whether one class predicts national popularity.
+- E: Some students preferring older books is too weak to undercut the prediction.
 
 === wk-045 | WK | 4 | CAU
 Since the town introduced curbside composting, the amount of trash sent to the landfill has fallen by 30 percent. So composting has reduced landfill waste.
@@ -263,10 +263,10 @@ D) Food waste is heavy.
 E) At the same time composting began, the town started sending most of its trash to an incinerator instead of the landfill.
 * E
 > Trash was diverted elsewhere for a different reason.
-- A: Neutral.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: A mechanism; supports.
+- A: Composting's popularity is consistent with the argument and offers no rival explanation.
+- B: A full landfill doesn't explain why less trash is going there.
+- C: Free bins would encourage composting, which fits the argument rather than weakening it.
+- D: Heavy food waste means composting could cut a lot of landfill weight, which supports the argument.
 
 === wk-046 | WK | 3
 Analyst: Gas prices will fall next month, since the price of crude oil dropped sharply this month.
@@ -278,10 +278,10 @@ D) Gas taxes are stable.
 E) Some countries produce crude oil.
 * A
 > Stations may keep prices high to recoup costs.
-- B: Too vague.
-- C: Irrelevant.
-- D: Supports.
-- E: Irrelevant.
+- B: Crude prices changing often is too vague to show gas prices won't fall.
+- C: How often drivers fill up doesn't affect whether gas prices will fall.
+- D: Stable taxes remove one reason prices might stay high, which slightly supports the argument.
+- E: Which countries produce crude doesn't bear on next month's gas prices.
 
 === wk-047 | WK | 4 | ANA
 Columnist: Allowing employees to choose their own hours worked well at the software company Brightline, which saw productivity rise. Factories should adopt the same policy.
@@ -293,10 +293,10 @@ D) Factory production requires many workers to be present at the same time to op
 E) Brightline has many employees.
 * D
 > The key difference: factories need workers to coordinate.
-- A: Irrelevant.
-- B: Neutral without results.
-- C: Supports.
-- E: Irrelevant.
+- A: Brightline's profits don't show factories are similar enough for the policy to work.
+- B: Without results, factories adopting the policy tells us nothing about whether it works there.
+- C: Factory workers liking flexible hours slightly supports adopting the policy.
+- E: Brightline's size doesn't point to a relevant difference from factories.
 
 === wk-048 | WK | 3 | VAL
 Columnist: Banning smartphones in schools is unfair because students need phones to contact parents in emergencies.
@@ -308,10 +308,10 @@ D) Parents support the ban.
 E) Phones are expensive.
 * C
 > The emergency concern is already met.
-- A: Irrelevant.
+- A: Many students having phones doesn't address the emergency-contact reason.
 - B: Supports the ban but doesn't address the argument's premise.
-- D: Opinion.
-- E: Irrelevant.
+- D: Parents' opinion doesn't show the ban is fair. It doesn't answer the emergency concern.
+- E: Phone cost has nothing to do with whether the ban is fair.
 
 === wk-049 | WK | 4 | NUM
 Report: Online sales at Harmon's rose by 50 percent last year, while sales in its stores rose by only 5 percent. So most of Harmon's revenue now comes from online sales.
@@ -323,10 +323,10 @@ D) Store sales rose because of a holiday.
 E) Online shopping is growing.
 * B
 > Fast growth from a small base can still leave online sales small.
-- A: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: Online customers' age doesn't bear on what share of revenue comes online.
+- C: New stores would raise store sales, but this doesn't show online sales are a small share.
+- D: Why store sales rose doesn't tell us the size of each share.
+- E: Online shopping's general growth doesn't show what share of Harmon's revenue is online.
 
 === wk-050 | WK | 3 | CAU
 A city planner argues that the new streetlights reduced crime, since crime on lit streets fell after they were installed.
@@ -338,10 +338,10 @@ D) The lights use LED bulbs.
 E) Some crimes occur indoors.
 * C
 > The same drop without lights means the lights weren't the cause.
-- A: Irrelevant.
-- B: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: The lights' cost doesn't bear on whether they reduced crime.
+- B: Residents liking the lights doesn't show they reduced crime.
+- D: Bulb type doesn't affect whether the lights caused the drop.
+- E: Indoor crime has nothing to do with whether streetlights cut street crime.
 
 === wk-051 | WK | 4
 Zoologist: The decline of the river's frogs is due to a fungus, since most dead frogs found carried the fungus.
@@ -353,10 +353,10 @@ D) The fungus is hard to detect.
 E) Some frogs survived.
 * B
 > If healthy frogs carry it equally, the fungus doesn't explain the deaths.
-- A: Irrelevant.
+- A: The fungus being found worldwide doesn't show it isn't killing these frogs.
 - C: Offers an alternative but is general.
-- D: Irrelevant.
-- E: Irrelevant.
+- D: Being hard to detect doesn't show the fungus isn't the cause.
+- E: Some frogs surviving is consistent with a fungus that kills many.
 
 === wk-052 | WK | 3 | PLAN
 To cut paper costs, the office will require double-sided printing.
@@ -370,8 +370,8 @@ E) Other offices print double-sided.
 > Single pages can't use the second side.
 - A: Dislike doesn't stop the plan.
 - B: Doesn't bear on reducing costs.
-- D: Supports.
-- E: Irrelevant.
+- D: Printers handling both sides makes the plan workable, which supports it.
+- E: Other offices doing it doesn't show whether it saves paper here.
 
 === ev-012 | EV | 3 | PLAN
 To reduce wait times, a clinic plans to hire two more nurses.
@@ -383,10 +383,10 @@ D) Whether patients complain
 E) How much nurses earn elsewhere
 * B
 > The plan works only if nurse shortage is the bottleneck.
-- A: Irrelevant.
+- A: Whether nurses like the clinic doesn't tell us whether more nurses will cut wait times.
 - C: Partly relevant, but B is directly about the cause.
-- D: Irrelevant.
-- E: Irrelevant.
+- D: Complaints confirm waits are a problem but don't reveal their cause.
+- E: Outside pay affects hiring cost, not whether more nurses would shorten waits.
 
 === ev-013 | EV | 4 | CAU
 Since a new library opened in Ashford, test scores at Ashford's schools have risen. The school board credits the library.
@@ -398,10 +398,10 @@ D) How many books it holds
 E) When the library is open
 * A
 > Comparing users with non-users tests the library's role.
-- B: Irrelevant.
-- C: Detail.
-- D: Detail.
-- E: Detail.
+- B: The library's size doesn't tell us whether it caused scores to rise.
+- C: Whether it has computers is a detail. It doesn't test whether the library made the difference.
+- D: The number of books doesn't show whether students who used it improved.
+- E: Opening hours don't test whether the library caused the score gains.
 
 === ev-014 | EV | 3 | SAM
 A survey of shoppers at a mall found that most support building a new parking garage nearby. The developer concludes that most residents support it.
@@ -413,10 +413,10 @@ D) Whether the mall is profitable
 E) Who designed the garage
 * B
 > Representativeness decides whether the sample supports the conclusion.
-- A: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: The garage's size doesn't bear on whether the shoppers represent residents.
+- C: Current parking prices don't tell us whether the sample reflects residents' views.
+- D: The mall's profits don't affect whether shoppers' views match residents'.
+- E: The designer has nothing to do with whether the survey sample is representative.
 
 === ev-015 | EV | 4 | CAU
 Participants who took a new vitamin reported fewer colds than those who didn't. The maker concludes that the vitamin prevents colds.
@@ -428,10 +428,10 @@ D) Do colds spread in winter?
 E) Are colds serious?
 * B
 > If participants knew, expectations could have shaped their reports.
-- A: Irrelevant.
-- C: Irrelevant.
-- D: Background.
-- E: Irrelevant.
+- A: Price doesn't bear on whether the vitamin prevents colds.
+- C: Popularity doesn't tell us whether the vitamin works.
+- D: Seasonal spread is background. Both groups faced the same season.
+- E: How serious colds are doesn't test whether the vitamin prevents them.
 
 === ev-016 | EV | 3 | NUM
 Bus ridership in Morton rose by 2,000 riders per day last year. The transit agency says this shows its service improvements are working.
@@ -443,10 +443,10 @@ D) Whether fares are high
 E) How many drivers the agency employs
 * A
 > Population growth could explain more riders without any improvement.
-- B: Detail.
-- C: Detail.
+- B: Cleanliness is one possible improvement, but it doesn't test whether something else, like population growth, explains the extra riders.
+- C: Bus age doesn't help separate service improvements from other reasons ridership rose.
 - D: Partly relevant, but A tests the rival explanation directly.
-- E: Irrelevant.
+- E: Staff numbers don't test whether improvements caused the rise.
 
 === ev-017 | EV | 4
 Archaeologist: The tools found at the site were made by early humans, since they are sharpened stones of the kind early humans made.
@@ -458,10 +458,10 @@ D) How large the stones are
 E) Who found them
 * B
 > If nature can make similar shapes, the stones' shape doesn't prove human origin.
-- A: Helpful but secondary.
-- C: Irrelevant.
-- D: Detail.
-- E: Irrelevant.
+- A: The site's age might help, but the key question is whether nature could make the same shapes.
+- C: Tools at other sites don't show these stones were shaped by people.
+- D: Size is a detail that doesn't tell us whether nature could make the shapes.
+- E: Who found the stones doesn't affect where they came from.
 
 === ev-018 | EV | 3 | PLAN
 A school plans to raise math scores by adding an extra hour of math each week.
@@ -474,9 +474,9 @@ E) Whether math is hard
 * C
 > If the hour replaces something useful, gains may be offset.
 - A: Partly relevant, but C addresses trade-offs.
-- B: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- B: Teacher pay doesn't bear on whether an extra hour raises scores.
+- D: Other schools' schedules don't show what this change would do here.
+- E: Math being hard doesn't tell us whether the extra hour helps or costs too much elsewhere.
 
 === ev-019 | EV | 4 | CAU
 After the city painted bike lanes green, bike accidents fell. The city credits the paint.
@@ -488,10 +488,10 @@ D) Whether drivers like the lanes
 E) How long the paint lasts
 * B
 > Fewer cyclists could explain fewer accidents.
-- A: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: The paint's cost doesn't test whether it reduced accidents.
+- C: Cyclists liking green doesn't show the paint made riding safer.
+- D: Drivers' opinions don't test whether the paint reduced accidents.
+- E: How long the paint lasts doesn't bear on whether it caused the drop.
 
 === ev-020 | EV | 3
 A company claims its new air filter removes 99 percent of pollen from indoor air.
@@ -503,10 +503,10 @@ D) How long the company has existed
 E) Whether pollen causes allergies
 * C
 > Lab conditions might not reflect real use.
-- A: Irrelevant.
-- B: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: Noise level has nothing to do with how much pollen the filter removes.
+- B: Appearance doesn't bear on the filter's performance.
+- D: The company's age doesn't tell us whether the 99 percent figure holds up.
+- E: Pollen's health effects don't test how well the filter removes it.
 
 === ev-021 | EV | 4 | SRC
 Columnist: The senator's new bill would hurt small businesses, according to a report by the Small Business Alliance.
@@ -518,10 +518,10 @@ D) When was the Alliance founded?
 E) Does the senator own a business?
 * B
 > The report's evidence matters, not just its source.
-- A: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: The senator's popularity doesn't tell us whether the bill hurts small businesses.
+- C: The bill's length doesn't bear on its effects.
+- D: When the Alliance was founded doesn't affect whether its report is sound.
+- E: Whether the senator owns a business doesn't show what the bill would do.
 
 === ev-022 | EV | 3 | CAU
 Since the company began allowing dogs in the office, employee turnover has dropped. Managers credit the dog policy.
@@ -533,10 +533,10 @@ D) Whether the office is large
 E) Whether visitors like dogs
 * B
 > A similar drop elsewhere would point to a broader cause.
-- A: Helpful but secondary.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: Dog ownership numbers might help a little, but they don't rule out a broader cause of the drop.
+- C: Noise doesn't test whether the policy reduced turnover.
+- D: Office size doesn't bear on why turnover fell.
+- E: Visitors' views don't tell us why employees stayed.
 
 === ev-023 | EV | 4
 Developer: The new apartment tower will ease the city's housing shortage, since it adds 400 units.
@@ -548,7 +548,7 @@ D) Who designed the tower
 E) Whether the tower has parking
 * B
 > If 400 units replace 380, the net gain is small.
-- A: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: Height doesn't tell us whether the tower adds housing on net.
+- C: Balconies don't bear on whether the tower eases the shortage.
+- D: The designer doesn't affect how many units are gained overall.
+- E: Parking doesn't tell us whether the 400 units are a net gain.

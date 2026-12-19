@@ -356,7 +356,7 @@ E) Most economists expect consumer spending in Norland to rise the year after ne
 - A: Still about the past, and "never fallen" is weaker than "risen."
 - C: This makes a cut necessary for a rise, not sufficient.
 - D: A larger cut doesn't guarantee anything without a rule linking cuts to spending.
-- E: Expectations aren't guarantees.
+- E: What economists expect isn't a guarantee. Even if most predict a rise, the conclusion still needs a rule that a cut is always followed by a rise.
 
 === sa-009 | SA | 3 | VAL
 Some patrons object that the Stillwater Library's new data-collection policy violates their privacy. But the policy collects only information that patrons voluntarily provide when they sign up for a library card. So the policy does not violate patrons' privacy.

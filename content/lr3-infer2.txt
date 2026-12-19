@@ -9,9 +9,9 @@ E) Rosa worked on the Saturday before last week.
 * D
 > 45 hours → overtime → no work on the following Saturday.
 - A: Only last week is described.
-- B: Overtime is automatic here.
-- C: Reverses the second rule.
-- E: Not stated.
+- B: Overtime is paid to anyone who works more than 40 hours, so it isn't something Rosa had to request.
+- C: This reverses the second rule. Overtime means no Saturday work, but skipping Saturday doesn't mean overtime was paid.
+- E: The Saturday before last week is never mentioned.
 
 === mbt-037 | MBT | 4 | NUM
 In Harlan's last city election, 60 percent of registered voters cast a ballot. Of those who cast a ballot, 55 percent voted for the library measure.
@@ -25,7 +25,7 @@ E) Turnout was higher than in the previous election.
 > 55 percent of 60 percent is 33 percent of registered voters.
 - A: Only 27 percent of registered voters voted against it.
 - B: Only 33 percent voted for it.
-- D: Non-voters' views are unknown.
+- D: We know nothing about the views of people who didn't vote.
 - E: No earlier election is described.
 
 === mbt-038 | MBT | 2
@@ -38,10 +38,10 @@ D) Some afternoon flights from Carver go to Halden.
 E) Every flight from Carver Airport to Halden is operated by Skyline Air.
 * E
 > Carver-to-Halden → morning → Skyline.
-- A: Skyline may fly elsewhere.
-- B: Reverses the second statement.
-- C: Not stated.
-- D: Contradicts the first statement.
+- A: Skyline could fly many other routes. We only know it runs Carver's morning flights.
+- B: This reverses the second statement. Carver's morning flights are Skyline's, but Skyline may fly at other times and from other airports.
+- C: Nothing is said about how many airports Halden has.
+- D: This contradicts the first statement: the only Carver-to-Halden flights leave in the morning.
 
 === mbt-039 | MBT | 4 | CON
 If the committee approves the budget, the library will extend its hours. The library will extend its hours only if it hires more staff. The library will not hire more staff.
@@ -53,10 +53,10 @@ D) The library already has enough staff.
 E) The budget is too small to pay for more staff.
 * B
 > Approve → extend → hire. No hiring means no extension, which means no approval.
-- A: Not stated.
+- A: Closing early is never mentioned. We only know the hours won't be extended.
 - C: The committee's reasons are unknown.
-- D: Not stated.
-- E: Not stated.
+- D: Not hiring doesn't mean staffing is already enough. The reason isn't given.
+- E: The budget's size isn't mentioned, so the reason for not hiring is unknown.
 
 === mbt-040 | MBT | 2
 All of the coats on the sale rack are wool. Some of the coats on the sale rack are black.
@@ -68,10 +68,10 @@ D) Every wool coat in the store is on sale.
 E) None of the coats on the sale rack is gray.
 * A
 > The black coats on the rack are wool.
-- B: Reverses the second statement.
+- B: This reverses the second statement. Some sale-rack coats are black, but black coats could be elsewhere too.
 - C: Only the sale rack is described.
-- D: Reverses the first statement.
-- E: Not stated.
+- D: This reverses the first statement. Sale-rack coats are wool, but wool coats could also be off the rack.
+- E: Nothing rules out gray coats on the rack. We only know some are black.
 
 === mbt-041 | MBT | 5 | NUM
 Over five years, enrollment at Ridge School rose from 800 to 1,000 students. Over the same period, the number of students receiving free lunch rose from 200 to 230.
@@ -100,8 +100,8 @@ E) Any painting in the exhibit that was not lent by a private collector is by Al
 > The only exceptions are Vance's three.
 - A: Only her paintings in this exhibit are described.
 - B: The museum may own paintings not in the exhibit.
-- C: Not stated.
-- D: Not stated.
+- C: We don't know how many paintings are in the exhibit, so Vance's three could be a small share.
+- D: Vance's paintings belong to the museum. Nothing says she's a collector at all.
 
 === mbt-043 | MBT | 4 | CON
 No vehicle weighing over three tons may cross the Old Mill bridge. Every truck in Harlan Freight's fleet weighs over three tons. Some of Harlan's vehicles are vans that weigh under two tons.
@@ -114,9 +114,9 @@ E) Most of Harlan's vehicles are trucks.
 * C
 > Trucks weigh over three tons, and nothing over three tons may cross.
 - A: Other rules might bar them; weight is only one test.
-- B: Not stated.
-- D: Not stated.
-- E: Not stated.
+- B: The fleet could include other kinds of vehicles. We only know it has some trucks and some vans.
+- D: Nothing says where the fleet travels, only which vehicles may cross the bridge.
+- E: No counts are given, so we can't tell whether trucks are the majority.
 
 === mbt-044 | MBT | 3 | NUM
 Every ticket at the Royale cinema costs $12 on weekdays and $8 on weekends. Last month the Royale sold exactly as many tickets on weekdays as on weekends.
@@ -128,10 +128,10 @@ D) The Royale sold more tickets last month than the month before.
 E) Most of the Royale's ticket revenue last month came from weekends.
 * A
 > Same number of tickets at a higher price.
-- B: Sales were equal.
-- C: A recommendation.
+- B: Sales were equal on weekdays and weekends, so weekend crowds weren't bigger.
+- C: This is a recommendation. The facts only describe prices and sales.
 - D: No earlier month is given.
-- E: The opposite.
+- E: The opposite is true: equal ticket counts at a higher weekday price mean weekdays brought in more.
 
 === mss-017 | MSS | 2
 When the town library began lending free museum passes, most requests came from families with young children. Passes to the science museum were requested three times as often as passes to the art museum.
@@ -143,10 +143,10 @@ D) The program increased museum attendance.
 E) Most library patrons have children.
 * B
 > Directly reflected in the request numbers.
-- A: Overgeneralizes beyond this program.
-- C: Not supported.
-- D: Attendance isn't mentioned.
-- E: Only requesters are described.
+- A: The data only cover pass requests at this library, not families' tastes in general.
+- C: Museum prices are never mentioned. The request counts are all we have.
+- D: Attendance isn't measured. We only know which passes were requested.
+- E: Only the people who requested passes are described, not library patrons in general.
 
 === mss-018 | MSS | 4 | CAU
 In regions where a certain moth's caterpillars are abundant, oak trees produce leaves with high levels of bitter tannins. In regions where the caterpillars are rare, oaks of the same species produce far less tannin. Tannins make leaves harder for caterpillars to digest.
@@ -159,9 +159,9 @@ E) Oak trees may increase tannin production in response to caterpillar feeding.
 * E
 > Same species, more tannin where caterpillars are common, and tannin deters them: a defense response is the natural reading.
 - A: Only harder digestion is stated.
-- B: Other trees aren't mentioned.
-- C: Growth isn't mentioned.
-- D: Not supported.
+- B: Other trees never come up, so we can't say the caterpillars prefer oaks.
+- C: Growth rates aren't mentioned, so nothing links tannin levels to how fast oaks grow.
+- D: The moth is abundant in some regions, and nothing suggests it's in danger.
 
 === mss-019 | MSS | 3
 Most customers who return items to Harlow's department store do so within a week of purchase. Harlow's allows returns up to 90 days after purchase.
@@ -173,10 +173,10 @@ D) If Harlow's limited returns to 30 days, most returns that it now receives wou
 E) Harlow's loses money on returns.
 * D
 > Most returns happen within a week, well inside 30 days.
-- A: Not supported.
-- B: Only returners are described.
+- A: Returning items soon after buying doesn't show dislike. Most customers may never return anything.
+- B: Only customers who return items are described. We don't know what share of sales come back.
 - C: No comparison with other stores.
-- E: Not supported.
+- E: Nothing is said about what returns cost the store.
 
 === mss-020 | MSS | 4 | NUM
 Over the past decade, the average age of first-time home buyers in Corvin rose from 29 to 36. Over the same period, average home prices in Corvin doubled, while wages rose only slightly.
@@ -188,10 +188,10 @@ D) Most home buyers in Corvin are over 36.
 E) Home prices in Corvin will keep rising.
 * A
 > Affordability fell sharply, which plausibly delayed buying.
-- B: Preference isn't shown.
-- C: Wages rose slightly.
+- B: Nothing shows a preference for renting. Buying later could simply reflect what people can afford.
+- C: The stimulus says wages rose slightly, not that they fell.
 - D: Only first-time buyers' average age is given.
-- E: A prediction.
+- E: The data describe the past decade. Nothing supports a prediction about future prices.
 
 === mss-021 | MSS | 2
 The rare Elden violet grows only in soil with a high iron content. Botanists found Elden violets growing in the Marlow Valley last spring.
@@ -204,9 +204,9 @@ E) The botanists planted the violets.
 * C
 > Where the violets grow, the soil must be iron-rich.
 - A: Only some soil is shown.
-- B: Not supported.
-- D: A prediction.
-- E: Not supported.
+- B: Finding violets in one valley doesn't make them common elsewhere.
+- D: Nothing supports a prediction about the violets spreading.
+- E: Nothing suggests anyone planted them. The point is only that they're growing there.
 
 === mss-022 | MSS | 5
 Studies found that expert chess players remember positions from real games far better than novices do. But when shown pieces placed on the board at random, experts remember them no better than novices.
@@ -219,9 +219,9 @@ E) Random positions are useless for chess training.
 * B
 > The advantage vanishes when real-game patterns are removed.
 - A: Contradicted by the random-board result.
-- C: Not stated.
-- D: Not supported.
-- E: Not supported.
+- C: Experts and novices did equally on random boards, which says nothing about novices being unable to remember them.
+- D: Expertise built through practice clearly improved memory for real positions, so this cuts against the findings.
+- E: The study tested memory, not training methods.
 
 === mss-023 | MSS | 3 | NUM
 The city cut ferry fares by 30 percent. Afterward, ferry ridership rose, but the city's revenue from ferry fares fell.
@@ -235,8 +235,8 @@ E) Ridership did not rise enough to make up for the lower fare.
 > Revenue = fare × riders. It fell, so the rise in riders didn't offset the cut.
 - A: That would have raised revenue.
 - B: Other costs and income are unknown.
-- C: A prediction.
-- D: Not supported.
+- C: Nothing supports a prediction about what the city will do.
+- D: Who the new riders were isn't mentioned.
 
 === mss-024 | MSS | 4 | CAU
 A study of 400 companies found that those allowing remote work had lower employee turnover. But among companies that introduced remote work during the study, turnover fell only at those that also trained managers to supervise remote staff.
@@ -248,10 +248,10 @@ D) Allowing remote work may not by itself reduce turnover.
 E) Companies without remote work have untrained managers.
 * D
 > Remote work alone didn't lower turnover; training mattered.
-- A: Cost isn't mentioned.
-- B: Productivity isn't mentioned.
-- C: Not stated.
-- E: Not supported.
+- A: Training costs are never mentioned.
+- B: Productivity isn't measured. The study looks only at turnover.
+- C: No numbers are given on how many companies allow remote work.
+- E: Nothing is said about training at companies without remote work.
 
 === mss-025 | MSS | 2
 Every student who scored in the top 10 percent on the entrance exam was offered a scholarship. Rafael took the entrance exam but was not offered a scholarship.
@@ -264,9 +264,9 @@ E) Most students were offered scholarships.
 * A
 > Top 10 percent → offer. No offer → not top 10 percent.
 - B: He may have scored well, just not top 10 percent.
-- C: Reverses the rule.
-- D: Not supported.
-- E: Not supported.
+- C: This reverses the rule. Top scorers all got offers, but others might have too.
+- D: Nothing says Rafael didn't apply. The likeliest explanation is that he wasn't in the top 10 percent.
+- E: We only know top-10-percent scorers got offers. How many others did is unknown.
 
 === mss-026 | MSS | 4 | CAU
 Hospitals that switched from paper to electronic records generally saw medication errors fall within a year. But hospitals that switched without training their staff on the new system saw errors rise for several months before falling.
@@ -278,10 +278,10 @@ D) Every hospital should switch to electronic records immediately.
 E) Most medication errors are made by doctors.
 * C
 > Untrained hospitals had a worse start before improving.
-- A: Cost isn't mentioned.
-- B: Errors eventually fell everywhere.
+- A: Cost is never mentioned. The data compare error rates, not what either system costs.
+- B: Errors eventually fell at every hospital that switched, so electronic records weren't less safe overall.
 - D: A recommendation beyond the data.
-- E: Not supported.
+- E: Nothing says who makes the errors.
 
 === mss-027 | MSS | 3
 Bakers at Fenn's have noticed that bread dough rises faster on warm days than on cold ones, and faster on the counter near the oven than on the counter near the door.
@@ -293,10 +293,10 @@ D) Warmth speeds the rising of dough.
 E) Fenn's bakes more bread in summer.
 * D
 > Both observations point to warmth.
-- A: Taste isn't mentioned.
+- A: Taste never comes up. The observations are about how fast the dough rises.
 - B: "Only" is too strong; it rises on cold days too.
-- C: Likely but not stated.
-- E: Not supported.
+- C: Drafts might explain the slower rise by the door, but the observations don't mention them.
+- E: How much bread Fenn's bakes in summer isn't mentioned.
 
 === mss-028 | MSS | 5 | NUM
 In Delmont, 40 percent of adults own a bicycle, and 25 percent of adults ride a bicycle at least once a week. Everyone in Delmont who rides weekly owns a bicycle.
@@ -308,10 +308,10 @@ D) Bicycle ownership in Delmont is rising.
 E) Fewer than half of Delmont's adult bicycle owners ride weekly.
 * B
 > All 25 percent of riders are among the 40 percent of owners: 25/40 is about 63 percent.
-- A: Only 25 percent ride.
-- C: Contradicts the last statement.
-- D: No trend is given.
-- E: The opposite.
+- A: Only 25 percent of adults ride weekly, far short of most.
+- C: This contradicts the last statement: everyone who rides weekly owns a bicycle.
+- D: No change over time is given, so nothing shows ownership rising.
+- E: The opposite: weekly riders are 25 of the 40 percent who own bikes, about 63 percent of owners.
 
 === mss-029 | MSS | 3 | SRC
 Every account of the treaty signing written by people who were present says it took place in the morning. The only account placing it in the afternoon was written fifty years later by someone who was not present.
@@ -324,8 +324,8 @@ E) The treaty was most likely signed in the morning.
 * E
 > Firsthand accounts all agree.
 - A: Error is likelier than forgery.
-- B: Not supported.
-- C: Not supported.
+- B: Nothing suggests the witnesses coordinated. Agreement among people who were there is more simply explained by accuracy.
+- C: Nothing in the facts says whether the time matters.
 - D: An honest mistake is possible.
 
 === mss-030 | MSS | 4
@@ -338,10 +338,10 @@ D) Crop rotation lowers yields in rich soil.
 E) Poor soil is common.
 * A
 > Rotation helped only on poor soil.
-- B: Not supported.
-- C: Not stated.
+- B: The study only compared rotation with no rotation. It says nothing about rich soil needing no care at all.
+- C: Which farmers chose to rotate isn't mentioned.
 - D: Yields were about the same.
-- E: Not stated.
+- E: How common poor soil is isn't stated.
 
 === mss-031 | MSS | 3
 Since the Bellport aquarium added a touch tank, visits by families with young children have doubled, while visits by adults without children have not changed.
@@ -353,10 +353,10 @@ D) Most visitors are children.
 E) Touch tanks harm sea animals.
 * C
 > Only family visits rose after the tank opened.
-- A: Their visits didn't fall.
-- B: Revenue isn't given.
-- D: Not stated.
-- E: Not stated.
+- A: Adult visits held steady, so there's no sign adults dislike the tank.
+- B: Revenue isn't mentioned, and only one group's visits doubled.
+- D: Visitor makeup isn't given. Family visits doubled, but children may still be a minority.
+- E: The animals' welfare is never mentioned.
 
 === mss-032 | MSS | 4
 Within a few months of a new highway opening, traffic on the old road beside it fell by half. Within two years, traffic on the old road had returned to its earlier level, and the new highway was also crowded.
@@ -368,10 +368,10 @@ D) Traffic will keep rising forever.
 E) Adding road capacity can be followed by more total driving in an area.
 * E
 > Both roads ended up full, so total traffic grew.
-- A: Not supported.
-- B: A recommendation.
-- C: Not supported.
-- D: Too strong.
+- A: A crowded highway doesn't show bad design. Both roads filling up points to more driving overall.
+- B: This is a recommendation the facts don't support.
+- C: Drivers used both roads, so there's no sign they prefer the old one.
+- D: "Forever" goes far beyond two years of data.
 
 === mss-033 | MSS | 3 | CAU
 Birds of several species sing at a higher pitch in cities than birds of the same species in the countryside. Most city noise is low-pitched.
@@ -383,9 +383,9 @@ D) Noise damages birds' hearing.
 E) Every bird species sings higher in cities.
 * B
 > Higher pitch avoids overlap with low noise.
-- A: Not supported.
-- C: Not supported.
-- D: Not supported.
+- A: Body size is never mentioned. The difference described is in pitch, which city noise explains.
+- C: How often country birds sing isn't discussed, only how high.
+- D: Nothing is said about damage to hearing.
 - E: Only several species are described.
 
 === mss-034 | MSS | 4
@@ -398,10 +398,10 @@ D) Roads through forest are safe for drivers.
 E) The deer population is growing.
 * C
 > Strikes cluster where deer would cross between forest cover and fields.
-- A: Too strong.
-- B: Not supported.
+- A: The pattern shows deer crossing between forest and fields, not that they prefer the fields.
+- B: Nothing is said about how fast drivers go.
 - D: Only deer strikes are described.
-- E: Not supported.
+- E: Population size isn't mentioned. The data show where deer are hit, not how many deer there are.
 
 === mbf-010 | MBF | 3 | CON
 Every member of the jazz band also sings in the choir. No one in the choir is a freshman.
@@ -413,10 +413,10 @@ D) No jazz band member is a freshman.
 E) Some seniors are in the jazz band.
 * A
 > Band → choir → not a freshman.
-- B: Possible.
-- C: Possible.
+- B: This could be true. Band members are all in the choir, but the choir can include people who aren't in the band.
+- C: This could be true. The rules only keep freshmen out of the choir and band, not away from instruments.
 - D: Must be true, so it can be.
-- E: Possible.
+- E: This could be true. Nothing bars seniors, and the only excluded group is freshmen.
 
 === mbf-011 | MBF | 4 | NUM
 A store sold exactly 100 shirts last week, all of them white, blue, or gray. It sold more white shirts than blue ones, and more blue shirts than gray ones.
@@ -428,10 +428,10 @@ D) The store sold exactly 90 white shirts.
 E) The store sold exactly 32 gray shirts.
 * C
 > With 33 white, blue is at most 32 and gray at most 31: 96 at most, short of 100.
-- A: 60, 39, 1 works.
-- B: 50, 40, 10 works.
-- D: 90, 6, 4 works.
-- E: 35, 33, 32 works.
+- A: This could be true: 60 white, 39 blue and 1 gray adds to 100 and keeps white above blue above gray.
+- B: This could be true: 50 white, 40 blue and 10 gray adds to 100 in the right order.
+- D: This could be true: 90 white, 6 blue and 4 gray adds to 100 in the right order.
+- E: This could be true: 35 white, 33 blue and 32 gray adds to 100 in the right order.
 
 === mbf-012 | MBF | 2
 The Corwin Prize is awarded only to novels. No novel published before 2000 is eligible for it.
@@ -443,10 +443,10 @@ D) A novel published in 1995 won the Corwin Prize.
 E) A novel published in 2005 won the Corwin Prize.
 * D
 > Pre-2000 novels aren't eligible.
-- A: Possible.
-- B: Possible.
-- C: Possible, for other reasons.
-- E: Possible.
+- A: This could be true. Being eligible doesn't mean a novel wins.
+- B: This could be true. Nothing in the rules concerns the author's experience.
+- C: This could be true. Being published after 2000 is required, not enough; other rules could exclude some novels.
+- E: This could be true. A 2005 novel meets the only stated date rule.
 
 === mbf-013 | MBF | 3 | CON
 If Sam goes to the party, Kara will go. If Kara goes to the party, Lee will not go.
@@ -458,10 +458,10 @@ D) Lee goes and Sam does not.
 E) None of the three goes.
 * B
 > Sam → Kara → not Lee. So Sam and Lee can't both go.
-- A: Possible.
-- C: Possible.
-- D: Possible.
-- E: Possible.
+- A: This could be true. If Sam stays home, nothing forces Kara or Lee to go.
+- C: This could be true. Kara can go without Sam; the rule only says Sam's going brings Kara.
+- D: This could be true. Without Sam, Kara needn't go, so nothing stops Lee from going.
+- E: This could be true. The rules only say what follows if someone goes.
 
 === mbf-014 | MBF | 5
 Five runners, Ana, Ben, Cy, Dee, and Eli, finished a race with no ties. Cy finished ahead of Ana, and Ana finished ahead of Ben. Dee finished immediately after Ben.
@@ -488,9 +488,9 @@ D) Some of Harbor's nut breads contain eggs.
 E) All of Harbor's breads contain nuts.
 * C
 > Milk is dairy, and the breads have none.
-- A: Possible.
-- B: Only breads are restricted.
-- D: Eggs aren't dairy.
+- A: This could be true. "Some" breads with nuts leaves room for others without them.
+- B: This could be true. The no-dairy rule covers only breads, not desserts.
+- D: This could be true. Eggs aren't dairy, so they're allowed.
 - E: "Some" doesn't rule out "all."
 
 === mbf-016 | MBF | 4 | CON
@@ -503,10 +503,10 @@ D) Some Polk sales employees have not completed ethics training.
 E) Every Polk manager works in finance.
 * A
 > Some trained employees are in sales, and no one in sales is a manager.
-- B: Possible.
-- C: Must be true.
-- D: Possible.
-- E: Possible.
+- B: This could be true. Nothing says where managers work, only that they aren't in sales.
+- C: This must be true: the trained employees in sales can't be managers. So it can certainly be true.
+- D: This could be true. Only managers must be trained; other sales staff might not be.
+- E: This could be true. Managers aren't in sales, and nothing stops them all from working in finance.
 
 === mbf-017 | MBF | 3 | NUM
 Last year a charity raised $50,000. More than half of it came from individual donors, and all the rest came from businesses.
@@ -518,10 +518,10 @@ D) Businesses gave more than $25,000.
 E) The charity raised more this year.
 * D
 > Individuals gave more than $25,000, so businesses gave less.
-- A: Possible.
-- B: Possible.
+- A: This could be true. A $30,000 gift is more than half of $50,000 and fits the facts.
+- B: This could be true. That leaves $40,000 from individuals, which is more than half.
 - C: Possible; the count of donors isn't the amount.
-- E: Possible.
+- E: This could be true. The facts cover only last year.
 
 === mbf-018 | MBF | 2
 Whenever the river rises above flood stage, the town closes Mill Road. Mill Road was open all of last week.
@@ -533,10 +533,10 @@ D) The river rose last week but stayed below flood stage.
 E) The town closed another road last week.
 * B
 > A flood would have closed Mill Road.
-- A: Possible.
-- C: Possible.
-- D: Possible.
-- E: Possible.
+- A: This could be true. Heavy rain doesn't have to push the river above flood stage.
+- C: This could be true. The facts only cover last week.
+- D: This could be true. Only rising above flood stage closes the road.
+- E: This could be true. The rule only concerns Mill Road.
 
 === mbf-019 | MBF | 5 | CON
 At a conference, every speaker attended the opening dinner. No one who received a badge attended the opening dinner. Every registered attendee received a badge.
@@ -549,9 +549,9 @@ E) Some registered attendees did not attend the dinner.
 * C
 > Registered → badge → not at dinner. Speaker → at dinner. No one can be both.
 - A: Must be true if anyone attended.
-- B: Possible.
+- B: This could be true. The rules don't say badges went only to registered attendees.
 - D: Must be true of every speaker.
-- E: Must be true.
+- E: This must be true: registered attendees had badges, and no badge holder went to the dinner. So it can certainly be true.
 
 === mbf-020 | MBF | 3
 The Fairview gym is open only on weekdays. Pat goes to the Fairview gym only on days when it is open, and only on days when it is raining.
@@ -563,9 +563,9 @@ D) Pat went to the gym every weekday last week.
 E) Pat went to the Fairview gym on a sunny Saturday.
 * E
 > Saturday is closed, and sunny days are out too.
-- A: Possible.
-- B: Possible.
-- C: Possible.
+- A: This could be true. Tuesday is a weekday, and Pat goes only when it's open and raining.
+- B: This could be true. The conditions are required for Pat to go, not a guarantee that Pat goes.
+- C: This could be true. Weekend weather isn't restricted; the gym is just closed.
 - D: Possible if it rained every weekday.
 
 === mbf-021 | MBF | 4 | NUM
@@ -578,7 +578,7 @@ D) It sold 40 books on the third day.
 E) It sold exactly twice as many books on the third day as on the second.
 * A
 > The third day had to be the largest, so above 20.
-- B: 1, 2, 57 works.
-- C: 10, 19, 31 works.
-- D: 5, 15, 40 works.
-- E: 12, 16, 32 works.
+- B: This could be true: 1, 2 and 57 rise each day and add to 60.
+- C: This could be true: 10, 19 and 31 rise each day and add to 60.
+- D: This could be true: 5, 15 and 40 rise each day and add to 60.
+- E: This could be true: 12, 16 and 32 rise each day and add to 60, with 32 twice 16.

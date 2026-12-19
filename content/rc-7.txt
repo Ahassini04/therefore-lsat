@@ -18,7 +18,7 @@ E) Rather than adopting domestication or foreignization wholesale, translators s
 > The passage builds up the debate between the two approaches and then argues, in the last paragraph, that the choice is a false one.
 - A: The author reports Venuti's claim without making it the point.
 - B: That's the critics' objection, and only for some cases.
-- C: Not suggested.
+- C: Nothing suggests later scholars misunderstood Schleiermacher. Venuti simply renamed his distinction.
 - D: The passage describes reviewers' praise, not readers' preferences.
 
 === rc07-2 | RD | 2
@@ -30,9 +30,9 @@ D) requires translators to retain unfamiliar terms
 E) was first described by Schleiermacher
 * B
 > The second paragraph says that, in his view, domestication quietly erased cultural difference.
-- A: Domestication produces smooth reading.
-- C: Reviewers praised it.
-- D: That describes foreignization.
+- A: Domestication produces smooth, fluent reading, so difficulty isn't the objection.
+- C: Reviewers praised domesticated translations, so this gets the history backward.
+- D: Retaining unfamiliar terms is what foreignization does, the approach Venuti favored.
 - E: True, but not his objection.
 
 === rc07-3 | RF | 3
@@ -59,8 +59,8 @@ E) Venuti's critique has had little influence.
 * C
 > Their objection is exactly that foreignizing can add a strangeness the original didn't have.
 - A: They criticize foreignizing techniques like this.
-- B: Neither side says this.
-- D: Not suggested.
+- B: Neither the critics nor Venuti say domestication preserves difference. Venuti says it erases it.
+- D: Learning the original language is never suggested. The critics' concern is how translations represent the original.
 - E: The passage calls the critique influential.
 
 === rc07-5 | RA | 3
@@ -75,7 +75,7 @@ E) hostile to its historical claims
 - A: The author's own recommendation keeps part of Venuti's concern.
 - B: The author presents objections and a different view.
 - C: The passage engages closely with the argument.
-- E: The history isn't disputed.
+- E: The author doesn't dispute Venuti's history of English translation, only the all-or-nothing choice.
 
 === rc07-6 | RN | 4
 ? Which one of the following is most analogous to the approach the author recommends in the last paragraph?
@@ -88,5 +88,5 @@ E) A chef who prepares a foreign dish exactly as it is made in its country of or
 > The director decides detail by detail, aiming to reproduce the effect the play had on its first audience, as the author recommends.
 - B: Preserving everything unchanged is wholesale foreignizing.
 - C: Updating everything is wholesale domestication.
-- D: This avoids translation altogether.
+- D: Reading only originals avoids translation altogether, so it doesn't involve case-by-case translating choices.
 - E: Exact reproduction regardless of effect is wholesale foreignizing.

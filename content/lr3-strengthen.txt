@@ -9,9 +9,9 @@ E) Fatal crashes are more common on highways.
 * D
 > A comparison group without the change saw no drop, pointing to the limit.
 - A: Slightly more traffic makes the drop a bit more impressive, but less directly than D.
-- B: Opinion isn't evidence.
-- C: A rival cause; weakens.
-- E: Irrelevant.
+- B: Drivers' approval doesn't show the lower limit caused the drop in fatal crashes.
+- C: Repaving is a rival explanation for the drop, so it weakens the officials' claim.
+- E: Highway crashes are a separate matter. The claim is about rural roads.
 
 === st-026 | ST | 4 | SAM
 Researchers found that 70 percent of patients at Hilltop Clinic who used the clinic's new online booking system were satisfied with it. They concluded that most of the clinic's patients would be satisfied with it.
@@ -23,10 +23,10 @@ D) The system is free.
 E) Users of the system were randomly assigned to it rather than choosing to use it.
 * E
 > Random assignment means users weren't self-selected tech fans, so they represent patients generally.
-- A: Irrelevant.
+- A: Who designed the system doesn't show whether patients in general would be satisfied with it.
 - B: Other clinics don't show this.
-- C: Weakens.
-- D: Irrelevant to satisfaction.
+- C: A phone preference among some patients cuts against the conclusion slightly.
+- D: Price doesn't tell us whether non-users would be satisfied the way users were.
 
 === st-027 | ST | 3
 Paleontologist: The dinosaur Ornithomimus probably ate plants, not meat. Its beak lacked teeth, which meat-eating dinosaurs needed to tear flesh.
@@ -38,9 +38,9 @@ D) Some birds without teeth eat meat.
 E) Ornithomimus lived in forests.
 * C
 > Direct evidence of plant-grinding supports a plant diet.
-- A: Speed fits either diet.
+- A: Speed fits a hunter or a plant-eater, so it doesn't favor either diet.
 - B: Mildly supportive, but weaker than direct evidence.
-- D: Weakens.
+- D: Toothless birds that eat meat show a toothless beak doesn't rule out meat, which weakens the argument.
 - E: Forests have both prey and plants.
 
 === st-028 | ST | 4 | PLAN
@@ -53,10 +53,10 @@ D) Customers like greeters.
 E) Some stores already have cameras.
 * B
 > A controlled trial with lasting results directly supports the plan.
-- A: Cost isn't effectiveness.
-- C: Irrelevant.
-- D: Liking isn't the goal.
-- E: Irrelevant.
+- A: Lower pay makes the plan cheaper but doesn't show it reduces shoplifting.
+- C: Who shoplifts doesn't show whether greeters deter them.
+- D: Customers liking greeters doesn't show greeters reduce theft.
+- E: Cameras elsewhere don't show whether greeters work.
 
 === st-029 | ST | 3 | CAU
 Studies show that people who keep plants in their offices report less stress. A psychologist concludes that caring for plants reduces stress.
@@ -69,9 +69,9 @@ E) When office workers were randomly given plants to care for, their reported st
 * E
 > An experiment with random assignment shows the plants made the difference.
 - A: Air quality isn't caring for plants.
-- B: Irrelevant.
-- C: A rival explanation; weakens.
-- D: Weakens.
+- B: Windows are irrelevant to whether caring for plants lowers stress.
+- C: Larger offices are a rival explanation for lower stress, so this weakens the conclusion.
+- D: If many people dislike plant care, it seems less likely to soothe them, which weakens the conclusion.
 
 === st-030 | ST | 4 | ANA
 Critic: The new history museum will draw large crowds, just as the city's science museum did when it opened ten years ago.
@@ -83,9 +83,9 @@ D) The features that drew crowds to the science museum, such as free admission a
 E) The city's population has grown over ten years.
 * D
 > The analogy holds if the causes of the science museum's success are shared.
-- A: Irrelevant.
-- B: General but vague.
-- C: Location alone is weak.
+- A: The science museum's Monday closing doesn't bear on whether the history museum will draw crowds.
+- B: History's general popularity is vague support at best. It doesn't show this museum shares what drew crowds to the other.
+- C: Sharing a neighborhood is weak support. Location alone doesn't explain why the science museum drew crowds.
 - E: Helps a little, but D is direct.
 
 === st-031 | ST | 3
@@ -98,10 +98,10 @@ D) Breakfast foods are often sugary.
 E) Adults also eat breakfast.
 * B
 > A before-and-after change linked to breakfast supports the claim.
-- A: Suggestive but indirect.
-- C: Irrelevant.
-- D: Weakens.
-- E: Irrelevant.
+- A: Tiredness hints at a link but doesn't show that eating breakfast improves concentration.
+- C: Preferring lunch has nothing to do with whether breakfast helps concentration.
+- D: Sugary breakfasts might hurt concentration, which weakens the claim rather than supporting it.
+- E: Adults eating breakfast says nothing about children's concentration.
 
 === st-032 | ST | 4 | CAU
 Archaeologist: The ancient city of Terun was abandoned because its river changed course, leaving the city without water.
@@ -113,9 +113,9 @@ D) Terun had many temples.
 E) There is no evidence of war near Terun.
 * C
 > Timing of the shift matches abandonment, and the wells stop being used then.
-- A: Irrelevant.
+- A: Population size doesn't bear on why the city was abandoned.
 - B: Might suggest a regional cause; weakens.
-- D: Irrelevant.
+- D: Temples don't bear on why the city was abandoned.
 - E: Helps a little by removing one rival, but C is direct.
 
 === st-033 | ST | 3 | PLAN
@@ -129,9 +129,9 @@ E) Managers dislike remote work.
 * A
 > If common reasons for absence can be handled while working from home, absences should fall.
 - B: Liking it doesn't show fewer absences.
-- C: Indirect.
-- D: Irrelevant.
-- E: Weakens.
+- C: Expensive commuting might make home days appealing, but it doesn't show absences will fall.
+- D: Office size has nothing to do with absenteeism.
+- E: Managers' dislike could undermine the policy, which weakens the prediction.
 
 === st-034 | ST | 5 | SAM
 Linguist: Speakers of Merish are more likely than speakers of other languages to remember the direction from which objects came. Merish describes location using compass directions rather than "left" and "right," so its grammar trains speakers to track direction.
@@ -144,9 +144,9 @@ E) People raised in Merish-speaking villages who never learned Merish do not sho
 * E
 > The skill tracks the language, not the place or culture.
 - A: Terrain could be a rival cause; weakens.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: Neutral.
+- B: The language's age doesn't show its grammar causes the skill.
+- C: Village size doesn't separate the effect of the language from other influences.
+- D: Speaking other languages too doesn't tell us whether Merish grammar is what builds the skill.
 
 === st-035 | ST | 3
 Engineer: The bridge's cracks were caused by heavy trucks, not by age.
@@ -158,10 +158,10 @@ D) The bridge was painted recently.
 E) Other bridges have cracks.
 * B
 > Same age, different truck traffic, different cracking.
-- A: Supports age.
-- C: General.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: An old bridge supports the age explanation, the opposite of the engineer's claim.
+- C: Trucks being heavier is too general. It doesn't tie these cracks to truck traffic rather than age.
+- D: Fresh paint has nothing to do with what caused the cracks.
+- E: Other bridges' cracks don't show what caused these.
 
 === st-036 | ST | 4 | CAU
 Teachers at Wilton School noticed that students who sat near the front of the class earned higher grades. They concluded that sitting near the front improves grades.
@@ -173,10 +173,10 @@ D) When seats were assigned randomly, students who happened to sit in front stil
 E) The best students choose front seats.
 * D
 > Random seating removes self-selection.
-- A: Irrelevant.
+- A: Seating preferences don't show that the front row raises grades.
 - B: Might be a mechanism, but motivated students may ask more anyway.
 - C: A mechanism, but weaker than D.
-- E: Weakens.
+- E: If the best students pick the front, that explains the grades without the seats doing anything, which weakens the conclusion.
 
 === st-037 | ST | 3 | ANA
 Commentator: Reducing the city's speed limit to 30 kilometers per hour will reduce pedestrian deaths, as it did in Velden.
@@ -188,10 +188,10 @@ D) Pedestrian deaths in Velden were already falling before the change.
 E) Our city has more parks.
 * B
 > The analogy is only as good as the similarity.
-- A: Weakens.
-- C: Irrelevant.
-- D: Weakens.
-- E: Irrelevant.
+- A: A size difference makes Velden a weaker comparison, which weakens the argument.
+- C: Heavy ticketing in Velden suggests enforcement mattered, which says nothing in favor of the limit working here.
+- D: If deaths were already falling, the limit may not have caused Velden's drop, which weakens the analogy.
+- E: Parks have nothing to do with whether the speed limit would cut pedestrian deaths.
 
 === st-038 | ST | 4
 Historian: The poet Eliana Ruiz did not write the anonymous pamphlet attributed to her. The pamphlet uses words that did not exist until after her death.
@@ -203,8 +203,8 @@ D) The pamphlet's style differs from Ruiz's.
 E) The words in question do not appear in any later printing that might have revised her original text, since the only surviving copy is a first printing.
 * E
 > If the copy could have been revised later, new words wouldn't show Ruiz didn't write it. E rules that out.
-- A: Irrelevant.
-- B: Irrelevant.
+- A: How many pamphlets she wrote doesn't bear on whether she wrote this one.
+- B: Her fame doesn't affect whether the anachronistic words rule her out as author.
 - C: Suggests later revisions were possible; weakens.
 - D: Supports somewhat, but E closes the main gap.
 
@@ -218,10 +218,10 @@ D) Other colleges have similar programs.
 E) Injuries are costly.
 * A
 > Comparison within the same college isolates the program.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- B: Popularity doesn't show the program reduced injuries.
+- C: Time spent stretching doesn't show the program worked.
+- D: Other colleges having programs says nothing about whether Ridley's reduced injuries.
+- E: Injury costs don't bear on whether the program prevented them.
 
 === st-040 | ST | 4 | NUM
 Analyst: The new subway line has increased the number of people traveling downtown, since total ridership on all downtown transit rose 15 percent after the line opened.
@@ -233,9 +233,9 @@ D) The subway line cost a great deal.
 E) Most new riders were students.
 * A
 > If people just switched from cars or buses, total travel wouldn't rise. A rules that out.
-- B: Irrelevant.
-- C: Weakens, if anything.
-- D: Irrelevant.
+- B: Speed might explain the line's appeal, but it doesn't show more people are going downtown in total.
+- C: Higher fares would discourage riding, if anything.
+- D: The line's cost doesn't bear on whether it brought more people downtown.
 - E: Doesn't bear on whether they're new travelers.
 
 === st-041 | ST | 3
@@ -248,10 +248,10 @@ D) Wolves eat rabbits.
 E) The valley has had more rain.
 * C
 > Recovery matches wolf presence, and removing elk alone produces the same effect.
-- A: Irrelevant.
-- B: Irrelevant.
-- D: Irrelevant.
-- E: A rival cause; weakens.
+- A: Relative size doesn't bear on whether wolves caused the willows to recover.
+- B: Fast growth would explain how willows recover, not that wolves caused it.
+- D: Wolves eating rabbits doesn't connect them to the willows' recovery.
+- E: More rain is a rival explanation for the recovery, which weakens the argument.
 
 === st-042 | ST | 4 | VAL
 Columnist: Charging tolls on the downtown bridge is fair, because those who use the bridge, not all taxpayers, should pay for its upkeep.
@@ -263,10 +263,10 @@ D) Most taxpayers never use the bridge.
 E) Other cities charge tolls.
 * B
 > If tolls go to upkeep, users really do pay for it, matching the fairness claim.
-- A: Neutral.
-- C: Irrelevant to fairness.
+- A: Whether users are residents doesn't bear on whether users, not taxpayers, are paying for upkeep.
+- C: Reducing traffic is a separate benefit. It doesn't support the fairness argument.
 - D: Helps a bit, but B shows the toll serves the stated purpose.
-- E: Irrelevant.
+- E: Other cities' tolls don't show this one is fair.
 
 === st-043 | ST | 3 | CAU
 Some researchers believe that the bright coloring of certain frogs warns predators that they are poisonous.
@@ -278,10 +278,10 @@ D) Bright frogs live in rainforests.
 E) Frogs are eaten by snakes.
 * C
 > Predators learn from the color, which is how a warning works.
-- A: Visibility alone isn't warning.
-- B: Weakens slightly.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: Being easy to see isn't the same as warning. The color has to teach predators something.
+- B: Dull poisonous frogs show bright color isn't needed for poison, which slightly weakens the warning idea.
+- D: Habitat doesn't bear on whether the color works as a warning.
+- E: What eats frogs doesn't show predators read the color as a warning.
 
 === st-044 | ST | 4 | SRC
 Investigator: The fire was set deliberately. Traces of gasoline were found at three separate points in the building.
@@ -293,10 +293,10 @@ D) Nothing stored in the building contained gasoline, and the three points were 
 E) Fires spread quickly in old buildings.
 * D
 > Rules out innocent sources of gasoline and spread between points.
-- A: Irrelevant.
+- A: An old building could burn by accident, so this doesn't strengthen the case for arson.
 - B: A motive, but weaker than D.
-- C: Irrelevant.
-- E: Irrelevant.
+- C: Firefighting foam doesn't contain gasoline, so it doesn't explain the traces either way.
+- E: Fast spread in old buildings doesn't show the fire was set on purpose.
 
 === st-045 | ST | 3 | PLAN
 To increase attendance at its summer concerts, the city will move them from weekday afternoons to weekend evenings.
@@ -310,8 +310,8 @@ E) Concerts in other cities are held on weekdays.
 > The main barrier, work, is removed by the change.
 - B: Helps a little, but A is direct.
 - C: Already true; doesn't explain a change.
-- D: Irrelevant.
-- E: Irrelevant.
+- D: A new mayor has nothing to do with whether the time change will raise attendance.
+- E: Other cities' weekday concerts don't show this change will draw more people here.
 
 === st-046 | ST | 5
 Astronomer: The planet Kestor-4 has liquid water on its surface, since its temperature is between freezing and boiling.
@@ -323,7 +323,7 @@ D) Kestor-4 has an atmosphere dense enough to keep surface water from boiling aw
 E) Many planets have ice.
 * D
 > Temperature alone isn't enough: without enough pressure, water vaporizes. D supplies the pressure and evidence of water.
-- A: Irrelevant.
-- B: Irrelevant.
-- C: Irrelevant.
-- E: Irrelevant.
+- A: Size alone doesn't show liquid water is present.
+- B: The type of star doesn't establish liquid water on the planet's surface.
+- C: Moons don't bear on whether there's liquid water.
+- E: Ice on other planets says nothing about liquid water on this one.

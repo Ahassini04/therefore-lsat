@@ -72,7 +72,7 @@ D) uncertainty about whether fungi colonize tree roots at all
 E) skepticism about its strongest claims combined with acceptance that the underlying networks exist
 * E
 > The author accepts that networks exist but argues that claims of cooperation go beyond the evidence.
-- A: The author is critical.
+- A: The author is critical, arguing the cooperation claims go beyond the evidence.
 - B: The author accepts that the networks exist.
 - C: The author cares about accuracy, including its effects on policy.
 - D: The passage states that fungi colonize roots.

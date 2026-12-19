@@ -16,7 +16,7 @@ D) Search engines violate copyright.
 E) Parody is never fair use.
 * C
 > Rise, overextension, and correction of the test.
-- A: Not argued.
+- A: The passage never argues for abolishing fair use. It describes how one test was refined.
 - B: The passage says they do.
 - D: The passage says courts found this fair.
 - E: Parody is an example of fair use.
@@ -30,10 +30,10 @@ D) the age of the work
 E) the number of copies sold
 * B
 > Listed in the first paragraph.
-- A: Not listed.
-- C: Not listed.
-- D: Not listed.
-- E: Not listed.
+- A: The author's fame isn't among the factors listed.
+- C: The user's income isn't among the factors listed.
+- D: The work's age isn't among the factors listed.
+- E: Copies sold isn't listed. The relevant factor is the effect on the original's market.
 
 === rc23-3 | RF | 4
 ? The author mentions translations and film versions primarily in order to
@@ -44,10 +44,10 @@ D) show that adding new expression cannot by itself make a use fair, since such 
 E) describe recent court cases
 * D
 > They add expression yet belong to the author.
-- A: Not praise.
-- B: The opposite.
-- C: Not claimed.
-- E: Not cases.
+- A: The author isn't praising translators. Translations show added expression doesn't make a use fair.
+- B: The point is that adaptations have long been within the author's control, so they aren't automatically fair.
+- C: Films and books aren't compared for creativity.
+- E: Translations and films aren't described as recent court cases.
 
 === rc23-4 | RI | 5
 ? Under the approach described in the last paragraph, which one of the following uses would most likely be found transformative?
@@ -58,10 +58,10 @@ D) A film version of a short story
 E) A scholarly article that reproduces portions of a photograph to analyze how the photographer used light
 * E
 > Serves a different purpose: analysis.
-- A: Same purpose, different look.
-- B: Same decorative purpose.
+- A: A brighter poster serves the same decorative purpose as the painting, so it only looks different.
+- B: A book cover uses the photograph for the same purpose it was made for, not commentary.
 - C: An adaptation within the author's control.
-- D: Same.
+- D: A film version is an adaptation, which has long been within the author's control.
 
 === rc23-5 | RA | 3
 ? The author's attitude toward the recent decisions described in the last paragraph is best described as
@@ -72,10 +72,10 @@ D) confused
 E) skeptical that they will last
 * A
 > "Narrows the test without abandoning it" and returns attention to market effects.
-- B: Not hostile.
-- C: Evaluative.
-- D: Clear.
-- E: Not stated.
+- B: The author calls the approach a correction that keeps the test, so the attitude isn't hostile.
+- C: The author evaluates the decisions favorably rather than staying neutral.
+- D: The author explains the decisions clearly and shows no confusion.
+- E: The passage never questions whether the decisions will last.
 
 === rc23-6 | RS | 4
 ? Which one of the following, if true, would most support the critics' concern described in the third paragraph?
@@ -86,10 +86,10 @@ D) Critics often quote novels.
 E) Many authors support fair use.
 * C
 > Shows the market harm the critics predicted.
-- A: Irrelevant.
-- B: Irrelevant.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: Parodies' length doesn't bear on whether slight alterations harm the original's market.
+- B: Search thumbnails were found fair and don't show the market harm the critics feared.
+- D: Critics quoting novels is a classic fair use, not evidence of the overreach critics worried about.
+- E: Authors' support for fair use doesn't show the test was swallowing their rights.
 
 === rc23-7 | RO | 3
 ? Which one of the following best describes the organization of the passage?
@@ -101,6 +101,6 @@ E) A proposal for new legislation is presented.
 * D
 > Matches the four paragraphs.
 - A: The test is narrowed, not rejected.
-- B: No detailed cases.
-- C: Not from the origins.
-- E: No legislation is proposed.
+- B: No two cases are compared in detail. The passage traces a test's development.
+- C: The passage doesn't trace copyright from its origins. It focuses on one test within fair use.
+- E: No new legislation is proposed. The changes come from court decisions.

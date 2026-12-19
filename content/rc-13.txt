@@ -16,7 +16,7 @@ D) Diners tip mainly because of the weather and their mood.
 E) Tipping spread in the United States because of the food delivery industry.
 * C
 > The passage rejects monitoring, favors norms for why people tip, and turns to history for why the custom exists where it does.
-- A: Not argued.
+- A: The passage explains why tipping persists. It never argues that tipping should be abolished.
 - B: The passage finds this theory weak.
 - D: These are mentioned as factors, not the main explanation.
 - E: Delivery is a modern example, not the origin.
@@ -32,7 +32,7 @@ E) tipping rates differ widely from diner to diner
 > The second paragraph says the bill, mood and weather explain more than service ratings.
 - A: The opposite of what was found.
 - C: The first paragraph says travelers tip too.
-- D: Not reported.
+- D: The studies measured what drives tips, not whether servers work harder for them.
 - E: The third paragraph says rates vary little.
 
 === rc13-3 | RS | 4
@@ -44,10 +44,10 @@ D) Diners who receive poor service usually leave close to the customary tip anyw
 E) Diners tip more on larger bills.
 * D
 > Paying the customary amount despite poor service, out of discomfort, is what a norm predicts and monitoring does not.
-- A: Could fit either view.
+- A: Smiling could count as better service or as a social cue, so it fits either explanation.
 - B: Points to relationships, which neither explanation relies on.
 - C: Supports the premise of the monitoring view.
-- E: Fits both views.
+- E: Tipping more on bigger bills fits both views. A customary percentage grows with the bill either way.
 
 === rc13-4 | RF | 3
 ? The author mentions food delivery and medical care primarily in order to
@@ -58,10 +58,10 @@ D) support the monitoring explanation
 E) compare the quality of service in different industries
 * A
 > The fourth paragraph uses them to show that neither economic account explains which services are tipped.
-- B: Not suggested.
+- B: The author never suggests tipping doctors. Medical care illustrates where the custom didn't spread.
 - C: The passage describes tipping spreading.
-- D: Unrelated.
-- E: Quality isn't compared.
+- D: The examples show what neither economic explanation covers, including monitoring.
+- E: The passage doesn't compare service quality across industries.
 
 === rc13-5 | RI | 4
 ? It can be inferred from the passage that, once tipping became established in the United States, refusing to tip came to be seen as
@@ -74,8 +74,8 @@ E) depriving the server of part of their expected pay
 > Because wages assumed tips, refusing to tip meant "taking part of the server's pay."
 - A: The passage doesn't say this.
 - B: The monitoring view, not the historical point.
-- C: The opposite.
-- D: Not stated.
+- C: Because wages assumed tips, refusing to tip took part of the server's pay, so it did affect the server.
+- D: The passage never says refusing to tip was more common among travelers.
 
 === rc13-6 | RO | 3
 ? Which one of the following best describes the organization of the passage?
@@ -86,9 +86,9 @@ D) Two explanations are compared, and the author concludes that both are equally
 E) The history of a custom is traced from its origins to the present.
 * B
 > Paragraph 1 poses the puzzle, 2 rejects monitoring, 3 favors norms, and 4 turns to history.
-- A: Benefits aren't listed.
+- A: The passage doesn't list benefits of tipping. It weighs explanations for it.
 - C: More than one theory is considered.
-- D: The author favors norms.
+- D: The author doesn't find the two equally adequate. The norm view is preferred over monitoring.
 - E: History appears only in the last paragraph.
 
 === rc13-7 | RN | 4
@@ -100,7 +100,7 @@ D) A company that rewards its best employees with bonuses
 E) A club that charges dues to pay for its events
 * C
 > Each side's behavior assumes the other's, so the pattern holds itself in place: wages assume tips, and tips are needed because of the wages.
-- A: One-way cause.
-- B: One-way cause.
+- A: Higher prices from willingness to pay is a one-way cause, not a loop that sustains itself.
+- B: Adding a course because students ask is a one-way cause, not a self-sustaining loop.
 - D: A reward system, not a self-reinforcing loop.
-- E: An ordinary exchange.
+- E: Dues paying for events is an ordinary exchange, not a pattern where each side depends on the other.

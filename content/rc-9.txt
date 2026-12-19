@@ -30,10 +30,10 @@ D) The newspaper's right to publish auction notices
 E) The law of the United States
 * B
 > "What changed was only whether a search for the man's name would lead to it."
-- A: The archive was untouched.
+- A: The passage says the newspaper's archive was untouched.
 - C: The debts had long been settled.
 - D: The ruling didn't restrict publication.
-- E: It's a European ruling.
+- E: The ruling came from a European court and didn't change U.S. law.
 
 === rc09-3 | RF | 3
 ? The author refers to the 1989 decision of the U.S. Supreme Court primarily in order to
@@ -45,7 +45,7 @@ E) explain why search engines process personal data
 * D
 > The criticism came mainly from the United States, and the author points out that its own Supreme Court recognized a similar privacy interest.
 - A: The decision concerned a privacy interest, not a ban on publication.
-- B: Not argued.
+- B: The author never argues the U.S. should adopt the ruling. The 1989 case shows the same idea was recognized there.
 - C: The decision supports the ruling's logic.
 - E: That's the European court's holding.
 
@@ -72,7 +72,7 @@ D) rejection, on the ground that the information in question was false
 E) indifference
 * C
 > The second paragraph answers the charge by pointing to the distinction the critics overlook.
-- A: The author disagrees.
+- A: The author disagrees with the censorship charge, answering it in the second paragraph.
 - B: The author's view is firm.
 - D: The passage says the notices were true.
 - E: The author engages with the claim directly.

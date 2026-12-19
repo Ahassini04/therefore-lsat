@@ -21,8 +21,8 @@ E) Passage A criticizes judges, and Passage B defends them.
 * B
 > A argues the tools beat judicial intuition; B argues their factors and logic are unfair, at least for sentencing.
 - A: B doesn't give a history.
-- C: A supports the tools.
-- D: B opposes A's conclusion.
+- C: Passage A defends the tools, so the two don't both argue for abandoning them.
+- D: Passage B argues against Passage A's conclusion and offers objections, not supporting data.
 - E: B doesn't defend judges' intuitions.
 
 === rc12-2 | RD | 2
@@ -34,9 +34,9 @@ D) can be audited so that unfair treatment can be found and corrected
 E) have eliminated failures to appear in court
 * D
 > Passage A says a tool "can be audited" and its unfairness "found and corrected."
-- A: Not claimed.
+- A: Passage A never says the tools use more factors, only that they apply the same ones consistently.
 - B: A says bias in tools can be seen, not that there is none.
-- C: Not claimed.
+- C: Passage A never says the tools examine each crime in detail. They use factors like age and prior convictions.
 - E: A says failures did not increase, not that they were eliminated.
 
 === rc12-3 | RI | 4
@@ -48,10 +48,10 @@ D) tools are less accurate than judges
 E) bias in sentencing is unavoidable
 * C
 > B stresses that tools treat arrest-heavy neighborhoods harshly "consistently." Consistency checks would miss that.
-- A: Cost isn't raised.
+- A: Passage B never raises the cost of audits.
 - B: B doesn't make this comparison.
 - D: B grants that even a perfectly accurate tool would be objectionable.
-- E: B doesn't claim this.
+- E: Passage B never says bias is unavoidable. Its point is that consistency can hide unfairness.
 
 === rc12-4 | RS | 4
 ? Which one of the following, if true, would most weaken the argument in the first paragraph of Passage B?
@@ -62,7 +62,7 @@ D) Some risk tools use employment history.
 E) Arrests have fallen nationwide over the past decade.
 * B
 > B's first paragraph depends on the claim that heavy patrolling yields more arrests for the same conduct. If it doesn't, the bias argument falls.
-- A: Irrelevant.
+- A: How widely the tools are used doesn't affect the claim that arrests reflect where police look.
 - C: Judges using arrests too doesn't make the factor fairer.
 - D: Irrelevant to the arrest argument.
 - E: A national trend doesn't address neighborhood differences.
@@ -77,8 +77,8 @@ E) defend the use of risk tools in pretrial release
 * A
 > Accuracy about groups doesn't justify punishing an individual for group traits.
 - B: B grants accuracy for the sake of argument.
-- C: The opposite.
-- D: Not claimed.
+- C: Passage B argues against relying on group data in sentencing, the opposite of this.
+- D: Passage B never says group data is inaccurate. It grants accuracy and objects anyway.
 - E: B leaves supervision open but doesn't defend pretrial use.
 
 === rc12-6 | RX | 5
@@ -90,7 +90,7 @@ D) Risk tools should never be used for any purpose in the justice system.
 E) Judges' decisions about defendants have long involved predictions about their future behavior.
 * E
 > A says so directly; B describes judges lengthening sentences for traits, which is a prediction. B objects to it but treats it as existing practice.
-- A: B rejects this.
+- A: Passage B says the tools have no place in deciding punishment.
 - B: A says intuition carries an unseen bias.
-- C: B rejects this.
+- C: Passage B argues that arrests reflect where police patrol, so they aren't neutral.
 - D: B leaves room for supervision and support.

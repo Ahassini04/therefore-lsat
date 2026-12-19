@@ -31,9 +31,9 @@ E) Moneylenders' records
 * A
 > "Social ties did the work that collateral does for banks."
 - B: Borrowers still repaid with interest.
-- C: Not mentioned.
-- D: Not mentioned.
-- E: Not mentioned.
+- C: Business training is never mentioned.
+- D: Government guarantees are never mentioned.
+- E: Moneylenders' records are never mentioned. Group responsibility replaced collateral.
 
 === rc08-3 | RX | 3
 ? Which one of the following claims made in Passage A is most directly challenged by the findings described in Passage B?
@@ -75,7 +75,7 @@ E) The passages describe two unrelated programs.
 - A: Passage A is the optimistic view Passage B challenges.
 - C: Passage B is about evidence, not origins.
 - D: Passage A doesn't address Passage B.
-- E: Both concern microcredit.
+- E: Both passages discuss the same thing, microcredit, so they aren't unrelated.
 
 === rc08-6 | RA | 3
 ? The attitude of the author of Passage B toward microcredit is best described as
@@ -103,4 +103,4 @@ E) Repayment rates in the evaluations were as high as those reported earlier.
 - A: Passage B already grants this, and it doesn't bear on transformation.
 - B: Individual successes are consistent with small average effects but don't strengthen the point.
 - C: Popularity isn't evidence of impact.
-- E: Repayment doesn't measure impact.
+- E: High repayment shows borrowers repaid, not that the loans transformed their lives.

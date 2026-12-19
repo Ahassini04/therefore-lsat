@@ -8,10 +8,10 @@ D) A lack of playground facilities is among the things that discourage some youn
 E) Hadley has more parks than neighboring towns.
 * D
 > If playgrounds play no role in where families choose to live, building one won't attract them.
-- A: Beaches are irrelevant.
-- B: Timing isn't required.
+- A: Beaches never come up. The plan only needs playgrounds to matter to some families deciding where to live.
+- B: Construction speed doesn't affect whether a playground draws families once it exists.
 - C: Objections don't decide whether families come.
-- E: Comparisons aren't needed.
+- E: Comparing park counts isn't needed. The plan depends on whether lacking a playground is what keeps some families away.
 
 === na-029 | NA | 3 | CAU
 People who drink green tea daily have lower rates of heart disease than those who don't. Researchers conclude that a compound in green tea protects the heart.
@@ -23,10 +23,10 @@ D) heart disease is the leading cause of death
 E) people who drink green tea also drink other teas
 * B
 > If tea drinkers also eat better, diet could explain the difference.
-- A: Popularity is irrelevant.
+- A: Popularity has no bearing on whether green tea protects the heart.
 - C: Not required; it could be elsewhere too.
-- D: Irrelevant.
-- E: Irrelevant.
+- D: How deadly heart disease is doesn't matter. The question is whether tea, rather than something else, explains the lower rates.
+- E: Other teas aren't part of the argument. Drinking them too wouldn't show the green tea compound is doing the work.
 
 === na-030 | NA | 3
 Kim will finish the marathon on Sunday, since she has trained for months and has finished three marathons before.
@@ -39,9 +39,9 @@ E) The marathon on Sunday is shorter than the others Kim has run.
 * C
 > If something keeps her from running, training and experience don't matter.
 - A: Speed isn't needed to finish.
-- B: Enjoyment isn't needed.
+- B: Kim can finish a race she doesn't enjoy. Her training and record are what the argument relies on.
 - D: Helpful, but not required: the argument rests on Kim's own record.
-- E: Not required.
+- E: The argument doesn't need a shorter race. Her past finishes and training are meant to carry her through a normal one.
 
 === na-031 | NA | 4 | SAM
 In a poll of 1,000 people who visited the city's website, 72 percent said they support the new transit plan. So most city residents support the plan.
@@ -53,10 +53,10 @@ D) everyone polled is a city resident
 E) the poll was conducted by an independent firm
 * A
 > If website visitors lean in favor, the result doesn't reflect residents generally.
-- B: Not needed.
+- B: Whether the plan passes has nothing to do with whether most residents support it now.
 - C: Not needed: a representative minority would do.
 - D: Not strictly needed if nearly all were residents.
-- E: Not needed.
+- E: Who ran the poll isn't the issue. The problem is whether website visitors represent residents, whoever asked them.
 
 === na-032 | NA | 3 | NUM
 Cyclists' share of downtown commuters rose from 5 to 9 percent after the city added bike lanes. So the bike lanes increased the number of people cycling downtown.
@@ -68,10 +68,10 @@ D) Cycling is healthier than driving.
 E) The total number of downtown commuters did not fall enough to explain the higher share without more cyclists.
 * E
 > A rising share could come from fewer commuters overall, with the same number of cyclists.
-- A: Not required.
-- B: Not required.
-- C: Irrelevant.
-- D: Irrelevant.
+- A: Safety doesn't have to be established. The argument only needs the rising share to reflect more actual cyclists.
+- B: Cyclists could ride the lanes or not. The claim is about how many people cycle downtown, not where they ride.
+- C: Future plans don't affect whether the existing lanes increased cycling.
+- D: Health benefits have nothing to do with whether the lanes changed how many people cycle.
 
 === na-033 | NA | 4 | SRC
 Historian: The account of the battle in the soldier's letter is reliable, since the letter was written the day after the battle.
@@ -83,10 +83,10 @@ D) Accounts written long after a battle are always unreliable.
 E) The soldier survived the war.
 * A
 > Timing helps only if the writer could know what happened.
-- B: Rank isn't needed.
-- C: Irrelevant.
-- D: Too strong.
-- E: Irrelevant.
+- B: Rank isn't needed. A private could write a reliable account if he saw the battle or heard reliable reports.
+- C: Who else read the letter doesn't affect whether its account is accurate.
+- D: The argument says an early account is reliable. It doesn't need every late account to be unreliable.
+- E: Whether he survived the war doesn't affect a letter written the day after the battle.
 
 === na-034 | NA | 3 | PLAN
 To cut costs, a delivery company plans to replace its gasoline vans with electric vans, which cost much less to fuel.
@@ -98,10 +98,10 @@ D) gasoline prices will rise
 E) other companies have switched to electric vans
 * C
 > Fuel savings matter only if they aren't swamped by other new costs.
-- A: Irrelevant.
-- B: Not needed.
+- A: Noise doesn't matter. The plan is about cutting costs.
+- B: Drivers' preferences don't affect whether the switch saves money.
 - D: Not needed; electric is already cheaper to fuel.
-- E: Irrelevant.
+- E: What other companies did doesn't show this switch will cut this company's costs.
 
 === na-035 | NA | 4
 Ecologist: The decline in the region's bee population cannot be due to pesticides, since farmers in the region have used the same pesticides for twenty years and the decline began only five years ago.
@@ -115,8 +115,8 @@ E) The bee population will recover.
 > If usage rose sharply five years ago, the same pesticides could still be the cause.
 - A: Too strong and not needed.
 - C: The argument doesn't name another cause.
-- D: Irrelevant.
-- E: Irrelevant.
+- D: Other regions' pesticides don't matter. The argument is about whether this region's pesticide use changed.
+- E: Whether bees recover doesn't bear on what caused the decline.
 
 === na-036 | NA | 3 | VAL
 Principal: We should cancel the school's spelling bee. It makes students who perform poorly feel embarrassed in front of their classmates.
@@ -128,9 +128,9 @@ D) the spelling bee was introduced recently
 E) students who do well enjoy the bee
 * A
 > If the benefits outweigh the embarrassment, the harm alone wouldn't justify canceling.
-- B: Too strong.
-- C: Irrelevant.
-- D: Irrelevant.
+- B: "All" is far too strong. The argument rests on embarrassment for poor performers, not on everyone disliking the bee.
+- C: Math never comes up. The question is whether the bee's harm outweighs its benefits.
+- D: How long the bee has run doesn't affect whether it should be canceled.
 - E: This would cut against the argument, not support it.
 
 === na-037 | NA | 4 | CAU
@@ -143,10 +143,10 @@ D) The larger vocabularies are not due mainly to other features of households in
 E) Vocabulary size predicts success in school.
 * D
 > If nightly-reading homes differ in other ways that build vocabulary, reading may not be the cause.
-- A: Not needed.
-- B: Too strong.
+- A: The argument only needs reading to help. It doesn't require other children to have small vocabularies.
+- B: "The only way" is too strong. Reading can help build vocabulary even if other things also do.
 - C: This would weaken the argument.
-- E: Irrelevant to the conclusion.
+- E: School success isn't part of the conclusion, which is only about vocabulary.
 
 === na-038 | NA | 2
 Ana must have left the office before noon, since the security log shows her badge was used to exit at 11:40.
@@ -158,9 +158,9 @@ D) no one else left at 11:40
 E) Ana returned later in the day
 * B
 > If someone else used her badge, the log tells us nothing about Ana.
-- A: Habit isn't needed.
-- C: Irrelevant.
-- D: Irrelevant.
+- A: Her habits don't matter. The log records this particular day.
+- C: How often the log is checked doesn't affect whether it shows Ana leaving at 11:40.
+- D: Others leaving at the same time doesn't affect whether Ana herself left.
 - E: Would not affect whether she left before noon.
 
 === na-039 | NA | 5 | NUM
@@ -173,9 +173,9 @@ D) Valtoria's currency did not weaken.
 E) The mix of goods Valtoria exported did not shift so far toward higher-priced goods that it alone accounts for the rise in value.
 * E
 > Unchanged prices for each good still allow total value to rise by selling more of the expensive ones, without more goods overall.
-- A: Irrelevant.
-- B: Irrelevant.
-- C: Irrelevant.
+- A: Imports don't affect what happened to the value or quantity of exports.
+- B: The type of goods doesn't matter. What matters is whether the mix shifted toward pricier ones.
+- C: Other countries' prices are irrelevant. Valtoria's own export prices are given as unchanged.
 - D: Prices are already stated to be unchanged.
 
 === na-040 | NA | 3 | PLAN
@@ -188,8 +188,8 @@ D) patrons prefer reminders by text
 E) the library's staff can send emails easily
 * A
 > Reminders work only if late returners actually receive and read them.
-- B: Irrelevant.
-- C: Irrelevant.
+- B: Fines aren't part of the plan. Its success depends on late returners getting and reading the emails.
+- C: How many books the library owns doesn't affect whether reminders cut overdue returns.
 - D: This would weaken the plan.
 - E: Helpful but not what success depends on.
 
@@ -203,10 +203,10 @@ D) other sweeteners have caused health problems
 E) the sweetener does not affect people in ways that it does not affect mice
 * E
 > The inference from mice to people fails if people respond differently.
-- A: "Best" isn't needed.
-- B: Irrelevant.
+- A: Mice don't need to be the best test animal. They just need to react like people do.
+- B: Taste has nothing to do with safety.
 - C: Not needed; high doses were safe in mice.
-- D: Irrelevant.
+- D: Other sweeteners' problems don't bear on whether this one is safe for people.
 
 === na-042 | NA | 3 | VAL
 Critic: The museum should not display the newly acquired sculpture. It was taken from its country of origin without permission a century ago.
@@ -218,10 +218,10 @@ D) The country of origin wants the sculpture back.
 E) The museum knew of the sculpture's history.
 * B
 > The fact only supports the conclusion given a principle linking improper removal to not displaying.
-- A: Irrelevant.
-- C: Irrelevant.
-- D: Not required.
-- E: Not required.
+- A: The price paid has nothing to do with whether it's right to display the sculpture.
+- C: Value doesn't matter. The objection is how the sculpture was taken, not what it's worth.
+- D: The argument doesn't need the country to want it back. It objects to displaying a work taken without permission.
+- E: What the museum knew isn't needed. The objection is to displaying it, whatever the museum knew.
 
 === na-043 | NA | 4 | CAU
 Since the city began fining residents who do not sort their recycling, the amount of recycling collected has risen sharply. So the fines encouraged residents to recycle more.
@@ -233,10 +233,10 @@ D) Residents understand how to sort recycling.
 E) Recycling is good for the environment.
 * C
 > A change in what counts as recyclable could explain the rise without any change in behavior.
-- A: Irrelevant.
-- B: Not required.
-- D: Not required.
-- E: Irrelevant.
+- A: Residents' opinions of the fines don't show whether the fines changed behavior.
+- B: The fines don't have to be large. They only need to be what led residents to recycle more.
+- D: Understanding how to sort isn't required. The argument only needs the rise to come from changed behavior.
+- E: Environmental benefits don't bear on what caused the rise.
 
 === na-044 | NA | 3
 Dr. Patel will be the next chief of surgery. The hospital board always promotes the longest-serving surgeon, and Dr. Patel has served longer than any other surgeon.
@@ -249,9 +249,9 @@ E) other hospitals follow the same practice
 * A
 > If Patel declines, the board's practice doesn't make her chief.
 - B: Not needed; the practice is given.
-- C: Not needed.
+- C: Being the best surgeon isn't needed. The board promotes by length of service, not skill.
 - D: Timing isn't required for "next."
-- E: Irrelevant.
+- E: Other hospitals' practices don't affect what this board will do.
 
 === na-045 | NA | 5
 Astronomer: The faint signal we detected cannot have come from our equipment, since we detected it with two telescopes on different continents.
@@ -263,8 +263,8 @@ D) the two telescopes do not share any equipment or software that could produce 
 E) the telescopes were built by different companies
 * D
 > If both used the same faulty processing software, the equipment could still be the source.
-- A: Not needed.
-- B: Too broad.
+- A: The astronomer only claims the signal isn't from the equipment. Where it actually came from isn't part of the argument.
+- B: "Always" goes too far. Two telescopes rule out the equipment only if they share nothing that could create the same signal.
 - C: Helpful, but the core assumption is independence.
 - E: Different builders aren't required if nothing is shared.
 
@@ -278,10 +278,10 @@ D) Other restaurants use the new recipe.
 E) All diners prefer the new recipe.
 * B
 > If the testers aren't like actual customers, their preference doesn't support switching.
-- A: Not needed.
-- C: Not needed.
-- D: Irrelevant.
-- E: Too strong.
+- A: Cost isn't part of the argument, which rests only on what diners prefer.
+- C: The old recipe doesn't have to be unpopular. The new one only needs to be preferred.
+- D: Other restaurants' choices don't support switching here.
+- E: "All" is too strong. A preference among most diners would be enough.
 
 === na-047 | NA | 4
 Manager: Our new scheduling software will reduce overtime costs, since it assigns shifts to minimize overlap between workers.
@@ -293,10 +293,10 @@ D) The company has too many workers.
 E) Overtime pay rates will fall.
 * A
 > If overtime comes from something else, reducing overlap won't cut it.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Not needed.
+- B: Whether workers like the software doesn't affect overtime costs.
+- C: The software's price is a separate cost. The argument is only about overtime.
+- D: Headcount isn't mentioned. The argument depends on overlapping shifts being what drives overtime.
+- E: The pay rate doesn't need to change. Fewer overtime hours would cut costs on their own.
 
 === na-048 | NA | 3 | VAL
 Columnist: Schools should teach personal finance. Many adults make poor financial decisions, and those decisions cause them serious hardship.
@@ -308,10 +308,10 @@ D) Schools currently teach no practical skills.
 E) Parents cannot teach personal finance.
 * B
 > If teaching it wouldn't help, the hardship gives no reason to teach it.
-- A: Irrelevant.
-- C: Too strong.
-- D: Irrelevant.
-- E: Too strong.
+- A: Math education isn't the issue. The argument needs teaching finance to improve later decisions.
+- C: It doesn't have to be the most serious problem, just a serious one that teaching could help.
+- D: What else schools teach is irrelevant to whether they should teach finance.
+- E: The argument doesn't need parents to be unable to teach it, only for school teaching to help.
 
 === na-049 | NA | 4 | SRC
 Wine expert: This bottle cannot be from the 1945 vintage, since the label is printed in a typeface that was designed in 1960.
@@ -323,9 +323,9 @@ D) the wine has gone bad
 E) labels from 1945 were all handwritten
 * C
 > If the bottle was relabeled later, a modern typeface says nothing about the wine's age.
-- A: Irrelevant.
-- B: Irrelevant.
-- D: Irrelevant.
+- A: The vintage's quality has nothing to do with the bottle's age.
+- B: Redesigns don't matter. What counts is that the typeface didn't exist before 1960.
+- D: Whether the wine went bad doesn't affect when it was made.
 - E: Too strong and not needed.
 
 === na-050 | NA | 3 | CAU
@@ -338,10 +338,10 @@ D) Most employees took the course.
 E) The course was taught by senior managers.
 * C
 > If the course was offered to people already slated for promotion, it doesn't help them get promoted.
-- A: Irrelevant.
-- B: Not required.
-- D: Irrelevant.
-- E: Irrelevant.
+- A: The course's length has nothing to do with whether it causes promotions.
+- B: The argument doesn't need promotions to be merit-based. It needs the course to be what made the difference.
+- D: How many people took it doesn't affect the comparison of promotion rates.
+- E: Who taught it doesn't matter. The issue is whether the people who took it were already headed for promotion.
 
 === na-051 | NA | 4
 Biologist: The rare orchid must be pollinated by a moth, not a bee, since its flowers open only at night, when bees are inactive.
@@ -353,9 +353,9 @@ D) The orchid is not pollinated by some other night-active creature, such as a b
 E) The orchid's flowers close before dawn.
 * D
 > Ruling out bees doesn't show moths unless other night pollinators are ruled out.
-- A: Too strong.
-- B: Too strong.
-- C: Irrelevant.
+- A: "All night-blooming flowers" is too broad. The argument only concerns this orchid.
+- B: "Never" is too strong. The argument only needs bees not to pollinate this night-blooming orchid.
+- C: Color never comes up. The argument relies on when the flowers open.
 - E: Not needed; "open only at night" covers it.
 
 === na-052 | NA | 3
@@ -368,10 +368,10 @@ D) younger adults will also like the app
 E) no other app has large text
 * C
 > If those features aren't what older adults care about, they won't make the app popular.
-- A: Irrelevant.
-- B: Not needed.
-- D: Irrelevant.
-- E: Not needed.
+- A: Smartphone use rates don't matter. The argument needs these features to be what older adults want.
+- B: Price isn't part of the developer's reasoning, which rests on design features.
+- D: Younger users don't matter. The conclusion is only about older adults.
+- E: Other apps don't have to lack large text. This app just needs features that matter to older adults.
 
 === sa-021 | SA | 3 | CON
 Every member of the orchestra who plays a string instrument rehearses on Tuesdays. Lena is a member of the orchestra who plays the cello. So Lena rehearses on Tuesdays.
@@ -383,9 +383,9 @@ D) Every member who rehearses on Tuesdays plays a string instrument.
 E) The orchestra rehearses only on Tuesdays.
 * A
 > With the cello counted as a string instrument, the rule covers Lena.
-- B: Irrelevant.
-- C: "Some" doesn't cover Lena.
-- D: Reverses the rule.
+- B: How often Lena rehearses doesn't connect her cello to the Tuesday rule.
+- C: "Some cellists" doesn't guarantee Lena is one of them. The conclusion needs the cello to count as a string instrument.
+- D: This reverses the rule. It's about Tuesday rehearsers, so it can't show that Lena, a cellist, rehearses on Tuesdays.
 - E: Doesn't link Lena to Tuesdays clearly; the rehearsal rule is about string players.
 
 === sa-022 | SA | 4 | VAL
@@ -399,9 +399,9 @@ E) Concerts are less important than promises.
 * C
 > The exception is ruled out, so breaking the promise was wrong.
 - A: Feelings don't trigger the principle.
-- B: Irrelevant.
-- D: Irrelevant.
-- E: Not the principle's test.
+- B: The concert's price doesn't affect whether breaking the promise was justified.
+- D: His past record doesn't matter. The principle judges this promise by whether keeping it would have caused serious harm.
+- E: The principle's only exception is serious harm, not comparing how important a concert is.
 
 === sa-023 | SA | 3 | CON
 No one who lives in the dormitory may keep a car on campus. Everyone on the soccer team lives in the dormitory. So Jenna does not keep a car on campus.
@@ -414,9 +414,9 @@ E) Some soccer players keep cars on campus.
 * B
 > Soccer team → dormitory → no car. Put Jenna on the team.
 - A: Would make the conclusion likely but isn't the logical link.
-- C: "Most" doesn't help.
-- D: Would break the chain.
-- E: Contradicts the premises.
+- C: "Most" residents not owning cars says nothing about Jenna. The chain needs her to be on the team.
+- D: Living off campus takes Jenna out of the dormitory rule, so the conclusion no longer follows.
+- E: This contradicts the premises, since all soccer players live in the dorm, where cars aren't allowed.
 
 === sa-024 | SA | 3 | NUM
 Brennan Bakery sold more loaves of bread this year than last year. So Brennan Bakery used more flour this year than last year.
@@ -443,10 +443,10 @@ D) Some certified people operate the crane.
 E) Marco has operated cranes before.
 * C
 > Certified → may operate. Marco is certified.
-- A: Doesn't reach the crane.
-- B: Doesn't reach the crane.
-- D: "Some" doesn't cover Marco.
-- E: Experience isn't permission.
+- A: Completing the training just makes Marco certified, which we already know. Nothing yet links certification to the crane.
+- B: This adds a requirement for certification but still doesn't link certification to operating the crane.
+- D: "Some" certified people operating cranes doesn't mean Marco may.
+- E: Having operated cranes before isn't the same as being allowed to now.
 
 === sa-026 | SA | 4 | VAL
 Ethicist: A company acts responsibly only if it discloses every risk its products pose. Larkin Corp. failed to disclose that its heater can overheat. So Larkin did not act responsibly.
@@ -458,10 +458,10 @@ D) A heater's ability to overheat is a risk the heater poses.
 E) Larkin sells many heaters.
 * D
 > The principle covers "every risk." Overheating must count as one.
-- A: Not needed.
-- B: Irrelevant.
+- A: Injuries aren't needed. The principle condemns failing to disclose a risk whether or not anyone was hurt.
+- B: What other companies disclose doesn't affect whether Larkin met its own duty.
 - C: Not needed under this principle.
-- E: Irrelevant.
+- E: How many heaters Larkin sells doesn't affect whether it disclosed every risk.
 
 === sa-027 | SA | 3 | CON
 Some of the tenants in the Arden Building have pets. All pets in the Arden Building are registered with the landlord. So some tenants in the Arden Building have paid a pet deposit.
@@ -473,10 +473,10 @@ D) Pets must be registered within a week.
 E) Most tenants have dogs.
 * B
 > Some tenants have pets, all registered, and registered-pet owners paid. So some tenants paid.
-- A: Doesn't say who paid.
+- A: How much the deposit costs doesn't establish that any tenant paid one.
 - C: Wouldn't link pets to deposits; and it would already give the conclusion only loosely.
-- D: Irrelevant.
-- E: Irrelevant.
+- D: The registration deadline doesn't link pets to deposits.
+- E: What kind of pets tenants have says nothing about deposits.
 
 === sa-028 | SA | 5 | CON
 Every painting in the gallery's east wing is by a living artist. No painting by a living artist is insured by the gallery. Every painting in the gallery that is not insured is displayed behind glass. So the painting Morning Tide is displayed behind glass.
@@ -489,9 +489,9 @@ E) Morning Tide is a painting in the gallery that is by a living artist.
 * E
 > Living artist → not insured → behind glass, given it's in the gallery.
 - A: If Morning Tide is by a living artist but isn't in the gallery, the glass rule doesn't apply.
-- B: Contradicts the conclusion.
-- C: Breaks the chain.
-- D: Reverses direction.
+- B: This flatly contradicts the conclusion, so it can't help it follow.
+- C: If Morning Tide is insured, the chain to "behind glass" never starts, since only uninsured paintings are guaranteed glass.
+- D: This runs the wrong way. It says where glass-covered paintings hang, not which paintings get glass.
 
 === sa-029 | SA | 3
 Mayor: If the city wins the grant, it will build the new clinic. The city will win the grant if its application is submitted by Friday. So the clinic will be built.
@@ -503,10 +503,10 @@ D) Other cities applied.
 E) The application is well written.
 * A
 > Submitted by Friday → grant → clinic.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
-- E: Not the condition stated.
+- B: Need doesn't build a clinic. The chain needs the application to go in by Friday.
+- C: The grant's size doesn't affect whether the city wins it.
+- D: Other applicants don't change the stated rule: submit by Friday and the city wins.
+- E: Quality isn't the stated condition. The premise says the grant follows from submitting by Friday.
 
 === sa-030 | SA | 4 | VAL
 Critic: A novel deserves the prize only if it is both original and well crafted. The Salt Road is well crafted. So The Salt Road does not deserve the prize.
@@ -518,9 +518,9 @@ D) The prize is given every year.
 E) Only original novels are well crafted.
 * C
 > Deserving requires both; lacking originality fails the test.
-- A: Irrelevant.
+- A: Length isn't part of the prize test, which looks only at originality and craft.
 - B: If anything suggests it's original.
-- D: Irrelevant.
+- D: How often the prize is given doesn't affect whether this novel qualifies.
 - E: Would make it original, the opposite.
 
 === sa-031 | SA | 3 | CON
@@ -533,10 +533,10 @@ D) Some students in the research lab have taken chemistry.
 E) Raj has taken biology.
 * A
 > Raj can't enroll in biochemistry, and the lab requires biochemistry enrollment.
-- B: Irrelevant.
-- C: Reverses the needed link.
+- B: What Raj wants doesn't affect whether he's allowed to join.
+- C: This runs the wrong way. It says biochemistry students join the lab, not that the lab requires biochemistry.
 - D: "Some" says nothing about what the lab requires.
-- E: Irrelevant.
+- E: Biology isn't part of any rule here. The chain runs through chemistry and biochemistry.
 
 === sa-032 | SA | 4
 Every candidate endorsed by the teachers' union won last year's school board election. Patel won last year's school board election. So Patel supports smaller class sizes.
@@ -550,8 +550,8 @@ E) Patel is a teacher.
 > Winner → endorsed → supports smaller classes. Both links are needed since the premise runs the other way.
 - A: Then we still need the union-policy link.
 - B: Patel's endorsement is not established.
-- D: "Most" doesn't cover Patel.
-- E: Irrelevant.
+- D: "Most" winners leaves room for Patel to be an exception.
+- E: Being a teacher doesn't guarantee Patel supports smaller classes.
 
 === sa-033 | SA | 3 | VAL
 Parents should limit a child's screen time if it interferes with the child's sleep. Theo's screen time interferes with his homework. So Theo's parents should limit his screen time.
@@ -564,9 +564,9 @@ E) Screen time is unhealthy.
 * D
 > The given principle is about sleep; the fact is about homework. D supplies a matching principle.
 - A: Doesn't show screen time affects sleep.
-- B: Irrelevant.
-- C: Doesn't yield the conclusion.
-- E: Too vague.
+- B: Theo's parents setting rules doesn't tell us they should limit screen time for homework reasons.
+- C: Ranking homework above sleep doesn't create a rule that interference with homework calls for limits.
+- E: "Unhealthy" is too vague. It doesn't link homework interference to limiting screen time.
 
 === sa-034 | SA | 4 | CON
 No reptile in the zoo's collection is venomous unless it is kept in the restricted wing. The zoo's newest snake is not kept in the restricted wing. So it may be handled by volunteers.
@@ -578,9 +578,9 @@ D) The newest snake is small.
 E) Venomous reptiles are kept in the restricted wing.
 * B
 > Not in the restricted wing → not venomous → may be handled.
-- A: Irrelevant.
+- A: Volunteers' preferences don't decide what they're allowed to handle.
 - C: "Most" doesn't settle this snake.
-- D: Irrelevant.
+- D: Size isn't part of the rules. The chain needs "not venomous" to lead to "may be handled."
 - E: Restates the premise; doesn't reach handling.
 
 === sa-035 | SA | 3
@@ -593,10 +593,10 @@ D) The fern is old.
 E) A plant produces seeds only if it flowers.
 * E
 > No sun → no flowers → no seeds.
-- A: Doesn't reach seeds.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
+- A: This argues against the premise without linking flowers to seeds.
+- B: Watering never comes up. The gap is between not flowering and not producing seeds.
+- C: What most plants do doesn't decide this fern's case.
+- D: The fern's age has nothing to do with the sun-flower-seed chain.
 
 === sa-036 | SA | 4 | SRC
 Any report that relies on a single anonymous source should not be published. The report on the mayor's finances should not be published. Therefore, the report relies on a single anonymous source.
@@ -608,10 +608,10 @@ D) Anonymous sources are unreliable.
 E) The report was written quickly.
 * A
 > "Only" makes the single-source condition necessary for non-publication, so the conclusion follows.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: Doesn't reach this report.
-- E: Irrelevant.
+- B: Privacy doesn't show the report relies on a single anonymous source.
+- C: What most reports do says nothing about this one's sourcing.
+- D: Calling anonymous sources unreliable doesn't show this report uses one.
+- E: Writing speed has nothing to do with how many sources the report used.
 
 === sa-037 | SA | 3 | CON
 All of the tomatoes at the market today were grown locally. Whatever is grown locally is free of shipping costs. So Ezra's tomato sauce costs less to make this week.
@@ -623,10 +623,10 @@ D) Ezra grows his own tomatoes.
 E) Locally grown food tastes better.
 * B
 > B links the market's local tomatoes to Ezra's sauce and to lower cost.
-- A: Too thin.
-- C: Irrelevant.
+- A: Buying tomatoes isn't enough. They have to come from today's market, and the savings have to lower the sauce's cost.
+- C: The season doesn't link the market's local tomatoes to Ezra's costs this week.
 - D: Breaks the link to the market.
-- E: Irrelevant.
+- E: Taste has nothing to do with the cost of making the sauce.
 
 === sa-038 | SA | 4 | VAL
 A law should be repealed if it does more harm than good. The parking ordinance has caused merchants to lose business. So the ordinance should be repealed.
@@ -638,7 +638,7 @@ D) The harm the ordinance does to merchants is greater than whatever good it doe
 E) Merchants are the most important residents.
 * D
 > D shows the ordinance does more harm than good, triggering the principle.
-- A: Complaints aren't the test.
-- B: Irrelevant.
-- C: Irrelevant.
+- A: Complaints don't show the ordinance does more harm than good, which is the principle's test.
+- B: How new the law is doesn't affect the harm-versus-good test.
+- C: Other cities' laws say nothing about whether this ordinance does more harm than good.
 - E: Doesn't weigh harm and good.

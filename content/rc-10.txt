@@ -31,7 +31,7 @@ E) disrupted memories formed earlier in the day
 * C
 > The second paragraph says the replay is compressed and coincides with bursts coordinated with slow waves.
 - A: The replay was in the hippocampus.
-- B: The opposite.
+- B: The replay ran many times faster than the original experience, not slower.
 - D: Odors appear in the human study.
 - E: The replay is thought to strengthen memories.
 
@@ -46,7 +46,7 @@ E) show that people remember less when they are awake
 > This comparison group shows that the timing mattered: the odor helped only when presented during deep sleep.
 - A: The odor did have an effect during sleep.
 - B: The comparison strengthens the study.
-- C: Unrelated.
+- C: The comparison group has nothing to do with the older view's popularity. It isolates the timing of the cue.
 - E: Not what the group shows.
 
 === rc10-4 | RS | 4
@@ -60,7 +60,7 @@ E) People remember word lists better after a night's sleep than after an equal p
 > If disrupting the specific replay process harms memory even though sleep time is the same, then the process itself, not just protection, is doing the work.
 - A: Noise could act as interference, which fits the older view too.
 - B: Lost sleep could mean lost protection; it doesn't single out active strengthening.
-- C: Irrelevant.
+- C: Students' study habits don't bear on whether sleep actively strengthens memories.
 - E: The passage says this result was explained by the older view as well.
 
 === rc10-5 | RN | 4
@@ -73,9 +73,9 @@ E) A guard who prevents visitors from entering a building after hours
 * B
 > The passage says the waking brain gathers experience and the sleeping brain sorts it, keeping some and letting the rest fade.
 - A: This is the older "shield" view.
-- C: Repetition isn't sorting.
+- C: Rereading is repetition, not the sorting the passage attributes to the sleeping brain.
 - D: Recording everything is the opposite of sorting.
-- E: Again the protective view.
+- E: A guard keeping people out is the older protective view, not active sorting.
 
 === rc10-6 | RI | 3
 ? The author would be most likely to agree with which one of the following statements?
@@ -89,7 +89,7 @@ E) Odor cues should replace studying.
 - B: The author grants that sleep reduces interference.
 - C: The author says the older view was not entirely wrong and doesn't fault the experiments.
 - D: The cortex is where memories can last for years.
-- E: Far beyond the passage.
+- E: Replacing study with odor cues goes far beyond anything the passage suggests.
 
 === rc10-7 | RO | 3
 ? Which one of the following most accurately describes the organization of the passage?
@@ -103,4 +103,4 @@ E) A historical development is traced, and its causes are analyzed.
 - A: The older view isn't wholly rejected.
 - B: The author clearly favors the newer view.
 - D: The passage isn't about solving a problem.
-- E: Not primarily historical.
+- E: The passage isn't mainly a history with causes. It contrasts an older view with new evidence.

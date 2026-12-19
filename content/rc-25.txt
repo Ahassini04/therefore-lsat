@@ -16,10 +16,10 @@ D) The original purpose of the cadenza, giving the performer a voice, may be bes
 E) Modern performers cannot play classical music well.
 * D
 > The author's resolution in the last paragraph.
-- A: The author suggests otherwise.
-- B: Not argued.
+- A: The author suggests a soloist's own cadenza may honor the purpose better than a written one.
+- B: The passage never argues for banning improvisation.
 - C: It began as an eighteenth-century practice.
-- E: Not claimed.
+- E: The passage never says modern performers play classical music poorly.
 
 === rc25-2 | RD | 2
 ? According to the passage, in the eighteenth century soloists were expected to
@@ -30,10 +30,10 @@ D) memorize famous performers' cadenzas
 E) invent the cadenza on the spot
 * E
 > Stated in the first paragraph.
-- A: Later practice.
-- B: Not stated.
-- C: The orchestra falls silent.
-- D: Later practice.
+- A: Composer-written cadenzas came later, in the nineteenth century.
+- B: Skipping the cadenza is never mentioned.
+- C: The orchestra falls silent during the cadenza, so the soloist plays alone.
+- D: Playing famous performers' cadenzas is a twentieth-century practice.
 
 === rc25-3 | RF | 4
 ? The author describes the critics' view that a modern improvised cadenza is "a new kind of performance wearing old clothes" primarily in order to
@@ -45,9 +45,9 @@ E) argue that improvisation is easy
 * A
 > The critics' reply to the performers.
 - B: The author goes beyond both sides.
-- C: Not its role.
-- D: Not its role.
-- E: Not claimed.
+- C: The critics' line doesn't explain how cadenzas are written. It objects to the performers' claim.
+- D: It doesn't praise eighteenth-century audiences. It contrasts their musicians with modern imitators.
+- E: The critics never say improvisation is easy.
 
 === rc25-4 | RI | 4
 ? The author would most likely regard which one of the following as best honoring the purpose of the original cadenza?
@@ -58,10 +58,10 @@ D) A conductor who has the orchestra play during the cadenza
 E) A violinist who composes her own cadenza in a contemporary style that openly reflects her time
 * E
 > The author's example in the last paragraph.
-- A: Criticized.
-- B: Loses the performer's voice.
+- A: Playing another performer's cadenza note for note is what the author says may honor the purpose least.
+- B: Leaving out the cadenza removes the moment for the performer's own voice entirely.
 - C: "Strains to imitate a vanished style."
-- D: Contrary to the cadenza.
+- D: The orchestra playing during the cadenza goes against its design, a moment for the soloist alone.
 
 === rc25-5 | RO | 3
 ? Which one of the following best describes the organization of the passage?
@@ -72,10 +72,10 @@ D) The development of the orchestra is traced.
 E) A single performance is reviewed.
 * A
 > Matches the four paragraphs.
-- B: No theory is proved.
-- C: No two composers.
-- D: Not the orchestra.
-- E: No single performance.
+- B: No theory is proved. The author offers a view that reframes the debate.
+- C: No two composers are compared.
+- D: The orchestra's development isn't traced. The passage is about the cadenza.
+- E: No single performance is reviewed.
 
 === rc25-6 | RS | 4
 ? Which one of the following, if true, would most support the author's claim about what the original practice valued?
@@ -86,9 +86,9 @@ D) Modern pianos are louder than old ones.
 E) Many cadenzas were never written down.
 * C
 > Shows the performer's own voice was what mattered.
-- A: Irrelevant.
-- B: Irrelevant.
-- D: Irrelevant.
+- A: Concert attendance doesn't bear on what listeners valued in cadenzas.
+- B: Cadenza length doesn't show what the practice valued.
+- D: Modern pianos' volume has nothing to do with what the original practice valued.
 - E: Fits improvisation but doesn't show what was valued.
 
 === rc25-7 | RA | 3
@@ -100,7 +100,7 @@ D) hostile and contemptuous
 E) uncertain
 * C
 > They may honor the purpose less well, a measured criticism.
-- A: Not admiring.
+- A: The author suggests they honor the purpose less well, so the attitude isn't admiring.
 - B: The author takes a view.
-- D: Too strong.
+- D: "Hostile and contemptuous" is too strong. The author's criticism is measured.
 - E: The author's view is clear.

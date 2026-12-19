@@ -16,10 +16,10 @@ D) Photographs of brutalist buildings are misleading.
 E) Brutalist buildings varied in quality, and decisions about preserving them should depend on how well each served its users.
 * E
 > The last paragraph's judgment.
-- A: Not argued.
-- B: Not argued.
-- C: Not claimed.
-- D: A narrower point.
+- A: The author never argues for demolishing all of them. Some deserve saving.
+- B: The author never argues for saving all of them. Some were flawed from the start.
+- C: The passage doesn't judge concrete as a material. It judges how buildings served people.
+- D: Misleading photographs are a narrower point within the third paragraph.
 
 === rc21-2 | RD | 2
 ? According to the passage, admirers of brutalist buildings say they embody the belief that
@@ -31,9 +31,9 @@ E) architecture should be cheap
 * B
 > Stated in the second paragraph.
 - A: Not stated as their belief.
-- C: Not stated.
-- D: The opposite.
-- E: Not stated.
+- C: Building upward isn't among the beliefs the admirers describe.
+- D: The admirers praise public housing in this style, so this is the opposite.
+- E: The admirers stress good design for everyone, not cheapness.
 
 === rc21-3 | RF | 4
 ? The author mentions elevated walkways that became unlit corridors primarily in order to
@@ -44,10 +44,10 @@ D) argue that walkways should be removed from all buildings
 E) show that residents were careless
 * C
 > Supports the "flawed from the start" point.
-- A: Not praise.
-- B: Unrelated.
-- D: Too broad.
-- E: Not claimed.
+- A: The walkways illustrate a failure, so the author isn't praising the architects.
+- B: Staining is a separate complaint in the first paragraph.
+- D: The author never argues for removing walkways everywhere. The point is about judging designs by use.
+- E: The author blames the design, not the residents.
 
 === rc21-4 | RI | 4
 ? The author suggests that the recent admirers of brutalist buildings may share which one of the following tendencies with the buildings' architects?
@@ -58,10 +58,10 @@ D) judging buildings by their form rather than by how they served the people who
 E) a desire to demolish old buildings
 * D
 > "Repeating the error of the architects."
-- A: Not stated.
-- B: Not stated.
-- C: Not stated.
-- E: Not stated.
+- A: Wood is never mentioned. The shared error concerns judging by form.
+- B: Cost is never raised in this comparison.
+- C: The admirers praise the public housing, so they don't dislike it.
+- E: The admirers want to preserve the buildings, not demolish them.
 
 === rc21-5 | RA | 3
 ? The author's attitude toward the recent defense of brutalist buildings is best described as
@@ -72,10 +72,10 @@ D) indifferent
 E) hostile to all preservation
 * A
 > Acknowledges merits, names blind spots.
-- B: The author criticizes it.
+- B: The author names the defense's blind spots, so the support isn't wholehearted.
 - C: The author grants some merit.
-- D: Engaged.
-- E: Not hostile to preservation.
+- D: The author engages closely with the defense, weighing its merits and gaps.
+- E: The author supports saving some buildings, judged case by case.
 
 === rc21-6 | RS | 4
 ? Which one of the following, if true, would most support the author's view that some brutalist buildings failed because of neglect rather than design?
@@ -87,9 +87,9 @@ E) Several brutalist housing estates whose residents once reported high crime an
 * E
 > Same design, better upkeep, better outcome.
 - A: Doesn't address neglect versus design.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: Irrelevant.
+- B: Some buildings being demolished doesn't show whether neglect or design caused failure.
+- C: Photographs' popularity doesn't bear on why buildings failed.
+- D: Staining in rain doesn't separate neglect from design as a cause of failure.
 
 === rc21-7 | RN | 5
 ? The approach the author recommends in the final paragraph is most analogous to which one of the following?
@@ -100,7 +100,7 @@ D) A museum that displays only famous works
 E) A city that demolishes all buildings over fifty years old
 * B
 > Judge each case by real outcomes, not by reputation or category.
-- A: Judges by category.
-- C: Judges by category.
-- D: Judges by fame.
-- E: Judges by category.
+- A: Praising every film by one director judges by category, not by each case's outcome.
+- C: Banning textbooks by date judges by category rather than case by case.
+- D: Showing only famous works judges by reputation, which the author warns against.
+- E: Demolishing by age judges by category, not by how each building served people.

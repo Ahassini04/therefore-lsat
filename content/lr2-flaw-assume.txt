@@ -23,7 +23,7 @@ D) It confuses the number of people who voted with the number of votes cast.
 E) It takes for granted that a majority opinion is the correct one.
 * B
 > The voters were the magazine's own readers who chose to answer an online poll. However large, that group may not represent novel readers in general.
-- A: Critics aren't mentioned.
+- A: Critics never come up. The editor's conclusion is about what readers think, and the flaw is who answered the poll.
 - C: The conclusion is about current opinion, not the future.
 - D: Nothing suggests people voted more than once.
 - E: The conclusion is only about what people think is best, not about which novel actually is.
@@ -87,7 +87,7 @@ E) relies on figures that are inconsistent with one another
 - B: Only Port City is at issue.
 - C: The conclusion is about now, not the future.
 - D: No such move is made.
-- E: The figures are consistent.
+- E: The figures fit together: most passengers last year and a growing share. The problem is the leap from passengers to profit, not the numbers themselves.
 
 === fl-031 | FL | 2 | CAU
 Gardener: My tomato plants wilted last week. Overwatering causes tomato plants to wilt, and last week the plants were given far more water than they need. So overwatering must have caused the wilting.
@@ -102,7 +102,7 @@ E) It confuses the amount of water given with how often the plants were watered.
 - A: The argument needn't assume overwatering always causes wilting.
 - C: The conclusion is about this one case.
 - D: Doubting the premises isn't a flaw in the reasoning.
-- E: Frequency isn't discussed.
+- E: The gardener only talks about how much water was given, so there's no mix-up with how often.
 
 === fl-032 | FL | 3
 Commentator: Every player on the newly assembled national team was the best at her position in the professional league last season. It follows that the national team will be the best team in international competition this year.
@@ -116,7 +116,7 @@ E) treats the absence of evidence against a claim as evidence for it
 > A team of individual stars may still play badly together. What's true of each member isn't automatically true of the group.
 - A: Selection isn't relevant to the flaw.
 - B: The argument assumes nothing about relative difficulty.
-- C: Reputation isn't mentioned.
+- C: The commentator never mentions reputation. The argument moves from individual excellence to team excellence.
 - E: The argument offers positive evidence.
 
 === fl-033 | FL | 3 | TERM
@@ -130,9 +130,9 @@ E) presumes that a law is mistaken if most people disobey it
 * C
 > The law means equal standing or equal rights. The columnist refutes a different claim, that people have equal abilities.
 - A: The listed differences are real; the problem is the shift in meaning.
-- B: The lawmakers aren't mentioned.
+- B: The columnist never mentions the lawmakers. The argument attacks the law's claim, though with a shifted meaning of "equal."
 - D: No ranking of traits is made.
-- E: Disobedience isn't discussed.
+- E: Nobody disobeying the law comes up. The columnist argues from people's differences, not from how the law is followed.
 
 === fl-034 | FL | 3 | CON
 Biologist: A frog species can survive a cold winter only if it produces a natural antifreeze in its cells. The wood frog produces such an antifreeze. Thus the wood frog can survive cold winters.
@@ -159,7 +159,7 @@ D) overlooks a relevant difference between the purpose of an exam and the purpos
 E) confuses what professionals are allowed to do with what they actually do
 * D
 > Doctors and lawyers are trying to get the right result by any means. An exam is meant to measure what the student knows, so the analogy breaks down at the key point.
-- A: Ownership isn't relevant.
+- A: Whether students own their books doesn't touch the reasoning. The weak point is the comparison between exams and professional work.
 - B: The student cites their practices, not their opinions.
 - C: The argument rests on analogy, not popularity.
 - E: The argument concerns what is allowed, consistently.
@@ -174,7 +174,7 @@ D) overlooks the possibility that the city's roads have become safer for drivers
 E) presumes that the decline will continue
 * A
 > A falling share is consistent with more cyclist accidents if total accidents grew faster. It's also consistent with fewer accidents only because fewer people cycle. A share alone can't show risk per cyclist.
-- B: Fault isn't at issue.
+- B: Who caused the accidents isn't part of the report. Its error is treating a share of all accidents as a measure of cyclists' risk.
 - C: Five years isn't obviously too short, and the real problem lies elsewhere.
 - D: If roads became safer for drivers, cyclists' share would tend to rise, not fall.
 - E: The conclusion is about the past five years.
@@ -205,7 +205,7 @@ E) The methods used in the count are the most accurate methods available.
 * D
 > Same people, ten years older. If their eyesight or hearing has faded, fewer species might be recorded even though the birds are still there.
 - A: The stimulus says the volunteers are the same.
-- B: Other places don't matter.
+- B: What happened elsewhere doesn't matter. The argument only needs the Millbrook count to reflect Millbrook's birds.
 - C: New arrivals would make the decline in counted species even more striking.
 - E: The methods need only be consistent, not the best.
 
@@ -235,7 +235,7 @@ E) The diary was written by someone who had sailed with the captain.
 * C
 > If the captain might have misdated an entry, a mismatch with the port records wouldn't show he didn't write it.
 - A: Too strong. The records need only be right about this one ship.
-- B: Other diaries are irrelevant.
+- B: Other captains' diaries don't matter. The question is only whether this captain wrote this diary.
 - D: Only whether a storm struck on that date matters.
 - E: The argument says only who didn't write it.
 
@@ -251,7 +251,7 @@ E) the city has no other building that could house free public computers
 > The free computers support renovating only if the renovation helps keep them available. Negate B and the reason has nothing to do with renovating.
 - A: Too strong. Free access matters even if some users have alternatives.
 - C: Cost comparisons are never raised.
-- D: Not needed.
+- D: The argument doesn't need online users to stay away. Its case rests on the residents who lack home internet.
 - E: Tempting, but the argument says the library is the only place now. It needn't deny that some other building could be used.
 
 === na-023 | NA | 4 | SAM
@@ -265,7 +265,7 @@ E) Every runner surveyed had run a marathon in the past year.
 * D
 > If runners simply notice and report small aches more readily, the gap in reports wouldn't show a gap in actual knee pain.
 - A: Other exercise doesn't affect the comparison.
-- B: Ranking injuries isn't needed.
+- B: Knee pain doesn't have to top the list of injuries. The argument only compares how often runners and other adults report it.
 - C: Not needed. The comparison group is adults in general.
 - E: "Regular marathon runners" is enough; this exact condition isn't required.
 
@@ -295,7 +295,7 @@ E) no promise made under pressure has ever been kept
 * C
 > The principle covers promises made under pressure. The facts describe a promise made to keep a job. The argument needs the second to count as the first.
 - A: What the employer knew doesn't matter.
-- B: No comparison is needed.
+- B: Nothing in the argument ranks promises to employers against other promises. It needs only this promise to count as one made under pressure.
 - D: Whether he'd have kept it is irrelevant.
 - E: Far too strong and irrelevant.
 
@@ -310,7 +310,7 @@ E) Faster completion did not come at the cost of lower-quality work.
 * A
 > If quick teams were the ones who adopted the program, the speed gap reflects who chose it, not what it does.
 - B: Ease of learning isn't needed.
-- C: Too strong.
+- C: Every size of project being faster isn't required. Teams being faster on average is enough, as long as the program caused it.
 - D: Comparisons with other programs aren't needed.
 - E: The conclusion is about speed only, so quality isn't required.
 
@@ -324,8 +324,8 @@ D) Marell signed every painting she completed.
 E) The price of a painting depends mainly on its signature.
 * B
 > The premise is about how Marell signed. If a later owner added the signature to a genuine Marell, the odd signature wouldn't show the painting isn't hers.
-- A: Forgery rates don't matter.
-- C: Other painters aren't relevant.
+- A: How often Marell is forged doesn't matter. The argument rests on how she signed her own work.
+- C: Whether other painters used the initial V is beside the point. The dealer only argues this signature isn't how Marell signed.
 - D: Tempting, but not needed. Even if some works were unsigned, this one is signed in a way she never used.
 - E: Price is beside the point.
 
@@ -354,9 +354,9 @@ D) The settlement was unfair.
 E) Opinions about legal settlements should be based on the original documents.
 * B
 > The premises show the commentators can't judge the settlement. B links "can't judge" to "disregard."
-- A: Doesn't reach "disregard."
-- C: This reverses the premise.
-- D: Irrelevant.
+- A: Rarely reading legal documents doesn't link being unable to judge with being disregarded, so the conclusion still doesn't follow.
+- C: This says reading the contract is enough to judge. The premise already says it's required, and neither one says whose opinions to disregard.
+- D: Whether the settlement was fair doesn't tell us whose opinions to disregard.
 - E: Says what opinions should be based on, but not that others should be disregarded.
 
 === sa-015 | SA | 4 | CON
@@ -384,7 +384,7 @@ D) Hendricks Farm's costs did not rise this year.
 E) The average price per pound that Hendricks Farm received for its apples was no lower this year than last year.
 * E
 > Revenue is pounds × price. More pounds at a price no lower means more revenue.
-- A: Growing isn't selling.
+- A: Growing more apples doesn't matter. The farm already sold more, and revenue still depends on the price it got.
 - B: Regional prices don't fix Hendricks's price.
 - C: Customer count doesn't settle revenue.
 - D: Costs affect profit, not revenue.
@@ -400,9 +400,9 @@ E) It is wrong to deceive someone whenever the deception benefits the deceiver.
 * B
 > The principle applies only to deception. Nothing yet says Teresa's statement was false or that she knew it. B makes it a deception, and then the principle condemns it.
 - A: This contradicts the premise and would block the conclusion.
-- C: Comparisons aren't needed.
+- C: Ranking friends against strangers adds nothing. The missing piece is that Teresa's statement was really a deception.
 - D: Belief alone doesn't make the statement a deception.
-- E: Nothing says Teresa benefited.
+- E: Nothing says Teresa gained from what she said, and the argument still needs her statement to count as a deception.
 
 === sa-018 | SA | 3 | CON
 Some of the paintings in the Harlow exhibit are watercolors. All of the watercolors in the exhibit were lent by private collectors. Therefore, some of the paintings in the Harlow exhibit are insured by the gallery.
@@ -414,9 +414,9 @@ D) Most paintings in the exhibit were lent by private collectors.
 E) The gallery insures every painting it owns.
 * A
 > Some paintings are watercolors, which are lent, and with A they're insured. So some paintings are insured.
-- B: Reverses what's needed.
-- C: Doesn't reach insurance.
-- D: Doesn't reach insurance.
+- B: This runs backward. Some insured paintings being watercolors doesn't mean the exhibit's watercolors are insured.
+- C: Who else lends watercolors doesn't help. The gap is between being lent and being insured, and this doesn't reach insurance.
+- D: Even if most paintings were lent, nothing says lent paintings are insured, so the conclusion still doesn't follow.
 - E: Lent paintings aren't owned by the gallery, so this doesn't apply.
 
 === sa-019 | SA | 4 | PLAN
@@ -446,5 +446,5 @@ E) Most people entering the competition have never been officers of the club.
 > Priya is entering, so she hasn't served on the board. C says every officer has served on the board, so she was never an officer.
 - A: This runs the wrong direction.
 - B: Already follows, and doesn't reach "officer."
-- D: "Some" doesn't cover Priya.
-- E: "Most" guarantees nothing.
+- D: "Some" officers having served doesn't cover every officer, so Priya could be an officer who never served on the board.
+- E: "Most" leaves room for Priya to be one of the exceptions, so it can't guarantee she was never an officer.

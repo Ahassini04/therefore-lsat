@@ -16,10 +16,10 @@ D) Most early readers wrote in their books.
 E) Libraries should stop digitizing books.
 * B
 > The passage traces the shift and notes its challenges.
-- A: The old view.
-- C: The opposite.
+- A: That annotated books are worth less is the old view the passage says has changed.
+- C: The passage argues marginalia are valuable evidence, the opposite of ignoring them.
 - D: The passage warns many left no marks.
-- E: Not argued.
+- E: The passage reports that libraries now digitize annotated copies and never argues against it.
 
 === rc16-2 | RD | 2
 ? According to the passage, some owners in the past
@@ -30,10 +30,10 @@ D) wrote in books to raise their value
 E) refused to buy printed books
 * C
 > Stated in the first paragraph.
-- A: The modern trend.
-- B: Modern libraries do.
-- D: Not stated.
-- E: Not stated.
+- A: Paying more for annotated books is the modern trend, not what owners did in the past.
+- B: Cataloging annotations is what libraries do now, not what past owners did.
+- D: The passage never says owners wrote in books to raise their value. Clean copies sold for more.
+- E: The passage never mentions owners refusing to buy printed books.
 
 === rc16-3 | RF | 3
 ? The author mentions the lawyer's copy of a classical history primarily in order to
@@ -44,10 +44,10 @@ D) illustrate how marginalia can reveal the purposes for which a reader used a b
 E) explain why annotated copies cost more
 * D
 > His cross-references show he read for precedents.
-- A: Not claimed.
-- B: Not a criticism.
-- C: Not claimed.
-- E: Not its purpose.
+- A: The passage never compares how much lawyers read with other people.
+- B: The author doesn't fault the lawyer's reading. The example shows what notes reveal.
+- C: The author doesn't claim the history was about law, only that this lawyer used it that way.
+- E: Prices come up only in the last paragraph, not in connection with this example.
 
 === rc16-4 | RI | 4
 ? It can be inferred that the author believes the surviving body of annotated books
@@ -58,8 +58,8 @@ D) is too small to study
 E) consists mostly of dated, signed notes
 * A
 > Uneven survival underrepresents some readers, and striking notes may not be typical.
-- B: The opposite.
-- C: The opposite.
+- B: The author warns that some readers, like merchants and women, are underrepresented.
+- C: The passage says women's reading may be underrepresented, the opposite of this.
 - D: "Thousands of copies" are available.
 - E: Many are undated and unsigned.
 
@@ -73,9 +73,9 @@ E) A survey of all surviving copies of several popular early books found that mo
 * E
 > Most readers left no marks, so the annotated minority may not be typical.
 - A: Bears on survival, not typicality of notes.
-- B: Irrelevant.
-- C: Irrelevant.
-- D: Doesn't show they're unrepresentative.
+- B: Dating ink helps tell readers apart but doesn't show whether notable notes are typical.
+- C: Collectors' tastes don't bear on whether interesting annotations represent ordinary readers.
+- D: Long notes from some readers don't show they were unusual compared with the rest.
 
 === rc16-6 | RA | 3
 ? The author's attitude toward the modern scholarly approach to marginalia is best described as
@@ -86,10 +86,10 @@ D) uncritically enthusiastic
 E) nostalgic for the old view
 * A
 > Praises the evidence, then lists difficulties.
-- B: Not critical overall.
-- C: Engaged.
-- D: Notes problems.
-- E: Not nostalgic.
+- B: The author praises the approach as among the best evidence, so the attitude isn't wholly critical.
+- C: The author engages closely, describing both its value and its difficulties.
+- D: The author lists real difficulties, so the enthusiasm isn't uncritical.
+- E: The author shows no longing for the old view of marginalia as damage.
 
 === rc16-7 | RN | 4
 ? Which one of the following is most analogous to the change in attitude described in the passage?
@@ -100,7 +100,7 @@ D) A writer who revises a novel
 E) A library that closes on weekends
 * B
 > Material once discarded becomes valued evidence of ordinary use.
-- A: Unrelated.
-- C: Unrelated.
-- D: Unrelated.
-- E: Unrelated.
+- A: Raising prices has nothing to do with discarded material being newly valued as evidence.
+- C: Selling stamps involves no shift from treating something as worthless to treating it as evidence.
+- D: Revising a novel has nothing to do with reassessing discarded material.
+- E: Closing on weekends has nothing to do with a change in how evidence is valued.
